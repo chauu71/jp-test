@@ -1,6 +1,16 @@
-import React, { useMemo } from 'react';
-import { ChevronLeft, ChevronRight, ExternalLink, Eye, EyeOff, RotateCcw } from 'lucide-react';
-import type { Lesson, ReadingPassage } from '../../types';
+import React, { useEffect, useMemo, useState } from 'react';
+import {
+  ChevronLeft,
+  ChevronRight,
+  ExternalLink,
+  Eye,
+  EyeOff,
+  ListOrdered,
+  RotateCcw,
+  Shuffle,
+} from 'lucide-react';
+import type { Lesson } from '../../types';
+import { buildLessonBlocks, shuffleArray } from '../../utils/shuffle';
 import { AudioPlayerCard } from '../shared/AudioPlayerCard';
 import { ClozePassageCard } from '../shared/ClozePassageCard';
 import { QuestionCard } from '../shared/QuestionCard';
@@ -41,6 +51,35 @@ export const LessonView: React.FC<LessonViewProps> = ({
   onPrevLesson,
   onNextLesson,
 }) => {
+  const originalBlocks = useMemo(() => buildLessonBlocks(lesson), [lesson]);
+  const [shuffledKeys, setShuffledKeys] = useState<string[] | null>(null);
+
+  // Reset shuffle whenever user switches to another lesson
+  useEffect(() => {
+    setShuffledKeys(null);
+  }, [lesson.id]);
+
+  const displayedBlocks = useMemo(() => {
+    if (!shuffledKeys) return originalBlocks;
+    const byKey = new Map(originalBlocks.map((b) => [b.key, b]));
+    const ordered = shuffledKeys
+      .map((k) => byKey.get(k))
+      .filter((b): b is NonNullable<typeof b> => Boolean(b));
+    return ordered.length === originalBlocks.length ? ordered : originalBlocks;
+  }, [originalBlocks, shuffledKeys]);
+
+  const isShuffled = shuffledKeys !== null;
+  const canShuffle = originalBlocks.length > 1;
+
+  const handleShuffle = () => {
+    const currentKeys = displayedBlocks.map((b) => b.key);
+    setShuffledKeys(shuffleArray(currentKeys));
+  };
+
+  const handleRestoreOrder = () => {
+    setShuffledKeys(null);
+  };
+
   const stats = useMemo(() => {
     let answered = 0;
     let correct = 0;
@@ -56,25 +95,10 @@ export const LessonView: React.FC<LessonViewProps> = ({
     return { answered, correct, wrong, total: lesson.questions.length };
   }, [lesson, answers]);
 
-  const passagesByStartQuestion = useMemo(() => {
-    const map = new Map<number, ReadingPassage[]>();
-    const allPassages: ReadingPassage[] = [
-      ...(lesson.passage ? [lesson.passage] : []),
-      ...(lesson.passages ?? []),
-    ];
-    for (const p of allPassages) {
-      const startNum = p.questionNumbers[0];
-      if (typeof startNum === 'number') {
-        const list = map.get(startNum) ?? [];
-        list.push(p);
-        map.set(startNum, list);
-      }
-    }
-    return map;
-  }, [lesson.passage, lesson.passages]);
-
   const allVisibleOpen =
     lesson.questions.length > 0 && lesson.questions.every((q) => Boolean(openAnswers[q.id]));
+
+  let displayCounter = 0;
 
   return (
     <>
@@ -97,6 +121,36 @@ export const LessonView: React.FC<LessonViewProps> = ({
         </div>
 
         <div className="summary-actions">
+          {canShuffle && (
+            <button
+              id="shuffle-questions-btn"
+              type="button"
+              className={`action-btn ${isShuffled ? 'is-active-pill' : ''}`}
+              onClick={handleShuffle}
+              title={
+                isShuffled
+                  ? 'Bấm lại để xáo trộn theo thứ tự ngẫu nhiên mới'
+                  : 'Xáo trộn thứ tự các câu trong bài'
+              }
+            >
+              <Shuffle size={14} />
+              <span>{isShuffled ? 'Xáo trộn lại' : 'Xáo trộn'}</span>
+            </button>
+          )}
+
+          {isShuffled && (
+            <button
+              id="restore-order-btn"
+              type="button"
+              className="action-btn"
+              onClick={handleRestoreOrder}
+              title="Khôi phục thứ tự câu ban đầu"
+            >
+              <ListOrdered size={14} />
+              <span>Thứ tự gốc</span>
+            </button>
+          )}
+
           {lesson.transcriptPdfUrl && (
             <a
               href={lesson.transcriptPdfUrl}
@@ -141,33 +195,35 @@ export const LessonView: React.FC<LessonViewProps> = ({
       {lesson.audio && <AudioPlayerCard audio={lesson.audio} showFurigana={showFurigana} />}
 
       <div className="question-list">
-        {lesson.questions.map((question) => {
-          const startingPassages = passagesByStartQuestion.get(question.number) ?? [];
+        {displayedBlocks.map((block) => (
+          <React.Fragment key={block.key}>
+            {block.passage && (
+              <ClozePassageCard passage={block.passage} showFurigana={showFurigana} />
+            )}
+            {block.questions.map((question) => {
+              displayCounter += 1;
+              const shuffledLabel = isShuffled
+                ? `#${displayCounter} · Câu ${question.number}`
+                : undefined;
 
-          return (
-            <React.Fragment key={question.id}>
-              {startingPassages.map((passage, pIdx) => (
-                <ClozePassageCard
-                  key={`${lesson.id}-p-${question.number}-${pIdx}`}
-                  passage={passage}
+              return (
+                <QuestionCard
+                  key={question.id}
+                  question={question}
                   showFurigana={showFurigana}
+                  selectedOption={answers[question.id]}
+                  isBookmarked={bookmarkedSet.has(question.id)}
+                  isWrongInPool={wrongSet.has(question.id)}
+                  isAnswerOpen={Boolean(openAnswers[question.id])}
+                  sourceLabel={shuffledLabel}
+                  onSelectOption={onSelectOption}
+                  onToggleAnswer={onToggleAnswer}
+                  onToggleBookmark={onToggleBookmark}
                 />
-              ))}
-              <QuestionCard
-                question={question}
-                showFurigana={showFurigana}
-                selectedOption={answers[question.id]}
-                isBookmarked={bookmarkedSet.has(question.id)}
-                isWrongInPool={wrongSet.has(question.id)}
-                isAnswerOpen={Boolean(openAnswers[question.id])}
-                transcriptPdfUrl={lesson.transcriptPdfUrl}
-                onSelectOption={onSelectOption}
-                onToggleAnswer={onToggleAnswer}
-                onToggleBookmark={onToggleBookmark}
-              />
-            </React.Fragment>
-          );
-        })}
+              );
+            })}
+          </React.Fragment>
+        ))}
       </div>
 
       <nav className="lesson-pager" aria-label="Chuyển bài học">

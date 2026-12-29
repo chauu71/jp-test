@@ -1,7 +1,8 @@
 import React, { useMemo, useState } from 'react';
-import { Bookmark, CheckCircle2, Eye, EyeOff } from 'lucide-react';
+import { Bookmark, CheckCircle2, Eye, EyeOff, ListOrdered, Shuffle } from 'lucide-react';
 import { LESSONS_BY_SKILL, QUESTION_LOOKUP, SKILLS, SKILL_MAP } from '../../data/registry';
 import type { Lesson, ReadingPassage, SkillId } from '../../types';
+import { shuffleArray } from '../../utils/shuffle';
 import { QuestionCard } from '../shared/QuestionCard';
 
 type ReviewStatusFilter = 'all' | 'wrong' | 'bookmarked';
@@ -43,6 +44,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
 }) => {
   const [statusFilter, setStatusFilter] = useState<ReviewStatusFilter>('all');
   const [skillFilter, setSkillFilter] = useState<SkillId | 'all'>('all');
+  const [shuffledOrder, setShuffledOrder] = useState<string[] | null>(null);
 
   const wrongSet = useMemo(() => new Set(wrongIds), [wrongIds]);
   const bookmarkedSet = useMemo(() => new Set(bookmarkedIds), [bookmarkedIds]);
@@ -71,8 +73,27 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
     return base.filter((id) => QUESTION_LOOKUP[id]?.lesson.skill === skillFilter);
   }, [statusFilter, skillFilter, wrongIds, bookmarkedIds, allReviewIds]);
 
+  const displayedIds = useMemo(() => {
+    if (!shuffledOrder) return filteredIds;
+    const validSet = new Set(filteredIds);
+    const kept = shuffledOrder.filter((id) => validSet.has(id));
+    const keptSet = new Set(kept);
+    const extras = filteredIds.filter((id) => !keptSet.has(id));
+    return [...kept, ...extras];
+  }, [filteredIds, shuffledOrder]);
+
+  const isShuffled = shuffledOrder !== null && filteredIds.length > 1;
+
+  const handleShuffle = () => {
+    setShuffledOrder(shuffleArray(displayedIds));
+  };
+
+  const handleRestoreOrder = () => {
+    setShuffledOrder(null);
+  };
+
   const allVisibleOpen =
-    filteredIds.length > 0 && filteredIds.every((id) => Boolean(openAnswers[id]));
+    displayedIds.length > 0 && displayedIds.every((id) => Boolean(openAnswers[id]));
 
   return (
     <>
@@ -84,7 +105,10 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
               role="tab"
               aria-selected={statusFilter === 'all'}
               className={`review-tab ${statusFilter === 'all' ? 'is-active' : ''}`}
-              onClick={() => setStatusFilter('all')}
+              onClick={() => {
+                setStatusFilter('all');
+                setShuffledOrder(null);
+              }}
             >
               Tất cả ({allReviewIds.length})
             </button>
@@ -93,7 +117,10 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
               role="tab"
               aria-selected={statusFilter === 'wrong'}
               className={`review-tab ${statusFilter === 'wrong' ? 'is-active' : ''}`}
-              onClick={() => setStatusFilter('wrong')}
+              onClick={() => {
+                setStatusFilter('wrong');
+                setShuffledOrder(null);
+              }}
             >
               Câu làm sai ({wrongIds.length})
             </button>
@@ -102,21 +129,50 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
               role="tab"
               aria-selected={statusFilter === 'bookmarked'}
               className={`review-tab ${statusFilter === 'bookmarked' ? 'is-active' : ''}`}
-              onClick={() => setStatusFilter('bookmarked')}
+              onClick={() => {
+                setStatusFilter('bookmarked');
+                setShuffledOrder(null);
+              }}
             >
               Đã đánh dấu ({bookmarkedIds.length})
             </button>
           </div>
 
-          {filteredIds.length > 0 && (
-            <button
-              type="button"
-              className="action-btn is-primary"
-              onClick={() => onToggleAllVisibleAnswers(filteredIds)}
-            >
-              {allVisibleOpen ? <EyeOff size={15} /> : <Eye size={15} />}
-              <span>{allVisibleOpen ? 'Ẩn tất cả đáp án' : 'Hiện tất cả đáp án'}</span>
-            </button>
+          {displayedIds.length > 0 && (
+            <div className="summary-actions">
+              {displayedIds.length > 1 && (
+                <button
+                  id="review-shuffle-btn"
+                  type="button"
+                  className={`action-btn ${isShuffled ? 'is-active-pill' : ''}`}
+                  onClick={handleShuffle}
+                >
+                  <Shuffle size={14} />
+                  <span>{isShuffled ? 'Xáo trộn lại' : 'Xáo trộn'}</span>
+                </button>
+              )}
+
+              {isShuffled && (
+                <button
+                  id="review-restore-order-btn"
+                  type="button"
+                  className="action-btn"
+                  onClick={handleRestoreOrder}
+                >
+                  <ListOrdered size={14} />
+                  <span>Thứ tự gốc</span>
+                </button>
+              )}
+
+              <button
+                type="button"
+                className="action-btn is-primary"
+                onClick={() => onToggleAllVisibleAnswers(displayedIds)}
+              >
+                {allVisibleOpen ? <EyeOff size={15} /> : <Eye size={15} />}
+                <span>{allVisibleOpen ? 'Ẩn tất cả đáp án' : 'Hiện tất cả đáp án'}</span>
+              </button>
+            </div>
           )}
         </div>
 
@@ -127,7 +183,10 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
               role="tab"
               aria-selected={skillFilter === 'all'}
               className={`review-tab ${skillFilter === 'all' ? 'is-active' : ''}`}
-              onClick={() => setSkillFilter('all')}
+              onClick={() => {
+                setSkillFilter('all');
+                setShuffledOrder(null);
+              }}
             >
               Mọi kỹ năng
             </button>
@@ -138,7 +197,10 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
                 role="tab"
                 aria-selected={skillFilter === skill.id}
                 className={`review-tab ${skillFilter === skill.id ? 'is-active' : ''}`}
-                onClick={() => setSkillFilter(skill.id)}
+                onClick={() => {
+                  setSkillFilter(skill.id);
+                  setShuffledOrder(null);
+                }}
               >
                 {skill.shortLabel}
               </button>
@@ -147,7 +209,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
         )}
       </div>
 
-      {filteredIds.length === 0 ? (
+      {displayedIds.length === 0 ? (
         <div className="empty-state">
           {statusFilter === 'bookmarked' ? (
             <Bookmark size={36} strokeWidth={1.6} />
@@ -162,12 +224,13 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
         </div>
       ) : (
         <div className="question-list">
-          {filteredIds.map((id) => {
+          {displayedIds.map((id, idx) => {
             const entry = QUESTION_LOOKUP[id];
             if (!entry) return null;
             const { lesson, question } = entry;
             const skillName = SKILL_MAP[lesson.skill].shortLabel;
             const matchedPassage = findMatchingPassage(lesson, question.number);
+            const prefix = isShuffled ? `#${idx + 1} · ` : '';
 
             return (
               <QuestionCard
@@ -178,9 +241,8 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
                 isBookmarked={bookmarkedSet.has(id)}
                 isWrongInPool={wrongSet.has(id)}
                 isAnswerOpen={Boolean(openAnswers[id])}
-                sourceLabel={`${skillName} · ${lesson.title} · Câu ${question.number}`}
+                sourceLabel={`${prefix}${skillName} · ${lesson.title} · Câu ${question.number}`}
                 reviewPassage={matchedPassage}
-                transcriptPdfUrl={lesson.transcriptPdfUrl}
                 showMasteredButton
                 onSelectOption={onSelectOption}
                 onToggleAnswer={onToggleAnswer}
