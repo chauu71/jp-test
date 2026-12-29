@@ -5,7 +5,6 @@ import {
   CheckCircle2,
   ChevronDown,
   ChevronUp,
-  ExternalLink,
   Eye,
   XCircle,
 } from 'lucide-react';
@@ -40,7 +39,6 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
   isAnswerOpen,
   sourceLabel,
   reviewPassage,
-  transcriptPdfUrl,
   showMasteredButton = false,
   onSelectOption,
   onToggleAnswer,
@@ -205,19 +203,6 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           <span>{isAnswerOpen ? 'Ẩn đáp án & giải thích' : 'Hiện đáp án & giải thích'}</span>
           {isAnswerOpen ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
         </button>
-
-        {transcriptPdfUrl && (
-          <a
-            href={transcriptPdfUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="action-btn"
-            style={{ textDecoration: 'none' }}
-          >
-            <ExternalLink size={14} />
-            <span>Mở Script PDF</span>
-          </a>
-        )}
       </div>
 
       {isAnswerOpen && (

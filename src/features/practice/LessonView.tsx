@@ -102,11 +102,11 @@ export const LessonView: React.FC<LessonViewProps> = ({
               href={lesson.transcriptPdfUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="action-btn is-primary"
+              className="action-btn"
               style={{ textDecoration: 'none' }}
             >
               <ExternalLink size={14} />
-              <span>Mở Script PDF</span>
+              <span>PDF gốc</span>
             </a>
           )}
 
