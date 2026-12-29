@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "reading-01",
+    "skill": "reading",
+    "exerciseNumber": 1,
+    "title": "Bài 01",
+    "sourceTitle": "JLPT N5 – Reading Exercise 01",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-reading-exercise-1/",
+    "passages": [
+      {
+        "questionNumbers": [1],
+        "title": "Đoạn văn 1",
+        "instruction": "Đọc đoạn hội thoại sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "Ａ「きのうかさを[買|か]いました。」",
+          "Ｂ「あ、そのかさですか。きれいなかさですね。[高|たか]かったですか。」",
+          "Ａ「いいえ。きょねん[買|か]ったのは[高|たか]くておもかったですが、このかさはかるくていいです。」"
+        ],
+        "vietnamese": [
+          "A: \"Hôm qua tôi đã mua một chiếc ô.\"",
+          "B: \"Ồ, chiếc ô đó sao? Đẹp quá nhỉ. Có đắt không?\"",
+          "A: \"Không. Chiếc ô tôi mua năm ngoái vừa đắt vừa nặng, còn chiếc ô này nhẹ nên thích lắm.\""
+        ]
+      },
+      {
+        "questionNumbers": [2],
+        "title": "Đoạn văn 2",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "わたしたちはまいあさうたのれんしゅうをします。けさのれんしゅうは９[時|じ]２０[分|ぷん]から１[時間|じかん]でした。[山川|やまかわ]さんと[大山|おおやま]さんは[来|き]ませんでした。[高木|たかぎ]さんは３０[分|ぷん]おそく[来|き]ました。"
+        ],
+        "vietnamese": [
+          "Mỗi sáng chúng tôi đều luyện hát. Buổi tập sáng nay bắt đầu từ 9 giờ 20 phút và kéo dài 1 tiếng. Anh/chị Yamakawa và anh/chị Ooyama đã không đến. Anh/chị Takagi đến muộn 30 phút."
+        ]
+      },
+      {
+        "questionNumbers": [3, 4, 5],
+        "title": "Đoạn văn 3",
+        "instruction": "Đọc đoạn hội thoại sau và chọn đáp án đúng cho các chỗ trống (ア), (イ), (ウ):",
+        "paragraphs": [
+          "パク：すみません、あの[上|うえ]にある[本|ほん]を[見|み]たいです。（ ア ）。",
+          "[店|みせ]の[人|ひと]：はい、わかりました。（ イ ）。",
+          "パク：あれです。あの『にほんご』と[書|か]いてある[本|ほん]です。",
+          "[店|みせ]の[人|ひと]：これですか。",
+          "パク：いいえ、かんじじゃなくてひらがなで『にほんご』と[書|か]いてある[本|ほん]です。",
+          "[店|みせ]の[人|ひと]：ああ、これですか。",
+          "パク：はい、それです。それはいくらですか。",
+          "[店|みせ]の[人|ひと]：３０００[円|えん]です。",
+          "パク：３０００[円|えん]ですか。ちょっと[高|たか]いですね。（ ウ ）すみません。",
+          "[店|みせ]の[人|ひと]：いいえ。またどうぞ。"
+        ],
+        "vietnamese": [
+          "Park: Xin lỗi, tôi muốn xem cuốn sách ở trên kia. ( ア ).",
+          "Nhân viên cửa hàng: Vâng, tôi hiểu rồi. ( イ ).",
+          "Park: Cuốn kia ạ. Cuốn sách có viết chữ \"にほんご\" ấy ạ.",
+          "Nhân viên cửa hàng: Cuốn này phải không ạ?",
+          "Park: Không, không phải chữ Hán mà là cuốn có viết \"にほんご\" bằng chữ Hiragana ạ.",
+          "Nhân viên cửa hàng: À, cuốn này phải không ạ?",
+          "Park: Vâng, đúng cuốn đó rồi. Cuốn đó bao nhiêu tiền ạ?",
+          "Nhân viên cửa hàng: 3.000 yên ạ.",
+          "Park: 3.000 yên cơ ạ? Hơi đắt nhỉ. ( ウ ) Xin lỗi nhé.",
+          "Nhân viên cửa hàng: Không có gì ạ. Lần sau lại ghé nhé."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "reading-01-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "きのう[買|か]ったかさはどんなかさですか。",
+        "options": [
+          "[高|たか]くておもいです。",
+          "[安|やす]いですが、おもいです。",
+          "かるくてきれいです。",
+          "きれいですが、[高|たか]いです。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "かるくてきれいです。",
+        "vietnamese": "Chiếc ô mua hôm qua là chiếc ô như thế nào? → Nhẹ và đẹp.",
+        "grammarPoint": "Tìm thông tin chi tiết",
+        "explanation": "B khen 「きれいなかさですね」 (chiếc ô đẹp nhỉ) và hỏi có đắt không, A phủ nhận 「いいえ」 rồi nói 「このかさはかるくていいです」 (chiếc ô này nhẹ nên thích lắm). Do đó chiếc ô mua hôm qua vừa nhẹ vừa đẹp."
+      },
+      {
+        "id": "reading-01-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "ただしいものはどれですか。",
+        "options": [
+          "れんしゅうを[休|やす]んだ[人|ひと]は３[人|にん]です。",
+          "れんしゅうは９[時|じ]２０[分|ぷん]から１[時|じ]までです。",
+          "[高木|たかぎ]さんは１[時間|じかん]れんしゅうしました。",
+          "[高木|たかぎ]さんは９[時|じ]５０[分|ぷん]にれんしゅうに[来|き]ました。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[高木|たかぎ]さんは９[時|じ]５０[分|ぷん]にれんしゅうに[来|き]ました。",
+        "vietnamese": "Câu nào đúng? → Anh/chị Takagi đã đến buổi tập lúc 9 giờ 50 phút.",
+        "grammarPoint": "Tính thời gian & đối chiếu thông tin",
+        "explanation": "Buổi tập bắt đầu lúc 9 giờ 20 phút (９時２０分から) và kéo dài 1 tiếng (đến 10 giờ 20). Anh/chị Takagi đến muộn 30 phút (３０分おそく来ました), nên thời gian đến là 9 giờ 50 phút."
+      },
+      {
+        "id": "reading-01-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "（ア）には[何|なに]を[入|い]れますか。",
+        "options": [
+          "とりますか",
+          "とりましょうか",
+          "とっていますか",
+          "とってくださいませんか"
+        ],
+        "correctOption": 4,
+        "fullSentence": "すみません、あの[上|うえ]にある[本|ほん]を[見|み]たいです。とってくださいませんか。",
+        "vietnamese": "Điền gì vào chỗ trống (ア)? → Xin lỗi, tôi muốn xem cuốn sách ở trên kia. Bạn lấy giúp tôi được không?",
+        "grammarPoint": "Vてくださいませんか (Nhờ vả lịch sự)",
+        "explanation": "Park muốn xem cuốn sách ở trên cao và nhờ nhân viên lấy giùm, nên dùng mẫu câu nhờ vả lịch sự 「とってくださいませんか」 (bạn có thể lấy giúp tôi được không)."
+      },
+      {
+        "id": "reading-01-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "（イ）には[何|なに]を[入|い]れますか。",
+        "options": [
+          "どの[本|ほん]ですか",
+          "どれが[本|ほん]ですか",
+          "これは[本|ほん]ですか",
+          "この[本|ほん]はありませんか"
+        ],
+        "correctOption": 1,
+        "fullSentence": "はい、わかりました。どの[本|ほん]ですか。",
+        "vietnamese": "Điền gì vào chỗ trống (イ)? → Vâng, tôi hiểu rồi. Cuốn sách nào ạ?",
+        "grammarPoint": "Điền câu hỏi vào hội thoại",
+        "explanation": "Ngay sau chỗ trống (イ), Park trả lời 「あれです。あの『にほんご』と書いてある本です」 (Cuốn kia ạ...). Vậy nhân viên cửa hàng đã hỏi lại xem khách muốn lấy cuốn sách nào: 「どの本ですか」."
+      },
+      {
+        "id": "reading-01-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "（ウ）には[何|なに]を[入|い]れますか。",
+        "options": [
+          "じゃ、それです",
+          "じゃ、いいです",
+          "じゃ、それにします",
+          "じゃ、そうしましょう"
+        ],
+        "correctOption": 2,
+        "fullSentence": "３０００[円|えん]ですか。ちょっと[高|たか]いですね。じゃ、いいです。すみません。",
+        "vietnamese": "Điền gì vào chỗ trống (ウ)? → 3.000 yên cơ ạ? Hơi đắt nhỉ. Vậy thì thôi ạ. Xin lỗi nhé.",
+        "grammarPoint": "Cách từ chối lịch sự (じゃ、いいです)",
+        "explanation": "Thấy giá 3.000 yên hơi đắt (ちょっと高いですね), Park từ chối không mua và xin lỗi, còn nhân viên đáp 「またどうぞ」 (lần sau lại ghé). 「じゃ、いいです」 dùng để từ chối lịch sự với nghĩa \"vậy thì thôi ạ\"."
+      }
+    ]
+  },
+  {
+    "id": "reading-02",
+    "skill": "reading",
+    "exerciseNumber": 2,
+    "title": "Bài 02",
+    "sourceTitle": "JLPT N5 – Reading Exercise 02",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-reading-exercise-2/",
+    "passages": [
+      {
+        "questionNumbers": [1],
+        "title": "Đoạn văn 1",
+        "instruction": "Đọc thông báo sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "アパートの[皆|みな]さんへ",
+          "[来週|らいしゅう]の[月曜日|げつようび]と[火曜日|かようび]の[午前|ごぜん]１０[時|じ]から[午後|ごご]５[時|じ]までエレベーターを[使|つか]わないでください。[階段|かいだん]を[使|つか]ってください。"
+        ],
+        "vietnamese": [
+          "Gửi mọi người trong khu chung cư,",
+          "Từ 10 giờ sáng đến 5 giờ chiều thứ Hai và thứ Ba tuần sau, xin đừng sử dụng thang máy. Hãy sử dụng cầu thang bộ."
+        ]
+      },
+      {
+        "questionNumbers": [2],
+        "title": "Đoạn văn 2",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "きのうのよる１０[時|じ]に[友|とも]だちのうちに[電話|でんわ]をしましたが、[友|とも]だちはいませんでした。１[時間|じかん]あとでもういちどかけました。でも[友|とも]だちはまだかえっていませんでした。わたしは１１[時|じ]ごろねました。"
+        ],
+        "vietnamese": [
+          "Lúc 10 giờ tối hôm qua tôi gọi điện đến nhà bạn nhưng bạn không có ở nhà. Một tiếng sau tôi gọi lại một lần nữa. Thế nhưng bạn vẫn chưa về. Tôi đi ngủ vào khoảng 11 giờ."
+        ]
+      },
+      {
+        "questionNumbers": [3, 4, 5],
+        "title": "Đoạn văn 3",
+        "instruction": "Đọc đoạn văn sau và chọn đáp án đúng cho các chỗ trống (ア), (イ), (ウ):",
+        "paragraphs": [
+          "[先月|せんげつ]わたしは[学校|がっこう]の[友達|ともだち]といっしょに、おきなわへ[旅行|りょこう]に[行|い]きました。わたしたちは、[旅行|りょこう]の[前|まえ]に、おきなわから[来|き]た[日本人|にほんじん]の[友達|ともだち]にいろいろ（ ア ）。[友達|ともだち]は、「おきなわはとうきょうよりずっと[南|みなみ]だから、とても[暑|あつ]いよ。（ イ ）、[夏|なつ]の[服|ふく]をたくさん[持|も]っていったほうがいい」と[言|い]いました。そのころとうきょうはまだ４[月|がつ]だったので、きおんが１４どぐらいでした。（ ウ ）、わたしはおしいれのおくから、[夏|なつ]の[洋服|ようふく]を[出|だ]して、かばんにいっぱい[入|い]れて[出|で]かけることにしました。２はく[３日|みっか]の[旅行|りょこう]ですが、[一日中|いちにちじゅう]、おきなわの[町|まち]をけんぶつしたり、[海|うみ]で[泳|およ]いだりするので、ようふくはたくさんあったほうがいいと[思|おも]ったのです。"
+        ],
+        "vietnamese": [
+          "Tháng trước tôi đã cùng bạn ở trường đi du lịch Okinawa. Trước chuyến đi, chúng tôi đã ( ア ) đủ thứ chuyện với người bạn Nhật đến từ Okinawa. Người bạn đó nói: \"Vì Okinawa nằm ở phía nam hơn Tokyo rất nhiều nên trời rất nóng đấy. ( イ ), cậu nên mang theo nhiều quần áo mùa hè\". Lúc đó ở Tokyo mới là tháng 4 nên nhiệt độ chỉ khoảng 14 độ. ( ウ ), tôi đã lấy quần áo mùa hè từ sâu trong tủ ra, xếp đầy vào túi rồi quyết định lên đường. Dù là chuyến đi 3 ngày 2 đêm, nhưng vì cả ngày sẽ đi tham quan thành phố Okinawa và bơi ở biển nên tôi nghĩ có nhiều quần áo vẫn tốt hơn."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "reading-02-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "アパートの[人|ひと]は、[来週|らいしゅう]の[月曜日|げつようび]と[火曜日|かようび]には、[外|そと]に[出|で]る[時|とき]、どうしますか。",
+        "options": [
+          "[来週|らいしゅう]の[月曜日|げつようび]の[午前|ごぜん]１１[時|じ]には、[階段|かいだん]を[使|つか]います。",
+          "[来週|らいしゅう]の[月曜日|げつようび]の[午後|ごご]３[時|じ]には、エレベーターを[使|つか]います。",
+          "[来週|らいしゅう]の[火曜日|かようび]の[午前|ごぜん]１１[時|じ]には、エレベーターを[使|つか]います。",
+          "[来週|らいしゅう]の[火曜日|かようび]の[午後|ごご]３[時|じ]には、[階段|かいだん]を[使|つか]いません。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[来週|らいしゅう]の[月曜日|げつようび]の[午前|ごぜん]１１[時|じ]には、[階段|かいだん]を[使|つか]います。",
+        "vietnamese": "Người sống trong chung cư sẽ làm gì khi ra ngoài vào thứ Hai và thứ Ba tuần sau? → Vào 11 giờ sáng thứ Hai tuần sau, họ sẽ dùng cầu thang bộ.",
+        "grammarPoint": "Đọc hiểu thông báo",
+        "explanation": "Thông báo ghi từ 10 giờ sáng đến 5 giờ chiều thứ Hai và thứ Ba tuần sau không được dùng thang máy mà phải dùng cầu thang bộ (階段を使ってください). 11 giờ sáng thứ Hai nằm trong khung giờ này nên phải đi thang bộ."
+      },
+      {
+        "id": "reading-02-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "Chọn câu đúng với nội dung đoạn văn:",
+        "options": [
+          "わたしはきのうのよる[友|とも]だちと[話|はな]したあとでねました。",
+          "わたしはきのうのよる[友|とも]だちに１かいしか[電話|でんわ]しませんでした。",
+          "わたしはきのうのよる[友|とも]だちと２かい[電話|でんわ]で[話|はな]しました。",
+          "わたしはきのうのよる[友|とも]だちと[電話|でんわ]で[話|はな]しませんでした。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "わたしはきのうのよる[友|とも]だちと[電話|でんわ]で[話|はな]しませんでした。",
+        "vietnamese": "Chọn câu đúng với nội dung đoạn văn → Tối hôm qua tôi đã không nói chuyện điện thoại với bạn.",
+        "grammarPoint": "Đối chiếu đúng/sai với đoạn văn",
+        "explanation": "Tác giả gọi điện lúc 10 giờ thì bạn không có nhà (いませんでした), 1 tiếng sau gọi lại thì bạn vẫn chưa về (まだかえっていませんでした). Do đó cả 2 lần đều không nói chuyện được với bạn."
+      },
+      {
+        "id": "reading-02-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "（ア）には[何|なに]を[入|い]れますか。",
+        "options": [
+          "[話|はな]しました",
+          "[答|こた]えました",
+          "[呼|よ]びました",
+          "[聞|き]きました"
+        ],
+        "correctOption": 4,
+        "fullSentence": "わたしたちは、[旅行|りょこう]の[前|まえ]に、おきなわから[来|き]た[日本人|にほんじん]の[友達|ともだち]にいろいろ[聞|き]きました。",
+        "vietnamese": "Điền gì vào chỗ trống (ア)? → Trước chuyến du lịch, chúng tôi đã hỏi nhiều điều từ người bạn Nhật đến từ Okinawa.",
+        "grammarPoint": "Động từ に聞く (Hỏi ai đó)",
+        "explanation": "Vì câu sau người bạn Okinawa đưa ra lời khuyên về thời tiết và quần áo, nên ở (ア) phải là hành động hỏi thông tin từ người bạn đó: 「友達にいろいろ聞きました」."
+      },
+      {
+        "id": "reading-02-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "（イ）には[何|なに]を[入|い]れますか。",
+        "options": [
+          "だから",
+          "それから",
+          "すると",
+          "だけど"
+        ],
+        "correctOption": 1,
+        "fullSentence": "おきなわはとうきょうよりずっと[南|みなみ]だから、とても[暑|あつ]いよ。だから、[夏|なつ]の[服|ふく]をたくさん[持|も]っていったほうがいい",
+        "vietnamese": "Điền gì vào chỗ trống (イ)? → Okinawa nằm ở phía nam hơn Tokyo nhiều nên rất nóng đấy. Vì vậy, cậu nên mang theo nhiều quần áo mùa hè.",
+        "grammarPoint": "Liên từ nguyên nhân – kết quả (だから)",
+        "explanation": "Vế trước nêu lý do \"Okinawa rất nóng\" (とても暑いよ), vế sau đưa ra lời khuyên \"nên mang nhiều quần áo mùa hè\", nên cần liên từ chỉ kết quả 「だから」 (vì vậy)."
+      },
+      {
+        "id": "reading-02-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "（ウ）には[何|なに]を[入|い]れますか。",
+        "options": [
+          "そうすると",
+          "ところが",
+          "それで",
+          "それに"
+        ],
+        "correctOption": 3,
+        "fullSentence": "それで、わたしはおしいれのおくから、[夏|なつ]の[洋服|ようふく]を[出|だ]して、かばんにいっぱい[入|い]れて[出|で]かけることにしました。",
+        "vietnamese": "Điền gì vào chỗ trống (ウ)? → Vì thế, tôi đã lấy quần áo mùa hè từ trong tủ ra, xếp đầy túi và quyết định lên đường.",
+        "grammarPoint": "Liên từ kết quả (それで)",
+        "explanation": "Do nghe bạn bảo Okinawa nóng trong khi Tokyo mới tháng 4 còn lạnh (14 độ), kết quả là tác giả phải lôi đồ mùa hè từ trong tủ ra để mang đi. 「それで」 (vì thế / do đó) nối nguyên nhân với hành động đã xảy ra."
+      }
+    ]
+  },
+  {
+    "id": "reading-03",
+    "skill": "reading",
+    "exerciseNumber": 3,
+    "title": "Bài 03",
+    "sourceTitle": "JLPT N5 – Reading Exercise 03",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-reading-exercise-3/",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3, 4],
+        "title": "Đoạn văn 1",
+        "instruction": "Đọc đoạn hội thoại ở thư viện sau và trả lời các câu hỏi từ 1 đến 4:",
+        "paragraphs": [
+          "[学生|がくせい]：すみません。この[本|ほん]をかりたいです。",
+          "としょかんの[人|ひと]：この[学校|がっこう]の[学生|がくせい]ですか。",
+          "[学生|がくせい]：はい。",
+          "としょかんの[人|ひと]：では、はじめにこのかみに[名前|なまえ]とじゅうしょと[電話|でんわ]ばんごうを[書|か]いてください。",
+          "[学生|がくせい]：はい。",
+          "としょかんの[人|ひと]：[書|か]きましたか。",
+          "[学生|がくせい]：はい。",
+          "としょかんの[人|ひと]：これはじしょですね。としょかんの[中|なか]でつかってください。",
+          "[学生|がくせい]：はい、わかりました。では、この７さつをかしてください。",
+          "としょかんの[人|ひと]：ああ、[学生|がくせい]は４さつまでです。",
+          "[学生|がくせい]：そうですか。では、この３さつはかりません。",
+          "としょかんの[人|ひと]：わかりました。では、こちらの[本|ほん]は２しゅうかん、ざっしは１しゅうかんでかえしてください。きょうは１５[日|にち]ですから、[_______]",
+          "[学生|がくせい]：はい、わかりました。"
+        ],
+        "vietnamese": [
+          "Sinh viên: Xin lỗi, em muốn mượn những cuốn sách này ạ.",
+          "Nhân viên thư viện: Em là sinh viên trường này phải không?",
+          "Sinh viên: Vâng ạ.",
+          "Nhân viên thư viện: Vậy trước tiên em hãy viết tên, địa chỉ và số điện thoại vào tờ giấy này.",
+          "Sinh viên: Vâng ạ.",
+          "Nhân viên thư viện: Em viết xong chưa?",
+          "Sinh viên: Rồi ạ.",
+          "Nhân viên thư viện: Quyển này là từ điển nhỉ. Em hãy sử dụng trong thư viện nhé.",
+          "Sinh viên: Vâng, em hiểu rồi. Vậy cho em mượn 7 quyển này ạ.",
+          "Nhân viên thư viện: À, sinh viên chỉ được mượn tối đa 4 quyển thôi.",
+          "Sinh viên: Vậy ạ? Thế thì em không mượn 3 quyển này nữa.",
+          "Nhân viên thư viện: Được rồi. Vậy sách ở đây em trả trong vòng 2 tuần, tạp chí thì 1 tuần nhé. Hôm nay là ngày 15 nên [_______]",
+          "Sinh viên: Vâng, em hiểu rồi ạ."
+        ]
+      },
+      {
+        "questionNumbers": [5],
+        "title": "Đoạn văn 2",
+        "instruction": "Đọc đoạn hội thoại sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "リン「むらたさん、ちょっといいですか。」",
+          "むらた「はい、なんですか。」",
+          "リン「[明日|あした][病院|びょういん]へ[行|い]きますから、じゅぎょうに[出|で]ません。[明日|あした]の[夜|よる][電話|でんわ]しますから、[宿題|しゅくだい]をおしえてください。」",
+          "むらた「はい、わかりました。」"
+        ],
+        "vietnamese": [
+          "Lin: \"Anh/chị Murata ơi, tôi hỏi chút được không?\"",
+          "Murata: \"Vâng, có chuyện gì thế?\"",
+          "Lin: \"Ngày mai tôi đi bệnh viện nên không tham gia buổi học. Tối mai tôi sẽ gọi điện nên nhờ anh/chị chỉ giúp bài tập về nhà nhé.\"",
+          "Murata: \"Vâng, tôi hiểu rồi.\""
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "reading-03-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "[_______] には[何|なに]を[入|い]れますか。",
+        "options": [
+          "[本|ほん]は２９[日|にち]、ざっしは２２[日|にち]です。",
+          "[本|ほん]は２２[日|にち]、ざっしは２９[日|にち]です。",
+          "[本|ほん]もざっしも２９[日|にち]です。",
+          "[本|ほん]もざっしも２２[日|にち]です。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[本|ほん]は２９[日|にち]、ざっしは２２[日|にち]です。",
+        "vietnamese": "Điền gì vào chỗ trống? → Sách trả vào ngày 29, còn tạp chí là ngày 22.",
+        "grammarPoint": "Tính ngày tháng trong đoạn văn",
+        "explanation": "Hôm nay là ngày 15 (きょうは１５日). Sách mượn 2 tuần (14 ngày): 15 + 14 = ngày 29; tạp chí mượn 1 tuần (7 ngày): 15 + 7 = ngày 22."
+      },
+      {
+        "id": "reading-03-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "この[学生|がくせい]は[何|なん]さつかりましたか。",
+        "options": [
+          "３さつ",
+          "４さつ",
+          "５さつ",
+          "６さつ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "４さつ",
+        "vietnamese": "Sinh viên này đã mượn bao nhiêu quyển? → 4 quyển.",
+        "grammarPoint": "Tìm số liệu chi tiết",
+        "explanation": "Ban đầu sinh viên muốn mượn 7 quyển (７さつ), nhưng nhân viên nói sinh viên chỉ được mượn tối đa 4 quyển (４さつまで), nên sinh viên bỏ lại 3 quyển (この３さつはかりません). Vậy sinh viên mượn 4 quyển."
+      },
+      {
+        "id": "reading-03-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "この[学生|がくせい]はとしょかんで[何|なに]をしましたか。",
+        "options": [
+          "[本|ほん]に[名前|なまえ]を[書|か]きました。",
+          "かみに[本|ほん]の[名前|なまえ]を[書|か]きました。",
+          "じしょをかりました。",
+          "[本|ほん]とざっしをかりました。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[本|ほん]とざっしをかりました。",
+        "vietnamese": "Sinh viên này đã làm gì ở thư viện? → Đã mượn sách và tạp chí.",
+        "grammarPoint": "Tìm thông tin chi tiết",
+        "explanation": "Nhân viên nói từ điển chỉ dùng trong thư viện (không được mượn), và cuối cùng dặn hạn trả cho sách và tạp chí (こちらの本は２しゅうかん、ざっしは１しゅうかん). Do đó sinh viên đã mượn sách và tạp chí."
+      },
+      {
+        "id": "reading-03-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "このとしょかんで[学生|がくせい]ができることは[何|なん]ですか。",
+        "options": [
+          "ざっしを２しゅうかんかりること",
+          "[本|ほん]を５さつかりること",
+          "[本|ほん]やざっしを４さつまでかりること",
+          "[本|ほん]とじしょを１しゅうかんかりること"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[本|ほん]やざっしを４さつまでかりること",
+        "vietnamese": "Điều sinh viên có thể làm ở thư viện này là gì? → Mượn tối đa 4 quyển sách hoặc tạp chí.",
+        "grammarPoint": "Hiểu quy định trong hội thoại",
+        "explanation": "Quy định của thư viện nêu rõ: từ điển chỉ dùng tại chỗ, sinh viên được mượn tối đa 4 quyển (学生は４さつまでです), sách 2 tuần và tạp chí 1 tuần. Chỉ đáp án 3 đúng quy định."
+      },
+      {
+        "id": "reading-03-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "ただしいものはどれですか。",
+        "options": [
+          "むらたさんはきょうしゅくだいをおしえます。",
+          "りんさんはきょうじゅぎょうを[休|やす]みます。",
+          "むらたさんはあしたびょういんへ[行|い]きます。",
+          "りんさんはむらたさんに[電話|でんわ]します。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "りんさんはむらたさんに[電話|でんわ]します。",
+        "vietnamese": "Câu nào đúng? → Lin sẽ gọi điện cho Murata.",
+        "grammarPoint": "Xác định chủ thể hành động",
+        "explanation": "Lin nói ngày mai (không phải hôm nay) mình đi bệnh viện nên nghỉ học và tối mai sẽ gọi điện cho Murata (明日の夜電話しますから). Do đó chỉ câu 4 là đúng."
+      }
+    ]
+  },
+  {
+    "id": "reading-04",
+    "skill": "reading",
+    "exerciseNumber": 4,
+    "title": "Bài 04",
+    "sourceTitle": "JLPT N5 – Reading Exercise 04",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-reading-exercise-04/",
+    "passages": [
+      {
+        "questionNumbers": [1],
+        "title": "Đoạn văn 1",
+        "instruction": "Đọc tờ rơi quảng cáo sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "[新|あたら]しいパン[屋|や]です！",
+          "[私|わたし]たちがまいあさこの[店|みせ]でパンを[作|つく]ります。[野菜|やさい]が[入|はい]っているパンもあります。ほかに、[甘|あま]いパンもあります。",
+          "１０[月|がつ][３日|みっか]の[月曜日|げつようび]からです。",
+          "１０[月|がつ][５日|いつか]まで[甘|あま]いパンを[安|やす]く[売|う]ります。",
+          "[皆|みな]さん、どうぞ[来|き]てください。"
+        ],
+        "vietnamese": [
+          "Tiệm bánh mì mới đây!",
+          "Mỗi sáng chúng tôi đều tự làm bánh mì tại tiệm này. Có cả bánh mì nhân rau củ. Ngoài ra cũng có cả bánh mì ngọt.",
+          "Khai trương từ thứ Hai ngày 3 tháng 10.",
+          "Đến hết ngày 5 tháng 10, chúng tôi sẽ bán giảm giá bánh mì ngọt.",
+          "Xin mời mọi người hãy ghé qua nhé."
+        ]
+      },
+      {
+        "questionNumbers": [2],
+        "title": "Đoạn văn 2",
+        "instruction": "Đọc đoạn văn ngắn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "わたしのうちにくろいねことちゃいろのいぬがいます。どちらもとてもかわいいです。いつも[外|そと]であそんでいます。"
+        ],
+        "vietnamese": [
+          "Nhà tôi có một con mèo đen và một con chó màu nâu. Cả hai con đều rất dễ thương. Chúng luôn chơi đùa ở bên ngoài."
+        ]
+      },
+      {
+        "questionNumbers": [3, 4],
+        "title": "Đoạn văn 3",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi 3 và 4:",
+        "paragraphs": [
+          "[田中|たなか]さんは[絵|え]を[見|み]るのが[好|す]きです。[一人|ひとり]でゆっくりと[好|す]きな[絵|え]を[見|み]るために、[今年|ことし]は５[月|がつ]の[休|やす]みに[外国|がいこく]へ[行|い]くことにしました。でも、[一人|ひとり]で[飛行機|ひこうき]に[乗|の]るのははじめてで、[少|すこ]し[心配|しんぱい]でした。[旅行|りょこう]した[国|くに]では、[日本|にほん]と[時間|じかん]が[違|ちが]うので、はじめは[少|すこ]しねむくなりました。また[食|た]べ[物|もの]もからかったので、[水|みず]をたくさん[飲|の]みすぎて、お[腹|なか]が[痛|いた]くなってしまいました。でも、[見|み]たかった[絵|え]をゆっくり[見|み]ることができたので、そんなことはすぐ[忘|わす]れてしまいました。[田中|たなか]さんは、[旅行中|りょこうちゅう]に[友達|ともだち]になった[人|ひと]は、[今|いま]でも[手紙|てがみ]を[書|か]いています。"
+        ],
+        "vietnamese": [
+          "Anh/chị Tanaka thích xem tranh. Để có thể một mình thong thả ngắm những bức tranh mình thích, năm nay vào kỳ nghỉ tháng 5 anh/chị ấy đã quyết định đi nước ngoài. Tuy nhiên, vì là lần đầu tiên đi máy bay một mình nên cũng hơi lo lắng. Ở đất nước du lịch, do múi giờ khác với Nhật Bản nên ban đầu hơi buồn ngủ. Hơn nữa đồ ăn lại cay nên uống quá nhiều nước dẫn đến bị đau bụng. Nhưng vì đã có thể thong thả ngắm những bức tranh muốn xem nên anh/chị ấy quên ngay những chuyện đó. Đến tận bây giờ, anh/chị Tanaka vẫn viết thư cho người đã kết bạn trong chuyến du lịch."
+        ]
+      },
+      {
+        "questionNumbers": [5],
+        "title": "Đoạn văn 4",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "わたしの[家|いえ]から[会社|かいしゃ]までちかてつでもバスでも[行|い]ける。バスはやすいが、[乗|の]るところまで[遠|とお]いし、[長|なが]い[時間|じかん][待|ま]たなければならない。ちかてつはバスにくらべると[高|たか]いが、[駅|えき]は[近|ちか]い。さいきんは[運動|うんどう]のために[天気|てんき]のいい[日|ひ]だけは[遠|とお]くまで[歩|ある]いてバスに[乗|の]ることにしている。"
+        ],
+        "vietnamese": [
+          "Từ nhà tôi đến công ty đi bằng tàu điện ngầm hay xe buýt đều được. Xe buýt thì rẻ nhưng bến xe lại xa và phải chờ lâu. Tàu điện ngầm đắt hơn so với xe buýt nhưng nhà ga lại gần. Gần đây, để tập thể dục nên chỉ những ngày đẹp trời tôi mới quyết định đi bộ ra xa để bắt xe buýt."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "reading-04-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "ただしいものはどれですか。",
+        "options": [
+          "[毎週|まいしゅう][月曜日|げつようび]はパンが[安|やす]いです。",
+          "パンはまいばん[店|みせ]で[作|つく]ります。",
+          "１０[月|がつ][３日|みっか]からいろいろなパンを[売|う]ります。",
+          "[野菜|やさい]が[入|はい]っているパンは[甘|あま]いです。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "１０[月|がつ][３日|みっか]からいろいろなパンを[売|う]ります。",
+        "vietnamese": "Câu nào đúng? → Từ ngày 3 tháng 10 cửa hàng sẽ bán nhiều loại bánh mì.",
+        "grammarPoint": "Đọc hiểu tờ rơi quảng cáo",
+        "explanation": "Tờ rơi thông báo tiệm mở cửa từ thứ Hai 3/10 (１０月３日の月曜日からです) với bánh mì nhân rau củ, bánh mì ngọt... Giảm giá chỉ từ 3/10 đến 5/10 và bánh được làm mỗi sáng (まいあさ), nên đáp án 3 đúng."
+      },
+      {
+        "id": "reading-04-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "ただしいものはどれですか。",
+        "options": [
+          "ねこもいぬもくろいです。",
+          "ねこもいぬもかわいいです。",
+          "ねこは[外|そと]であそびますが、いぬはあそびません。",
+          "ねこはくろくないですが、いぬはくろいです。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "ねこもいぬもかわいいです。",
+        "vietnamese": "Câu nào đúng? → Cả mèo và chó đều dễ thương.",
+        "grammarPoint": "Tìm thông tin chi tiết (どちらも)",
+        "explanation": "Đoạn văn viết 「くろいねことちゃいろのいぬがいます。どちらもとてもかわいいです」 (có mèo đen và chó nâu, cả hai đều rất dễ thương). Vậy cả mèo lẫn chó đều dễ thương."
+      },
+      {
+        "id": "reading-04-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "[田中|たなか]さんはどんなことが[好|す]きですか。",
+        "options": [
+          "[友達|ともだち]と[美術館|びじゅつかん]に[行|い]くこと",
+          "[一人|ひとり]でゆっくり[絵|え]を[見|み]ること",
+          "５[月|がつ]の[休|やす]みに[旅行|りょこう]に[行|い]くこと",
+          "[外国|がいこく]に[行|い]って[友達|ともだち]に[手紙|てがみ]を[書|か]くこと"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[一人|ひとり]でゆっくり[絵|え]を[見|み]ること",
+        "vietnamese": "Anh/chị Tanaka thích việc gì? → Một mình thong thả xem tranh.",
+        "grammarPoint": "Tìm thông tin chi tiết",
+        "explanation": "Ngay hai câu đầu bài nêu rõ: 「田中さんは絵を見るのが好きです。一人でゆっくりと好きな絵を見るために...」 (Tanaka thích xem tranh, muốn một mình thong thả ngắm những bức tranh yêu thích)."
+      },
+      {
+        "id": "reading-04-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "[田中|たなか]さんは[旅行|りょこう]に[行|い]く[前|まえ]にどんなことが[心配|しんぱい]でしたか。",
+        "options": [
+          "はじめて[一人|ひとり]で[飛行機|ひこうき]に[乗|の]ること",
+          "[食|た]べ[物|もの]がからくて[水|みず]を[飲|の]みすぎること",
+          "[旅行|りょこう]した[国|くに]でねむくなってしまうこと",
+          "[水|みず]を[飲|の]みすぎてお[腹|なか]が[痛|いた]くなること"
+        ],
+        "correctOption": 1,
+        "fullSentence": "はじめて[一人|ひとり]で[飛行機|ひこうき]に[乗|の]ること",
+        "vietnamese": "Trước khi đi du lịch, anh/chị Tanaka đã lo lắng điều gì? → Việc lần đầu tiên đi máy bay một mình.",
+        "grammarPoint": "Tìm lý do & mốc thời gian",
+        "explanation": "Đoạn văn viết 「一人で飛行機に乗るのははじめてで、少し心配でした」 (lần đầu tiên đi máy bay một mình nên hơi lo lắng). Các chuyện buồn ngủ hay đau bụng xảy ra sau khi đã đến nơi."
+      },
+      {
+        "id": "reading-04-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "ただしいものはどれですか。",
+        "options": [
+          "この[人|ひと]はいつもバスに[乗|の]る",
+          "この[人|ひと]はいつもちかてつに[乗|の]る",
+          "この[人|ひと]は[雨|あめ]の[日|ひ]はバスに[乗|の]る",
+          "この[人|ひと]は[雨|あめ]の[日|ひ]はちかてつに[乗|の]る"
+        ],
+        "correctOption": 4,
+        "fullSentence": "この[人|ひと]は[雨|あめ]の[日|ひ]はちかてつに[乗|の]る",
+        "vietnamese": "Câu nào đúng? → Người này đi tàu điện ngầm vào những ngày mưa.",
+        "grammarPoint": "Suy luận từ điều kiện (〜だけは)",
+        "explanation": "Tác giả viết 「天気のいい日だけは遠くまで歩いてバスに乗ることにしている」 (chỉ những ngày đẹp trời mới đi bộ để bắt xe buýt). Suy ra những ngày trời xấu như ngày mưa, người này đi tàu điện ngầm."
+      }
+    ]
+  },
+  {
+    "id": "reading-05",
+    "skill": "reading",
+    "exerciseNumber": 5,
+    "title": "Bài 05",
+    "sourceTitle": "JLPT N5 – Reading Exercise 05",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-reading-exercise-05/",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3],
+        "title": "Đoạn văn 1",
+        "instruction": "Đọc đoạn hội thoại tại nhà ga sau và trả lời các câu hỏi từ 1 đến 3:",
+        "paragraphs": [
+          "すずき「あのう、すみません。きのう[電車|でんしゃ]にかさをわすれました。」",
+          "[駅|えき]の[人|ひと]「どこに[行|い]く[電車|でんしゃ]ですか。」",
+          "すずき「さくら[駅|えき]に[行|い]く[電車|でんしゃ]です。９[時|じ]１５[分|ふん]につばき[駅|えき]でのって、あやめ[駅|えき]でおりました。」",
+          "[駅|えき]の[人|ひと]「そうですか。どんなかさですか。」",
+          "すずき「[長|なが]くて[大|おお]きいかさです。いろはくろです。」",
+          "[駅|えき]の[人|ひと]「[長|なが]くてくろいかさですね。」",
+          "すずき「はい。」",
+          "[駅|えき]の[人|ひと]「ちょっとまってください…これはみじかいですね…あ、ありました。えー、２[本|ほん]あります。かさには[名前|なまえ]が[書|か]いてありますか。」",
+          "すずき「はい、すずきと[書|か]いてあります。」",
+          "[駅|えき]の[人|ひと]「すずき……。ああ、こちらですね。」",
+          "すずき「そうです。_______！ありがとうございました。」"
+        ],
+        "vietnamese": [
+          "Suzuki: \"À, xin lỗi. Hôm qua tôi để quên ô trên tàu điện.\"",
+          "Nhân viên nhà ga: \"Chuyến tàu đi đâu ạ?\"",
+          "Suzuki: \"Tàu đi ga Sakura. Tôi lên ở ga Tsubaki lúc 9 giờ 15 phút và xuống ở ga Ayame.\"",
+          "Nhân viên nhà ga: \"Vậy ạ. Chiếc ô trông như thế nào ạ?\"",
+          "Suzuki: \"Là chiếc ô dài và to. Màu đen ạ.\"",
+          "Nhân viên nhà ga: \"Một chiếc ô dài màu đen đúng không ạ?\"",
+          "Suzuki: \"Vâng.\"",
+          "Nhân viên nhà ga: \"Xin chờ một chút... chiếc này thì ngắn nhỉ... à, có rồi. Ừm, có 2 chiếc. Trên ô có ghi tên không ạ?\"",
+          "Suzuki: \"Có ạ, có ghi là Suzuki.\"",
+          "Nhân viên nhà ga: \"Suzuki... À, là chiếc này đúng không ạ?\"",
+          "Suzuki: \"Đúng rồi. _______! Cảm ơn anh/chị rất nhiều.\""
+        ]
+      },
+      {
+        "questionNumbers": [4],
+        "title": "Đoạn văn 2",
+        "instruction": "Đọc trang nhật ký sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "[王|おう]さんの[日記|にっき]",
+          "[昨日|きのう]なおこさんと[銀座|ぎんざ]のデパートに[行|い]った。なおこさんと１０[時|じ]に[駅|えき]の[西口|にしぐち]で[会|あ]う[約束|やくそく]をしていたが、１０[時|じ][半|はん]になっても、なおこさんは[来|こ]なかった。[東口|ひがしぐち]とまちがえたかもしれないと[思|おも]って、[東口|ひがしぐち]のほうへ[行|い]ってみたが、やはりなおこさんはいなかった。おかしいと[思|おも]ってなおこさんの[家|いえ]に[電話|でんわ]をしたら、なおこさんはまだ[家|いえ]にいて、１２[時|じ]の[約束|やくそく]だと[思|おも]っていたと[言|い]った。なおこさんがすぐ[出|で]てきてくれたので、１１[時|じ]には[会|あ]うことができた。"
+        ],
+        "vietnamese": [
+          "Nhật ký của anh/chị Vương",
+          "Hôm qua tôi đã đi trung tâm thương mại ở Ginza cùng Naoko. Tôi hẹn gặp Naoko ở cửa Tây nhà ga lúc 10 giờ, nhưng đến 10 giờ rưỡi vẫn không thấy Naoko tới. Nghĩ có khi cậu ấy nhầm sang cửa Đông nên tôi thử sang phía cửa Đông xem, nhưng quả nhiên Naoko không có ở đó. Thấy kỳ lạ nên tôi gọi điện về nhà Naoko thì cậu ấy vẫn đang ở nhà và bảo rằng cứ tưởng hẹn lúc 12 giờ. Vì Naoko đã ra ngay lập tức nên đến 11 giờ chúng tôi đã gặp được nhau."
+        ]
+      },
+      {
+        "questionNumbers": [5],
+        "title": "Đoạn văn 3",
+        "instruction": "Đọc đoạn văn ngắn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "まち[子|こ]さんは[４年|よねん][前|まえ]におんがくをべんきょうしに[外国|がいこく]へ[行|い]きました。それまでぎんこうにつとめていました。２[年前|ねんまえ]に[日本|にほん]にかえってきました。それからずっとギターをおしえています。"
+        ],
+        "vietnamese": [
+          "Chị Machiko đã đi nước ngoài học nhạc cách đây 4 năm. Trước đó chị làm việc ở ngân hàng. Cách đây 2 năm chị đã trở về Nhật Bản. Từ đó đến nay chị luôn dạy đàn guitar."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "reading-05-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "_______ には[何|なに]を[入|い]れますか。",
+        "options": [
+          "けっこうです",
+          "こちらこそ",
+          "いいですね",
+          "よかった"
+        ],
+        "correctOption": 4,
+        "fullSentence": "そうです。よかった！ありがとうございました。",
+        "vietnamese": "Điền gì vào chỗ trống? → Đúng rồi. May quá! Cảm ơn anh/chị rất nhiều.",
+        "grammarPoint": "Biểu đạt cảm xúc trong hội thoại (よかった)",
+        "explanation": "Tìm lại được chiếc ô bị bỏ quên trên tàu nên Suzuki cảm thấy nhẹ nhõm và thốt lên 「よかった！」 (May quá!)."
+      },
+      {
+        "id": "reading-05-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "[今日|きょう]すずきさんはどうして[駅|えき]の[人|ひと]と[話|はな]しましたか。",
+        "options": [
+          "かさに[名前|なまえ]を[書|か]いたから",
+          "かさをわすれたから",
+          "[電車|でんしゃ]にのりたかったから",
+          "さくら[駅|えき]に[行|い]きたかったから"
+        ],
+        "correctOption": 2,
+        "fullSentence": "かさをわすれたから",
+        "vietnamese": "Tại sao hôm nay anh/chị Suzuki lại nói chuyện với nhân viên nhà ga? → Vì đã để quên ô.",
+        "grammarPoint": "Tìm nguyên nhân (どうして〜から)",
+        "explanation": "Ngay câu mở đầu, Suzuki nói 「きのう電車にかさをわすれました」 (Hôm qua tôi để quên ô trên tàu điện). Đây chính là lý do đến hỏi nhân viên nhà ga."
+      },
+      {
+        "id": "reading-05-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "すずきさんのかさはつぎのどれですか。",
+        "options": [
+          "みじかいかさで、[名前|なまえ]が[書|か]いてあります。",
+          "くろいかさで、[名前|なまえ]が[書|か]いてあります。",
+          "[長|なが]いかさで、[名前|なまえ]は[書|か]いてありません。",
+          "[大|おお]きいかさで、[名前|なまえ]は[書|か]いてありません。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "くろいかさで、[名前|なまえ]が[書|か]いてあります。",
+        "vietnamese": "Chiếc ô của anh/chị Suzuki là chiếc nào dưới đây? → Là chiếc ô màu đen và có viết tên.",
+        "grammarPoint": "Tổng hợp đặc điểm chi tiết",
+        "explanation": "Suzuki mô tả chiếc ô của mình vừa dài, to, màu đen (長くて大きいかさ、いろはくろ) và có ghi tên \"Suzuki\" trên đó (すずきと書いてあります). Do đó đáp án 2 chính xác."
+      },
+      {
+        "id": "reading-05-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "[王|おう]さんはどうしてなおこさんと１０[時|じ]に[会|あ]うことができなかったのですか。",
+        "options": [
+          "[王|おう]さんが[西口|にしぐち]と[東口|ひがしぐち]をまちがえていたからです。",
+          "[王|おう]さんが１０[時|じ]と１１[時|じ]をまちがえていたからです。",
+          "なおこさんが[西口|にしぐち]と[東口|ひがしぐち]をまちがえていたからです。",
+          "なおこさんが１０[時|じ]と１２[時|じ]をまちがえていたからです。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "なおこさんが１０[時|じ]と１２[時|じ]をまちがえていたからです。",
+        "vietnamese": "Tại sao anh/chị Vương không gặp được Naoko lúc 10 giờ? → Vì Naoko đã nhầm giữa 10 giờ và 12 giờ.",
+        "grammarPoint": "Tìm nguyên nhân sự việc",
+        "explanation": "Nhật ký ghi rõ: hai người hẹn lúc 10 giờ nhưng khi gọi điện về nhà thì Naoko nói rằng cứ tưởng hẹn lúc 12 giờ (１２時の約束だと思っていたと言った)."
+      },
+      {
+        "id": "reading-05-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "まち[子|こ]さんは[今|いま][何|なに]をしていますか。",
+        "options": [
+          "[日本|にほん]でぎんこうにつとめています。",
+          "[外国|がいこく]でぎんこうにつとめています。",
+          "[日本|にほん]でギターをおしえています。",
+          "[外国|がいこく]でギターをおしえています。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[日本|にほん]でギターをおしえています。",
+        "vietnamese": "Hiện tại chị Machiko đang làm gì? → Đang dạy đàn guitar ở Nhật Bản.",
+        "grammarPoint": "Theo dõi trình tự thời gian",
+        "explanation": "Chị Machiko về Nhật từ 2 năm trước (２年前に日本にかえってきました) và từ đó đến nay luôn dạy guitar (それからずっとギターをおしえています). Vậy hiện tại chị đang dạy guitar ở Nhật."
+      }
+    ]
+  },
+  {
+    "id": "reading-06",
+    "skill": "reading",
+    "exerciseNumber": 6,
+    "title": "Bài 06",
+    "sourceTitle": "JLPT N5 – Reading Exercise 06",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-reading-exercise-06/",
+    "passages": [
+      {
+        "questionNumbers": [1],
+        "title": "Đoạn văn 1",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "[土曜日|どようび]と[日曜日|にちようび]は[忙|いそが]しくないです。わたしは１０[時|じ]ごろ[起|お]きます。そして、[朝|あさ]ごはんを[食|た]べます。それから、[区|く]のたいいくかんでうんどうをします。ゆうがた[近|ちか]くのスーパーへ[行|い]きます。[肉|にく]や[野菜|やさい]や[牛乳|ぎゅうにゅう]などを[買|か]います。ときどき[友達|ともだち]といっしょに[国|くに]の[料理|りょうり]を[作|つく]ります。そして、いっしょに[宿題|しゅくだい]をします。",
+          "[一週間|いっしゅうかん]はとてもはやいです。[毎日|まいにち][同|おな]じせいかつです。しかし、このせいかつはたのしいです。"
+        ],
+        "vietnamese": [
+          "Thứ Bảy và Chủ Nhật tôi không bận rộn. Tôi thức dậy vào khoảng 10 giờ. Sau đó tôi ăn sáng. Tiếp theo tôi tập thể dục ở nhà thi đấu của quận. Chiều tối tôi đi siêu thị gần nhà. Tôi mua thịt, rau củ, sữa bò và nhiều thứ khác. Thỉnh thoảng tôi cùng bạn nấu món ăn quê nhà. Rồi cùng nhau làm bài tập về nhà.",
+          "Một tuần trôi qua thật nhanh. Ngày nào sinh hoạt cũng giống nhau. Tuy nhiên, cuộc sống này rất vui."
+        ]
+      },
+      {
+        "questionNumbers": [2, 3, 4, 5],
+        "title": "Đoạn văn 2",
+        "instruction": "Đọc đoạn hội thoại sau và trả lời các câu hỏi từ 2 đến 5:",
+        "paragraphs": [
+          "Ａ「このおんがくはとてもいいですよ。いっしょに[聞|き]きましょう。テープレコーダーはありますか。」",
+          "Ｂ「ええ。[後|うし]ろにありますよ。」",
+          "Ａ「これは（ ア ）つかいますか。おしえてください。」",
+          "Ｂ「はじめに、そのボタンをおしてください。」",
+          "Ａ「（ イ ）。」",
+          "Ｂ「いいえ、あおいボタンです。」",
+          "Ａ「ああ、わかりました。（ ウ ）[白|しろ]いボタンですか。」",
+          "Ｂ「いいえ、その[前|まえ]に、ここにテープを[入|い]れてください。」",
+          "Ａ「はい、[入|い]れました。これでいいですか。」"
+        ],
+        "vietnamese": [
+          "A: \"Bản nhạc này hay lắm đấy. Chúng ta cùng nghe nhé. Bạn có máy nghe băng không?\"",
+          "B: \"Có, ở phía sau đấy.\"",
+          "A: \"Cái này sử dụng ( ア )? Chỉ cho mình với.\"",
+          "B: \"Đầu tiên, hãy ấn nút đó đi.\"",
+          "A: \"( イ ).\"",
+          "B: \"Không, là nút màu xanh cơ.\"",
+          "A: \"À, hiểu rồi. ( ウ ) là nút màu trắng phải không?\"",
+          "B: \"Không, trước đó hãy cho băng vào đây đã.\"",
+          "A: \"Rồi, mình cho vào rồi. Thế này được chưa?\""
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "reading-06-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "この[人|ひと]のせいかつとあわないものはどれですか。",
+        "options": [
+          "しゅうまつはひまではありません。",
+          "[朝|あさ]ごはんを[食|た]べたあと、うんどうをします。",
+          "ちかくのスーパーでやさいやミルクなどを[買|か]います。",
+          "[友達|ともだち]といっしょに[料理|りょうり]を[作|つく]ったり、[宿題|しゅくだい]をしたりします。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "しゅうまつはひまではありません。",
+        "vietnamese": "Điều nào KHÔNG khớp với sinh hoạt của người này? → Cuối tuần không rảnh rỗi.",
+        "grammarPoint": "Tìm thông tin KHÔNG đúng (あわないもの)",
+        "explanation": "Câu đầu đoạn văn nói 「土曜日と日曜日は忙しくないです」 (Thứ Bảy và Chủ Nhật không bận, tức là cuối tuần rảnh rỗi). Vì vậy câu 1 \"cuối tuần không rảnh\" (しゅうまつはひまではありません) trái ngược với nội dung bài."
+      },
+      {
+        "id": "reading-06-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "（ア）には[何|なに]を[入|い]れますか。",
+        "options": [
+          "なぜ",
+          "どう",
+          "どんなに",
+          "なにが"
+        ],
+        "correctOption": 2,
+        "fullSentence": "これはどうつかいますか。おしえてください。",
+        "vietnamese": "Điền gì vào chỗ trống (ア)? → Cái này sử dụng như thế nào? Hãy chỉ cho tôi với.",
+        "grammarPoint": "Từ để hỏi cách thức (どう)",
+        "explanation": "A đang hỏi cách sử dụng máy nghe băng và ngay sau đó B hướng dẫn từng bước thao tác. Để hỏi \"như thế nào / bằng cách nào\" trước động từ 「つかいますか」, dùng 「どう」."
+      },
+      {
+        "id": "reading-06-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "（イ）には[何|なに]を[入|い]れますか。",
+        "options": [
+          "これですね",
+          "どれですか",
+          "あおいボタンですね",
+          "ええ、そうです"
+        ],
+        "correctOption": 1,
+        "fullSentence": "これですね。",
+        "vietnamese": "Điền gì vào chỗ trống (イ)? → Là nút này đúng không?",
+        "grammarPoint": "Điền câu xác nhận vào hội thoại",
+        "explanation": "B bảo ấn \"nút đó\" (そのボタン), A chỉ tay vào một nút để xác nhận 「これですね」 (Nút này phải không?), nên B mới phủ nhận và sửa lại: 「いいえ、あおいボタンです」 (Không, nút màu xanh cơ)."
+      },
+      {
+        "id": "reading-06-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "（ウ）には[何|なに]を[入|い]れますか。",
+        "options": [
+          "それは",
+          "つぎから",
+          "つぎに",
+          "それでは"
+        ],
+        "correctOption": 3,
+        "fullSentence": "ああ、わかりました。つぎに[白|しろ]いボタンですか。",
+        "vietnamese": "Điền gì vào chỗ trống (ウ)? → À, hiểu rồi. Tiếp theo là nút màu trắng phải không?",
+        "grammarPoint": "Từ nối chỉ trình tự (はじめに → つぎに)",
+        "explanation": "Trước đó B đã hướng dẫn bước đầu tiên bằng 「はじめに」 (đầu tiên), nên khi hỏi bước kế tiếp, A dùng 「つぎに」 (tiếp theo)."
+      },
+      {
+        "id": "reading-06-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "ただしいものはどれですか。",
+        "options": [
+          "[白|しろ]いボタンをおしてから、テープを[入|い]れます。",
+          "[白|しろ]いボタンをおしてから、あおいボタンをおします。",
+          "テープを[入|い]れてから、あおいボタンをおします。",
+          "あおいボタンをおしてから、テープを[入|い]れます。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "あおいボタンをおしてから、テープを[入|い]れます。",
+        "vietnamese": "Câu nào đúng? → Sau khi ấn nút màu xanh thì cho băng vào.",
+        "grammarPoint": "Hiểu thứ tự thao tác (〜てから)",
+        "explanation": "Theo hướng dẫn của B: đầu tiên ấn nút xanh (はじめに…あおいボタンです), rồi trước khi ấn nút trắng phải cho băng vào (その前に、ここにテープを入れてください). Vậy thứ tự là ấn nút xanh rồi mới cho băng vào."
+      }
+    ]
+  },
+  {
+    "id": "reading-07",
+    "skill": "reading",
+    "exerciseNumber": 7,
+    "title": "Bài 07",
+    "sourceTitle": "JLPT N5 – Reading Exercise 07",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-reading-exercise-07/",
+    "passages": [
+      {
+        "questionNumbers": [1],
+        "title": "Đoạn văn 1",
+        "instruction": "Đọc đoạn hội thoại hỏi đường sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "ａ「すみません、こうばんはどこですか。」",
+          "ｂ「こうばんですか。そこにはしがありますね。そのはしをわたってまっすぐ[行|い]ってください。[左側|ひだりがわ]にありますよ。」",
+          "ａ「そうですか。ここからどれぐらいかかりますか。」",
+          "ｂ「そうですね。５[分|ふん]ぐらいでしょう。」"
+        ],
+        "vietnamese": [
+          "a: \"Xin lỗi, đồn cảnh sát ở đâu vậy ạ?\"",
+          "b: \"Đồn cảnh sát ạ? Ở đằng kia có cây cầu đúng không? Bạn đi qua cây cầu đó rồi đi thẳng nhé. Nó ở phía bên trái đấy.\"",
+          "a: \"Vậy ạ. Từ đây mất khoảng bao lâu ạ?\"",
+          "b: \"Để xem nào. Chắc khoảng 5 phút đấy.\""
+        ]
+      },
+      {
+        "questionNumbers": [2, 3, 4, 5],
+        "title": "Đoạn văn 2",
+        "instruction": "Đọc đoạn hội thoại điện thoại sau và trả lời các câu hỏi từ 2 đến 5:",
+        "paragraphs": [
+          "すずき「もしもし、ヤンさんですか。すずきです。あした、いっしょに[東山|ひがしやま]こうえんへ[行|い]きませんか。わたしはよくさんぽをしますが、ひろくてきれいですよ。」",
+          "ヤン「いいですね。でも、[東山|ひがしやま]こうえんへどう[行|い]きますか。わたしはわかりません。」",
+          "すずき「じゃ、あした[東山駅|ひがしやまえき]で[会|あ]いましょう。」",
+          "ヤン「[何時|なんじ]にしますか。」",
+          "すずき「１０[時|じ]はどうですか。」",
+          "ヤン「（ ア ）。９[時|じ][半|はん]はどうですか。」",
+          "すずき「いいですよ。[駅|えき]の[前|まえ]にきっさてんがあるから、その[前|まえ]で（ イ ）。」",
+          "ヤン「わかりました。ひるごはんをもって[行|い]きますか。」",
+          "すずき「こうえんのちかくにいいレストランがあるから、そこでいっしょに[食|た]べませんか。[駅|えき]の[前|まえ]のきっさてんは[高|たか]いですが、こうえんのちかくのレストランは[安|やす]くておいしいですよ。」",
+          "ヤン「それはいいですね。じゃ、そうしましょう。」"
+        ],
+        "vietnamese": [
+          "Suzuki: \"A lô, có phải bạn Yan không? Mình là Suzuki đây. Ngày mai cùng đi công viên Higashiyama không? Mình hay đi dạo ở đó, rộng và đẹp lắm đấy.\"",
+          "Yan: \"Hay quá nhỉ. Nhưng đi đến công viên Higashiyama như thế nào? Mình không biết đường.\"",
+          "Suzuki: \"Vậy ngày mai chúng ta gặp nhau ở ga Higashiyama nhé.\"",
+          "Yan: \"Mấy giờ thì được?\"",
+          "Suzuki: \"10 giờ thì sao?\"",
+          "Yan: \"( ア ). 9 giờ rưỡi thì sao?\"",
+          "Suzuki: \"Được đấy. Trước nhà ga có quán cà phê nên mình sẽ ( イ ) ở trước đó nhé.\"",
+          "Yan: \"Mình hiểu rồi. Có cần mang theo cơm trưa không?\"",
+          "Suzuki: \"Gần công viên có nhà hàng ngon lắm, chúng ta cùng ăn ở đó nhé? Quán cà phê trước nhà ga thì đắt, nhưng nhà hàng gần công viên vừa rẻ vừa ngon đấy.\"",
+          "Yan: \"Thế thì tuyệt quá. Vậy quyết định thế nhé.\""
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "reading-07-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "ただしいものはどれですか。",
+        "options": [
+          "はしはこうばんの[左|ひだり]にあります。",
+          "こうばんははしのよこにあります。",
+          "こうばんははしのむこうにあります。",
+          "はしはここから５[分|ふん]ぐらいかかります。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "こうばんははしのむこうにあります。",
+        "vietnamese": "Câu nào đúng? → Đồn cảnh sát nằm ở phía bên kia cây cầu.",
+        "grammarPoint": "Xác định vị trí & chỉ đường",
+        "explanation": "Người chỉ đường nói 「そのはしをわたってまっすぐ行ってください」 (hãy băng qua cây cầu đó rồi đi thẳng). Điều đó có nghĩa là đồn cảnh sát ở phía bên kia cây cầu (はしのむこうにあります)."
+      },
+      {
+        "id": "reading-07-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "やんさんとすずきさんははじめて[東山|ひがしやま]こうえんへ[行|い]きますか。",
+        "options": [
+          "ヤンさんもすずきさんもはじめてです。",
+          "ヤンさんもすずきさんも[前|まえ]に[行|い]きました。",
+          "ヤンさんははじめてですが、すずきさんは[前|まえ]に[行|い]きました。",
+          "すずきさんははじめてですが、やんさんは[前|まえ]に[行|い]きました。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "ヤンさんははじめてですが、すずきさんは[前|まえ]に[行|い]きました。",
+        "vietnamese": "Yan và Suzuki có phải lần đầu đi công viên Higashiyama không? → Yan là lần đầu, còn Suzuki đã đi trước đây rồi.",
+        "grammarPoint": "Suy luận từ chi tiết hội thoại",
+        "explanation": "Suzuki nói mình thường đi dạo ở công viên đó (よくさんぽをします), chứng tỏ đã đi nhiều lần. Ngược lại, Yan không biết đường đi đến công viên (どう行きますか。わたしはわかりません), nên đây là lần đầu của Yan."
+      },
+      {
+        "id": "reading-07-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "（ ア ）には[何|なに]を[入|い]れますか。",
+        "options": [
+          "１０[時|じ]に[行|い]きましょう。",
+          "１０[時|じ]はちょっと・・・",
+          "１０[時|じ]がいいですね。",
+          "１０[時|じ]はおそいです。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "１０[時|じ]はちょっと・・・９[時|じ][半|はん]はどうですか。",
+        "vietnamese": "Điền gì vào chỗ trống (ア)? → 10 giờ thì hơi... 9 giờ rưỡi thì sao?",
+        "grammarPoint": "Từ chối khéo (〜はちょっと…)",
+        "explanation": "Suzuki đề xuất 10 giờ, nhưng Yan muốn đổi sang 9 giờ rưỡi. Trong tiếng Nhật, cách từ chối lịch sự, giảm nhẹ là dùng 「１０時はちょっと…」 (10 giờ thì hơi bất tiện một chút...) rồi đề xuất giờ khác."
+      },
+      {
+        "id": "reading-07-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "（ イ ）には[何|なに]を[入|い]れますか。",
+        "options": [
+          "まっています",
+          "まつでしょう",
+          "まちました",
+          "まちません"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[駅|えき]の[前|まえ]にきっさてんがあるから、その[前|まえ]でまっています。",
+        "vietnamese": "Điền gì vào chỗ trống (イ)? → Trước nhà ga có quán cà phê nên mình sẽ đợi sẵn ở trước đó.",
+        "grammarPoint": "Vています (Trạng thái chờ sẵn)",
+        "explanation": "Khi hẹn gặp mặt và muốn nói \"tôi sẽ đứng chờ sẵn ở đó\", tiếng Nhật dùng dạng 「まっています」 để diễn tả trạng thái đang đợi khi đối phương đến."
+      },
+      {
+        "id": "reading-07-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "ひるごはんはどこで[食|た]べますか。",
+        "options": [
+          "[駅|えき]の[前|まえ]のきっさてんで[食|た]べます。",
+          "こうえんの[中|なか]のきっさてんで[食|た]べます。",
+          "[駅|えき]のちかくのレストランで[食|た]べます。",
+          "こうえんのちかくのレストランで[食|た]べます。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "こうえんのちかくのレストランで[食|た]べます。",
+        "vietnamese": "Họ sẽ ăn trưa ở đâu? → Ăn ở nhà hàng gần công viên.",
+        "grammarPoint": "Tìm thông tin chi tiết",
+        "explanation": "Suzuki gợi ý 「こうえんのちかくにいいレストランがあるから、そこでいっしょに食べませんか」 (gần công viên có nhà hàng ngon, cùng ăn ở đó nhé) và Yan đồng ý 「じゃ、そうしましょう」."
+      }
+    ]
+  }
+]

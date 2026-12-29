@@ -1,20 +1,17 @@
 import type { Lesson, QuestionLookupItem, SkillDefinition, SkillId } from '../types';
 import { GRAMMAR_LESSONS } from './grammar';
+import { KANJI_LESSONS } from './kanji';
+import { LISTENING_LESSONS } from './listening';
+import { READING_LESSONS } from './reading';
+import { VOCABULARY_LESSONS } from './vocabulary';
 
-/**
- * Central skill registry.
- * To add Listening, Reading, or Vocabulary lessons in the future:
- * 1. Add lesson JSON data under `src/data/<skill>/`
- * 2. Import and plug it into `LESSONS_BY_SKILL` below.
- * All UI views (Sidebar, LessonView, AudioPlayerCard, ReadingPassage, ReviewView) work automatically.
- */
 export const SKILLS: SkillDefinition[] = [
   {
     id: 'grammar',
     label: 'Ngữ pháp',
     shortLabel: 'Ngữ pháp',
     japaneseLabel: '文法',
-    description: '26 bài luyện ngữ pháp JLPT N5 kèm Furigana, dịch tiếng Việt và giải thích ngắn gọn.',
+    description: '26 bài ngữ pháp JLPT N5 kèm Furigana, dịch tiếng Việt và giải thích ngắn gọn.',
     level: 'N5',
   },
   {
@@ -22,7 +19,7 @@ export const SKILLS: SkillDefinition[] = [
     label: 'Nghe hiểu',
     shortLabel: 'Nghe',
     japaneseLabel: '聴解',
-    description: 'Luyện nghe JLPT N5 kèm trình phát âm thanh chỉnh tốc độ, script có Furigana và dịch tiếng Việt.',
+    description: '43 bài nghe JLPT N5 kèm file MP3, chỉnh tốc độ, hình minh họa, từ mới và Script PDF.',
     level: 'N5',
   },
   {
@@ -30,15 +27,23 @@ export const SKILLS: SkillDefinition[] = [
     label: 'Đọc hiểu',
     shortLabel: 'Đọc',
     japaneseLabel: '読解',
-    description: 'Luyện đọc đoạn văn ngắn, thông báo và hội thoại N5 kèm bản dịch đối chiếu từng đoạn.',
+    description: '14 bài đọc hiểu JLPT N5 kèm Furigana, bản dịch từng đoạn và giải thích dẫn chứng.',
     level: 'N5',
   },
   {
     id: 'vocabulary',
-    label: 'Từ vựng & Kanji',
+    label: 'Từ vựng',
     shortLabel: 'Từ vựng',
-    japaneseLabel: '文字・語彙',
-    description: 'Luyện từ vựng và chữ Hán cốt lõi JLPT N5 theo từng chủ đề và dạng bài thi.',
+    japaneseLabel: '語彙',
+    description: '24 bài từ vựng JLPT N5 (điền từ & câu đồng nghĩa) kèm Furigana và giải thích nghĩa.',
+    level: 'N5',
+  },
+  {
+    id: 'kanji',
+    label: 'Kanji',
+    shortLabel: 'Kanji',
+    japaneseLabel: '漢字',
+    description: '19 bài chữ Hán JLPT N5 (cách đọc & viết Kanji) kèm Hán-Việt và mẹo nhớ nhanh.',
     level: 'N5',
   },
 ];
@@ -53,9 +58,10 @@ export const SKILL_MAP: Record<SkillId, SkillDefinition> = SKILLS.reduce(
 
 export const LESSONS_BY_SKILL: Record<SkillId, Lesson[]> = {
   grammar: GRAMMAR_LESSONS,
-  listening: [],
-  reading: [],
-  vocabulary: [],
+  listening: LISTENING_LESSONS,
+  reading: READING_LESSONS,
+  vocabulary: VOCABULARY_LESSONS,
+  kanji: KANJI_LESSONS,
 };
 
 export const ALL_LESSONS: Lesson[] = SKILLS.flatMap((skill) => LESSONS_BY_SKILL[skill.id]);

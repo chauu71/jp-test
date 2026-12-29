@@ -1,11 +1,23 @@
 import type { SkillId } from './skills';
 
-export type QuestionType = 'standard' | 'star' | 'cloze' | 'reading' | 'listening';
+export type QuestionType =
+  | 'standard'
+  | 'star'
+  | 'cloze'
+  | 'reading'
+  | 'listening'
+  | 'vocabulary'
+  | 'kanji';
+
+export interface VocabItem {
+  word: string;
+  reading: string;
+  meaning: string;
+}
 
 export interface AudioTrack {
-  /** Relative or remote URL to audio file (e.g. ./audio/n5-listening-01.mp3) */
+  /** Direct or relative URL to audio file */
   src: string;
-  /** Optional title for the audio clip */
   title?: string;
   /** Japanese transcript with [Kanji|furigana] markup */
   transcript: string[];
@@ -14,16 +26,16 @@ export interface AudioTrack {
 }
 
 export interface ReadingPassage {
-  /** Question numbers this passage applies to (e.g. [6, 7, 8, 9, 10] or [1, 2, 3]) */
+  /** Question numbers this passage or context group applies to */
   questionNumbers: number[];
-  /** Optional title for reading comprehension passages */
   title?: string;
-  /** Short Vietnamese instruction */
   instruction: string;
   /** Japanese paragraphs with [Kanji|furigana] markup */
   paragraphs: string[];
   /** Corresponding Vietnamese translation paragraphs */
   vietnamese: string[];
+  /** Optional content images (diagrams, charts, schedules) attached to the passage */
+  imageUrls?: string[];
 }
 
 export interface Question {
@@ -35,28 +47,29 @@ export interface Question {
   correctOption: 1 | 2 | 3 | 4;
   fullSentence: string;
   vietnamese: string;
-  /** Short grammar point, vocabulary note, or skill tip label */
   grammarPoint: string;
-  /** Concise Vietnamese explanation */
   explanation: string;
-  /** Optional per-question audio clip (for Listening exercises with individual tracks) */
   audio?: AudioTrack;
-  /** Optional image URL (for Listening picture-choice questions) */
   imageUrl?: string;
 }
 
 export interface Lesson {
-  /** Globally unique lesson identifier, e.g. "grammar-01", "listening-01" */
   id: string;
   skill: SkillId;
   exerciseNumber: number;
   title: string;
   sourceTitle: string;
   sourceUrl: string;
-  /** Optional reading or cloze passage attached to this lesson */
+  /** Single passage (used by Grammar cloze lessons) */
   passage?: ReadingPassage;
-  /** Optional lesson-level audio track (for Listening exercises with a shared track) */
+  /** Multiple passages / context groups (used by Reading & Kanji lessons) */
+  passages?: ReadingPassage[];
+  /** Lesson-level audio track if shared */
   audio?: AudioTrack;
+  /** Direct link to original transcript PDF (used by Listening lessons) */
+  transcriptPdfUrl?: string;
+  /** Vocabulary glossary for the lesson (used by Listening lessons) */
+  vocabulary?: VocabItem[];
   questions: Question[];
 }
 

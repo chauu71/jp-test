@@ -1,9 +1,10 @@
 import React, { useMemo } from 'react';
-import { ChevronLeft, ChevronRight, Eye, EyeOff, RotateCcw } from 'lucide-react';
-import type { Lesson } from '../../types';
+import { ChevronLeft, ChevronRight, ExternalLink, Eye, EyeOff, RotateCcw } from 'lucide-react';
+import type { Lesson, ReadingPassage } from '../../types';
 import { AudioPlayerCard } from '../shared/AudioPlayerCard';
 import { ClozePassageCard } from '../shared/ClozePassageCard';
 import { QuestionCard } from '../shared/QuestionCard';
+import { VocabGlossaryCard } from '../shared/VocabGlossaryCard';
 
 interface LessonViewProps {
   lesson: Lesson;
@@ -55,6 +56,23 @@ export const LessonView: React.FC<LessonViewProps> = ({
     return { answered, correct, wrong, total: lesson.questions.length };
   }, [lesson, answers]);
 
+  const passagesByStartQuestion = useMemo(() => {
+    const map = new Map<number, ReadingPassage[]>();
+    const allPassages: ReadingPassage[] = [
+      ...(lesson.passage ? [lesson.passage] : []),
+      ...(lesson.passages ?? []),
+    ];
+    for (const p of allPassages) {
+      const startNum = p.questionNumbers[0];
+      if (typeof startNum === 'number') {
+        const list = map.get(startNum) ?? [];
+        list.push(p);
+        map.set(startNum, list);
+      }
+    }
+    return map;
+  }, [lesson.passage, lesson.passages]);
+
   const allVisibleOpen =
     lesson.questions.length > 0 && lesson.questions.every((q) => Boolean(openAnswers[q.id]));
 
@@ -79,6 +97,19 @@ export const LessonView: React.FC<LessonViewProps> = ({
         </div>
 
         <div className="summary-actions">
+          {lesson.transcriptPdfUrl && (
+            <a
+              href={lesson.transcriptPdfUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="action-btn is-primary"
+              style={{ textDecoration: 'none' }}
+            >
+              <ExternalLink size={14} />
+              <span>Mở Script PDF</span>
+            </a>
+          )}
+
           <button
             id="toggle-all-answers-btn"
             type="button"
@@ -103,18 +134,25 @@ export const LessonView: React.FC<LessonViewProps> = ({
         </div>
       </div>
 
+      {lesson.vocabulary && lesson.vocabulary.length > 0 && (
+        <VocabGlossaryCard items={lesson.vocabulary} showFurigana={showFurigana} />
+      )}
+
       {lesson.audio && <AudioPlayerCard audio={lesson.audio} showFurigana={showFurigana} />}
 
       <div className="question-list">
         {lesson.questions.map((question) => {
-          const shouldShowPassageBefore =
-            lesson.passage && lesson.passage.questionNumbers[0] === question.number;
+          const startingPassages = passagesByStartQuestion.get(question.number) ?? [];
 
           return (
             <React.Fragment key={question.id}>
-              {shouldShowPassageBefore && lesson.passage && (
-                <ClozePassageCard passage={lesson.passage} showFurigana={showFurigana} />
-              )}
+              {startingPassages.map((passage, pIdx) => (
+                <ClozePassageCard
+                  key={`${lesson.id}-p-${question.number}-${pIdx}`}
+                  passage={passage}
+                  showFurigana={showFurigana}
+                />
+              ))}
               <QuestionCard
                 question={question}
                 showFurigana={showFurigana}
@@ -122,6 +160,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
                 isBookmarked={bookmarkedSet.has(question.id)}
                 isWrongInPool={wrongSet.has(question.id)}
                 isAnswerOpen={Boolean(openAnswers[question.id])}
+                transcriptPdfUrl={lesson.transcriptPdfUrl}
                 onSelectOption={onSelectOption}
                 onToggleAnswer={onToggleAnswer}
                 onToggleBookmark={onToggleBookmark}

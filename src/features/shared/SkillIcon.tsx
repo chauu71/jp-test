@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, BookText, Headphones, Languages } from 'lucide-react';
+import { BookOpen, BookText, Headphones, Languages, PenLine } from 'lucide-react';
 import type { SkillId } from '../../types';
 
 interface SkillIconProps {
@@ -17,5 +17,7 @@ export const SkillIcon: React.FC<SkillIconProps> = ({ skill, size = 16 }) => {
       return <BookOpen size={size} />;
     case 'vocabulary':
       return <Languages size={size} />;
+    case 'kanji':
+      return <PenLine size={size} />;
   }
 };

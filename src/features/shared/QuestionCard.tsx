@@ -5,6 +5,7 @@ import {
   CheckCircle2,
   ChevronDown,
   ChevronUp,
+  ExternalLink,
   Eye,
   XCircle,
 } from 'lucide-react';
@@ -22,6 +23,7 @@ interface QuestionCardProps {
   isAnswerOpen: boolean;
   sourceLabel?: string;
   reviewPassage?: ReadingPassage;
+  transcriptPdfUrl?: string;
   showMasteredButton?: boolean;
   onSelectOption: (questionId: string, optionNumber: number) => void;
   onToggleAnswer: (questionId: string) => void;
@@ -38,6 +40,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
   isAnswerOpen,
   sourceLabel,
   reviewPassage,
+  transcriptPdfUrl,
   showMasteredButton = false,
   onSelectOption,
   onToggleAnswer,
@@ -60,7 +63,11 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           ? 'Nghe hiểu'
           : question.type === 'reading'
             ? 'Đọc hiểu'
-            : null;
+            : question.type === 'kanji'
+              ? 'Kanji'
+              : question.type === 'vocabulary'
+                ? 'Từ vựng'
+                : null;
 
   return (
     <article id={`question-${question.id}`} className={`question-card ${cardStateClass}`}>
@@ -121,7 +128,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
             onClick={() => setShowReviewPassage((v) => !v)}
           >
             {showReviewPassage ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
-            {showReviewPassage ? 'Ẩn đoạn văn gốc' : 'Xem đoạn văn gốc'}
+            {showReviewPassage ? 'Ẩn đoạn văn / ngữ cảnh' : 'Xem đoạn văn / ngữ cảnh'}
           </button>
           {showReviewPassage && (
             <ClozePassageCard passage={reviewPassage} showFurigana={showFurigana} />
@@ -129,15 +136,15 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
         </div>
       )}
 
-      {question.audio && (
-        <AudioPlayerCard audio={question.audio} showFurigana={showFurigana} />
-      )}
+      {question.audio && <AudioPlayerCard audio={question.audio} showFurigana={showFurigana} />}
 
       {question.imageUrl && (
         <img
           src={question.imageUrl}
           alt={`Hình minh họa câu ${question.number}`}
           className="question-image"
+          referrerPolicy="no-referrer"
+          loading="lazy"
         />
       )}
 
@@ -198,6 +205,19 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           <span>{isAnswerOpen ? 'Ẩn đáp án & giải thích' : 'Hiện đáp án & giải thích'}</span>
           {isAnswerOpen ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
         </button>
+
+        {transcriptPdfUrl && (
+          <a
+            href={transcriptPdfUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="action-btn"
+            style={{ textDecoration: 'none' }}
+          >
+            <ExternalLink size={14} />
+            <span>Mở Script PDF</span>
+          </a>
+        )}
       </div>
 
       {isAnswerOpen && (

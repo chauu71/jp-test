@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Bookmark, CheckCircle2, Eye, EyeOff } from 'lucide-react';
 import { LESSONS_BY_SKILL, QUESTION_LOOKUP, SKILLS, SKILL_MAP } from '../../data/registry';
-import type { SkillId } from '../../types';
+import type { Lesson, ReadingPassage, SkillId } from '../../types';
 import { QuestionCard } from '../shared/QuestionCard';
 
 type ReviewStatusFilter = 'all' | 'wrong' | 'bookmarked';
@@ -17,6 +17,16 @@ interface ReviewViewProps {
   onToggleAllVisibleAnswers: (visibleIds: string[]) => void;
   onToggleBookmark: (questionId: string) => void;
   onMarkMastered: (questionId: string) => void;
+}
+
+function findMatchingPassage(lesson: Lesson, questionNumber: number): ReadingPassage | undefined {
+  if (lesson.passage && lesson.passage.questionNumbers.includes(questionNumber)) {
+    return lesson.passage;
+  }
+  if (lesson.passages) {
+    return lesson.passages.find((p) => p.questionNumbers.includes(questionNumber));
+  }
+  return undefined;
 }
 
 export const ReviewView: React.FC<ReviewViewProps> = ({
@@ -157,9 +167,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
             if (!entry) return null;
             const { lesson, question } = entry;
             const skillName = SKILL_MAP[lesson.skill].shortLabel;
-            const hasPassage =
-              Boolean(lesson.passage) &&
-              lesson.passage!.questionNumbers.includes(question.number);
+            const matchedPassage = findMatchingPassage(lesson, question.number);
 
             return (
               <QuestionCard
@@ -171,7 +179,8 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
                 isWrongInPool={wrongSet.has(id)}
                 isAnswerOpen={Boolean(openAnswers[id])}
                 sourceLabel={`${skillName} · ${lesson.title} · Câu ${question.number}`}
-                reviewPassage={hasPassage ? lesson.passage : undefined}
+                reviewPassage={matchedPassage}
+                transcriptPdfUrl={lesson.transcriptPdfUrl}
                 showMasteredButton
                 onSelectOption={onSelectOption}
                 onToggleAnswer={onToggleAnswer}

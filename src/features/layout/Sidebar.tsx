@@ -56,7 +56,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
               </div>
               <div>
                 <div className="brand-name">JLPT N5 Practice</div>
-                <div className="brand-sub">Ngữ pháp · Nghe · Đọc · Từ vựng</div>
+                <div className="brand-sub">5 kỹ năng · 126 bài luyện thi</div>
               </div>
             </div>
             <button

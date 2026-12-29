@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "kanji-01",
+    "skill": "kanji",
+    "exerciseNumber": 1,
+    "title": "Bài 01",
+    "sourceTitle": "JLPT N5 – Kanji Exercise 01",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-kanji-exercise-1/",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3, 4],
+        "title": "Câu ngữ cảnh (Câu 1 – Câu 4)",
+        "instruction": "Chọn cách đọc đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "しけんは<u>来月</u>の<u>七月</u>[八日|ようか]、<u>木よう日</u>、<u>九時</u>からです。"
+        ],
+        "vietnamese": [
+          "Kỳ thi sẽ bắt đầu từ 9 giờ, thứ Năm ngày 8 tháng 7 (tháng sau)."
+        ]
+      },
+      {
+        "questionNumbers": [5, 6, 7],
+        "title": "Câu ngữ cảnh (Câu 5 – Câu 7)",
+        "instruction": "Chọn cách đọc đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "ふうとうに<u>お金</u>が<u>八万円</u><u>入って</u>いました。"
+        ],
+        "vietnamese": [
+          "Trong phong bì có 80.000 yên tiền mặt."
+        ]
+      },
+      {
+        "questionNumbers": [8, 9, 10],
+        "title": "Câu ngữ cảnh (Câu 8 – Câu 10)",
+        "instruction": "Chọn cách đọc đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "きょうは<u>天気</u>がいいです。がっこうの5かいのまどから、<u>北</u>に<u>白い</u>[山|やま]がよく[見|み]えます。"
+        ],
+        "vietnamese": [
+          "Hôm nay thời tiết đẹp. Từ cửa sổ tầng 5 của trường học, có thể nhìn thấy rõ ngọn núi trắng ở phía Bắc."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "kanji-01-q01",
+        "number": 1,
+        "type": "kanji",
+        "prompt": "<u>来月</u>",
+        "options": [
+          "くげつ",
+          "らいがつ",
+          "くがつ",
+          "らいげつ"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[来月|らいげつ]",
+        "vietnamese": "Tháng sau — Kỳ thi sẽ bắt đầu từ 9 giờ, thứ Năm ngày 8 tháng 7 (tháng sau).",
+        "grammarPoint": "来月 (LAI NGUYỆT) · らいげつ",
+        "explanation": "「来月」(らいげつ) nghĩa là \"tháng sau\". Lưu ý chữ 「月」 trong 「今月・来月・先月」 đều đọc là げつ (không đọc がつ)."
+      },
+      {
+        "id": "kanji-01-q02",
+        "number": 2,
+        "type": "kanji",
+        "prompt": "<u>七月</u>",
+        "options": [
+          "しちがつ",
+          "しちげつ",
+          "なのがつ",
+          "なのげつ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[七月|しちがつ]",
+        "vietnamese": "Tháng 7 — Kỳ thi sẽ bắt đầu từ 9 giờ, thứ Năm ngày 8 tháng 7 (tháng sau).",
+        "grammarPoint": "七月 (THẤT NGUYỆT) · しちがつ",
+        "explanation": "「七月」(しちがつ) nghĩa là \"tháng 7\". Tên các tháng trong năm dùng cách đọc 「がつ」, và riêng tháng 7 đọc là しちがつ (không đọc なながつ)."
+      },
+      {
+        "id": "kanji-01-q03",
+        "number": 3,
+        "type": "kanji",
+        "prompt": "<u>木よう日</u>",
+        "options": [
+          "きにょうび",
+          "すいようび",
+          "かようび",
+          "もくようび"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[木|もく]よう[日|び]",
+        "vietnamese": "Thứ Năm — Kỳ thi sẽ bắt đầu từ 9 giờ, thứ Năm ngày 8 tháng 7 (tháng sau).",
+        "grammarPoint": "木曜日 (MỘC DIỆU NHẬT) · もくようび",
+        "explanation": "「木よう日 / 木曜日」(もくようび) nghĩa là \"thứ Năm\". Chữ 「木」(Mộc) đọc âm On là もく, chữ 「日」 ở cuối các thứ trong tuần đọc là び."
+      },
+      {
+        "id": "kanji-01-q04",
+        "number": 4,
+        "type": "kanji",
+        "prompt": "<u>九時</u>",
+        "options": [
+          "くうじ",
+          "きゅじ",
+          "くじ",
+          "きゅうじ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[九時|くじ]",
+        "vietnamese": "9 giờ — Kỳ thi sẽ bắt đầu từ 9 giờ, thứ Năm ngày 8 tháng 7 (tháng sau).",
+        "grammarPoint": "九時 (CỬU THỜI) · くじ",
+        "explanation": "「九時」(くじ) nghĩa là \"9 giờ\". Lưu ý các giờ có cách đọc đặc biệt: 4 giờ (よじ), 7 giờ (しちじ), 9 giờ (くじ, không có trường âm)."
+      },
+      {
+        "id": "kanji-01-q05",
+        "number": 5,
+        "type": "kanji",
+        "prompt": "<u>お金</u>",
+        "options": [
+          "おちゃ",
+          "おかし",
+          "おさら",
+          "おかね"
+        ],
+        "correctOption": 4,
+        "fullSentence": "お[金|かね]",
+        "vietnamese": "Tiền — Trong phong bì có 80.000 yên tiền mặt.",
+        "grammarPoint": "お金 (KIM) · おかね",
+        "explanation": "「お金」(おかね) nghĩa là \"tiền\". Chữ 「金」(Kim) đọc âm Kun là かね, thường thêm tiền tố lịch sự 「お」 phía trước."
+      },
+      {
+        "id": "kanji-01-q06",
+        "number": 6,
+        "type": "kanji",
+        "prompt": "<u>八万円</u>",
+        "options": [
+          "はちまんえん",
+          "はっせんえん",
+          "はちばんえん",
+          "はっけんえん"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[八万円|はちまんえん]",
+        "vietnamese": "8 vạn yên (80.000 yên) — Trong phong bì có 80.000 yên tiền mặt.",
+        "grammarPoint": "八万円 (BÁT VẠN VIÊN) · はちまんえん",
+        "explanation": "「八万円」(はちまんえん) nghĩa là \"80.000 yên\" (8 vạn yên). Ghép lần lượt 八 (はち) + 万 (まん) + 円 (えん), không xảy ra biến âm."
+      },
+      {
+        "id": "kanji-01-q07",
+        "number": 7,
+        "type": "kanji",
+        "prompt": "<u>入って</u>",
+        "options": [
+          "いれって",
+          "いって",
+          "はって",
+          "はいって"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[入|はい]って",
+        "vietnamese": "Đựng ở trong / vào — Trong phong bì có 80.000 yên tiền mặt.",
+        "grammarPoint": "入る (NHẬP) · はいる → はいって",
+        "explanation": "「入って」(はいって) là thể て của tự động từ 「入る」(はいる: đi vào, có ở trong). Chú ý phân biệt với tha động từ 「入れる」(いれる → いれて)."
+      },
+      {
+        "id": "kanji-01-q08",
+        "number": 8,
+        "type": "kanji",
+        "prompt": "<u>天気</u>",
+        "options": [
+          "げんき",
+          "けんき",
+          "てんき",
+          "でんき"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[天気|てんき]",
+        "vietnamese": "Thời tiết — Hôm nay thời tiết đẹp.",
+        "grammarPoint": "天気 (THIÊN KHÍ) · てんき",
+        "explanation": "「天気」(てんき) nghĩa là \"thời tiết\" (天 てん + 気 き). Đừng nhầm với 「元気」(げんき: khỏe mạnh) hay 「電気」(でんき: điện)."
+      },
+      {
+        "id": "kanji-01-q09",
+        "number": 9,
+        "type": "kanji",
+        "prompt": "<u>北</u>",
+        "options": [
+          "みなみ",
+          "きた",
+          "ひがし",
+          "にし"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[北|きた]",
+        "vietnamese": "Phía Bắc — Từ cửa sổ tầng 5 của trường học, có thể nhìn thấy rõ ngọn núi trắng ở phía Bắc.",
+        "grammarPoint": "北 (BẮC) · きた",
+        "explanation": "「北」(きた) nghĩa là \"phía Bắc\". Ghi nhớ 4 phương hướng: 東 (ひがし - Đông), 西 (にし - Tây), 南 (みなみ - Nam), 北 (きた - Bắc)."
+      },
+      {
+        "id": "kanji-01-q10",
+        "number": 10,
+        "type": "kanji",
+        "prompt": "<u>白い</u>",
+        "options": [
+          "たかい",
+          "ひろい",
+          "しろい",
+          "おかい"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[白|しろ]い",
+        "vietnamese": "Trắng — Có thể nhìn thấy rõ ngọn núi trắng ở phía Bắc.",
+        "grammarPoint": "白い (BẠCH) · しろい",
+        "explanation": "「白い」(しろい) là tính từ đuôi い nghĩa là \"màu trắng\". Chữ 「白」(Bạch) đọc âm Kun là しろ."
+      }
+    ]
+  },
+  {
+    "id": "kanji-02",
+    "skill": "kanji",
+    "exerciseNumber": 2,
+    "title": "Bài 02",
+    "sourceTitle": "JLPT N5 – Kanji Exercise 02",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-kanji-exercise-2/",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3, 4, 5],
+        "title": "Câu ngữ cảnh (Câu 1 – Câu 5)",
+        "instruction": "Chọn cách đọc đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "この<u>山</u>には<u>百本</u>のさくらがあります。<u>春</u>にはおおぜいの<u>人</u>が<u>花見</u>にきます。"
+        ],
+        "vietnamese": [
+          "Trên ngọn núi này có 100 cây hoa anh đào. Vào mùa xuân, rất đông người đến ngắm hoa."
+        ]
+      },
+      {
+        "questionNumbers": [6, 7, 8, 9, 10],
+        "title": "Câu ngữ cảnh (Câu 6 – Câu 10)",
+        "instruction": "Chọn chữ Hán đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "<u>はは</u>は<u>まいにち</u>、<u>だいがく</u>の<u>としょかん</u>で<u>はたらいて</u>います。"
+        ],
+        "vietnamese": [
+          "Mẹ tôi làm việc ở thư viện của trường đại học mỗi ngày."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "kanji-02-q01",
+        "number": 1,
+        "type": "kanji",
+        "prompt": "<u>山</u>",
+        "options": [
+          "まち",
+          "むら",
+          "かわ",
+          "やま"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[山|やま]",
+        "vietnamese": "Núi — Trên ngọn núi này có 100 cây hoa anh đào.",
+        "grammarPoint": "山 (SƠN) · やま",
+        "explanation": "「山」(やま) nghĩa là \"ngọn núi\", là chữ tượng hình mô phỏng ba đỉnh núi nhô lên."
+      },
+      {
+        "id": "kanji-02-q02",
+        "number": 2,
+        "type": "kanji",
+        "prompt": "<u>百本</u>",
+        "options": [
+          "ひゃくぼん",
+          "ひゃっぽん",
+          "ひゃっぷん",
+          "ひゃくふん"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[百本|ひゃっぽん]",
+        "vietnamese": "100 cây — Trên ngọn núi này có 100 cây hoa anh đào.",
+        "grammarPoint": "百本 (BÁCH BẢN) · ひゃっぽん",
+        "explanation": "「百本」(ひゃっぽん) nghĩa là \"100 cây\" (lượng từ 「本」 đếm vật thon dài như cây cối, bút, chai). Khi 「百」(ひゃく) ghép với 「本」(ほん), âm biến thành ひゃっぽん."
+      },
+      {
+        "id": "kanji-02-q03",
+        "number": 3,
+        "type": "kanji",
+        "prompt": "<u>春</u>",
+        "options": [
+          "はる",
+          "なつ",
+          "あき",
+          "ふゆ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[春|はる]",
+        "vietnamese": "Mùa xuân — Vào mùa xuân, rất đông người đến ngắm hoa.",
+        "grammarPoint": "春 (XUÂN) · はる",
+        "explanation": "「春」(はる) nghĩa là \"mùa xuân\". Ghi nhớ 4 mùa trong năm: 春 (はる), 夏 (なつ), 秋 (あき), 冬 (ふゆ)."
+      },
+      {
+        "id": "kanji-02-q04",
+        "number": 4,
+        "type": "kanji",
+        "prompt": "<u>人</u>",
+        "options": [
+          "にん",
+          "ひと",
+          "じん",
+          "いと"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[人|ひと]",
+        "vietnamese": "Người — Vào mùa xuân, rất đông người đến ngắm hoa.",
+        "grammarPoint": "人 (NHÂN) · ひと",
+        "explanation": "Khi đứng độc lập để chỉ \"người\", chữ 「人」 đọc âm Kun là ひと (âm にん và じん dùng trong từ ghép như 三人, 日本人)."
+      },
+      {
+        "id": "kanji-02-q05",
+        "number": 5,
+        "type": "kanji",
+        "prompt": "<u>花見</u>",
+        "options": [
+          "つきみ",
+          "はなみ",
+          "かぜみ",
+          "ゆきみ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[花見|はなみ]",
+        "vietnamese": "Ngắm hoa — Vào mùa xuân, rất đông người đến ngắm hoa.",
+        "grammarPoint": "花見 (HOA KIẾN) · はなみ",
+        "explanation": "「花見」(はなみ) nghĩa là \"ngắm hoa\" (đặc biệt là hoa anh đào). Ghép từ 「花」(はな: hoa) và 「見」(み: xem, ngắm)."
+      },
+      {
+        "id": "kanji-02-q06",
+        "number": 6,
+        "type": "kanji",
+        "prompt": "<u>はは</u>",
+        "options": [
+          "父",
+          "火",
+          "花",
+          "母"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[母|はは]",
+        "vietnamese": "Mẹ — Mẹ tôi làm việc ở thư viện của trường đại học mỗi ngày.",
+        "grammarPoint": "母 (MẪU) · はは",
+        "explanation": "「はは」 viết bằng chữ Hán là 「母」(Mẫu), nghĩa là \"mẹ\" (khi nói về mẹ mình). Phân biệt với 「父」(ちち: bố)."
+      },
+      {
+        "id": "kanji-02-q07",
+        "number": 7,
+        "type": "kanji",
+        "prompt": "<u>まいにち</u>",
+        "options": [
+          "宙日",
+          "週日",
+          "中日",
+          "毎日"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[毎日|まいにち]",
+        "vietnamese": "Mỗi ngày — Mẹ tôi làm việc ở thư viện của trường đại học mỗi ngày.",
+        "grammarPoint": "毎日 (MỖI NHẬT) · まいにち",
+        "explanation": "「まいにち」 viết là 「毎日」(Mỗi Nhật), nghĩa là \"mỗi ngày\". Chữ 「毎」(Mỗi) có chữ 「母」 ở dưới, dùng cho 「毎日・毎週・毎年」."
+      },
+      {
+        "id": "kanji-02-q08",
+        "number": 8,
+        "type": "kanji",
+        "prompt": "<u>だいがく</u>",
+        "options": [
+          "大核",
+          "退学",
+          "大学",
+          "最核"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[大学|だいがく]",
+        "vietnamese": "Trường đại học — Mẹ tôi làm việc ở thư viện của trường đại học mỗi ngày.",
+        "grammarPoint": "大学 (ĐẠI HỌC) · だいがく",
+        "explanation": "「だいがく」 viết là 「大学」(Đại Học), nghĩa là \"trường đại học\". Đừng nhầm với 「退学」(たいがく: thôi học)."
+      },
+      {
+        "id": "kanji-02-q09",
+        "number": 9,
+        "type": "kanji",
+        "prompt": "<u>としょかん</u>",
+        "options": [
+          "図書館",
+          "図所館",
+          "読所管",
+          "読書館"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[図書館|としょかん]",
+        "vietnamese": "Thư viện — Mẹ tôi làm việc ở thư viện của trường đại học mỗi ngày.",
+        "grammarPoint": "図書館 (ĐỒ THƯ QUÁN) · としょかん",
+        "explanation": "「としょかん」 viết là 「図書館」(Đồ Thư Quán), nghĩa là \"thư viện\". Gồm 「図」(と: đồ họa/sách), 「書」(しょ: sách), 「館」(かん: tòa nhà)."
+      },
+      {
+        "id": "kanji-02-q10",
+        "number": 10,
+        "type": "kanji",
+        "prompt": "<u>はたらいて</u>",
+        "options": [
+          "動いて",
+          "隠いて",
+          "働いて",
+          "行いて"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[働|はたら]いて",
+        "vietnamese": "Đang làm việc — Mẹ tôi làm việc ở thư viện của trường đại học mỗi ngày.",
+        "grammarPoint": "働く (ĐỘNG) · はたらく → はたらいて",
+        "explanation": "「はたらいて」 là thể て của động từ 「働く」(はたらく: làm việc). Chữ 「働」 gồm bộ Nhân đứng 「亻」(người) + 「動」(di chuyển) → con người hoạt động là làm việc."
+      }
+    ]
+  },
+  {
+    "id": "kanji-03",
+    "skill": "kanji",
+    "exerciseNumber": 3,
+    "title": "Bài 03",
+    "sourceTitle": "JLPT N5 – Kanji Exercise 03",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-kanji-exercise-3/",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3, 4],
+        "title": "Câu ngữ cảnh (Câu 1 – Câu 4)",
+        "instruction": "Chọn cách viết đúng (chữ Hán hoặc Katakana) cho các từ được gạch chân:",
+        "paragraphs": [
+          "あには、<u>ちいさい</u><u>らじお</u>を<u>ぽけっと</u>にいれて<u>でかけ</u>ます。"
+        ],
+        "vietnamese": [
+          "Anh trai tôi bỏ chiếc radio nhỏ vào túi rồi ra ngoài."
+        ]
+      },
+      {
+        "questionNumbers": [5, 6, 7],
+        "title": "Câu ngữ cảnh (Câu 5 – Câu 7)",
+        "instruction": "Chọn chữ Hán đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "そして、<u>でんしゃ</u>のなかで<u>きき</u>ながら<u>かいしゃ</u>にいきます。"
+        ],
+        "vietnamese": [
+          "Sau đó, anh ấy vừa nghe trên tàu điện vừa đi đến công ty."
+        ]
+      },
+      {
+        "questionNumbers": [8, 9, 10],
+        "title": "Câu ngữ cảnh (Câu 8 – Câu 10)",
+        "instruction": "Chọn cách đọc đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "<u>先</u>に<u>食べて</u>ください。わたしは<u>後で</u>[食|た]べます。"
+        ],
+        "vietnamese": [
+          "Hãy ăn trước đi nhé. Tôi sẽ ăn sau."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "kanji-03-q01",
+        "number": 1,
+        "type": "kanji",
+        "prompt": "<u>ちいさい</u>",
+        "options": [
+          "中さい",
+          "少さい",
+          "小さい",
+          "大さい"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[小|ちい]さい",
+        "vietnamese": "Nhỏ, bé — Anh trai tôi bỏ chiếc radio nhỏ vào túi rồi ra ngoài.",
+        "grammarPoint": "小さい (TIỂU) · ちいさい",
+        "explanation": "「ちいさい」 viết là 「小さい」(Tiểu), nghĩa là \"nhỏ, bé\". Phân biệt kỹ với 「少」(すくない: ít) có thêm một nét phẩy ở dưới."
+      },
+      {
+        "id": "kanji-03-q02",
+        "number": 2,
+        "type": "kanji",
+        "prompt": "<u>らじお</u>",
+        "options": [
+          "ラゾオ",
+          "ラジオ",
+          "ウゾオ",
+          "ウジオ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "ラジオ",
+        "vietnamese": "Radio — Anh trai tôi bỏ chiếc radio nhỏ vào túi rồi ra ngoài.",
+        "grammarPoint": "ラジオ (Katakana) · らじお",
+        "explanation": "「らじお」(radio) là từ mượn nên viết bằng Katakana là 「ラジオ」. Chú ý phân biệt 「ラ」(ra) với 「ウ」(u), và 「ジ」(ji) với 「ゾ」(zo)."
+      },
+      {
+        "id": "kanji-03-q03",
+        "number": 3,
+        "type": "kanji",
+        "prompt": "<u>ぽけっと</u>",
+        "options": [
+          "ポケット",
+          "パクット",
+          "ポクット",
+          "パケット"
+        ],
+        "correctOption": 1,
+        "fullSentence": "ポケット",
+        "vietnamese": "Túi áo/quần — Anh trai tôi bỏ chiếc radio nhỏ vào túi rồi ra ngoài.",
+        "grammarPoint": "ポケット (Katakana) · ぽけっと",
+        "explanation": "「ぽけっと」(pocket: túi áo/quần) viết bằng Katakana là 「ポケット」. Lưu ý chữ 「ケ」(ke) khác với 「ク」(ku) và có âm ngắt 「ッ」."
+      },
+      {
+        "id": "kanji-03-q04",
+        "number": 4,
+        "type": "kanji",
+        "prompt": "<u>でかけ</u>",
+        "options": [
+          "外かけ",
+          "行かけ",
+          "来かけ",
+          "出かけ"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[出|で]かけ",
+        "vietnamese": "Ra ngoài — Anh trai tôi bỏ chiếc radio nhỏ vào túi rồi ra ngoài.",
+        "grammarPoint": "出かける (XUẤT) · でかける",
+        "explanation": "「でかけ(ます)」 viết là 「出かけ(ます)」, nghĩa là \"đi ra ngoài\". Chữ 「出」(Xuất) đọc âm Kun là で."
+      },
+      {
+        "id": "kanji-03-q05",
+        "number": 5,
+        "type": "kanji",
+        "prompt": "<u>でんしゃ</u>",
+        "options": [
+          "電車",
+          "雷車",
+          "電東",
+          "雷東"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[電車|でんしゃ]",
+        "vietnamese": "Tàu điện — Sau đó, anh ấy vừa nghe trên tàu điện vừa đi đến công ty.",
+        "grammarPoint": "電車 (ĐIỆN XA) · でんしゃ",
+        "explanation": "「でんしゃ」 viết là 「電車」(Điện Xa: tàu điện). Chú ý 「電」 có nét móc ở dưới (khác 「雷」: sấm) và 「車」(xa) khác với 「東」(đông)."
+      },
+      {
+        "id": "kanji-03-q06",
+        "number": 6,
+        "type": "kanji",
+        "prompt": "<u>きき</u>",
+        "options": [
+          "聞き",
+          "開き",
+          "閉き",
+          "間き"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[聞|き]き",
+        "vietnamese": "Nghe — Sau đó, anh ấy vừa nghe trên tàu điện vừa đi đến công ty.",
+        "grammarPoint": "聞く (VĂN) · きく → きき",
+        "explanation": "「きき(ながら)」 viết là 「聞き(ながら)」, từ động từ 「聞く」(きく: nghe). Chữ 「聞」 gồm bộ Môn 「門」(cửa) và 「耳」(tai) ở giữa → ghé tai vào cửa để nghe."
+      },
+      {
+        "id": "kanji-03-q07",
+        "number": 7,
+        "type": "kanji",
+        "prompt": "<u>かいしゃ</u>",
+        "options": [
+          "社員",
+          "社会",
+          "会計",
+          "会社"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[会社|かいしゃ]",
+        "vietnamese": "Công ty — Sau đó, anh ấy vừa nghe trên tàu điện vừa đi đến công ty.",
+        "grammarPoint": "会社 (HỘI XÃ) · かいしゃ",
+        "explanation": "「かいしゃ」 viết là 「会社」(Hội Xã), nghĩa là \"công ty\". Đừng nhầm thứ tự hai chữ với 「社会」(しゃかい: xã hội)."
+      },
+      {
+        "id": "kanji-03-q08",
+        "number": 8,
+        "type": "kanji",
+        "prompt": "<u>先</u>",
+        "options": [
+          "せん",
+          "つぎ",
+          "すぐ",
+          "さき"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[先|さき]",
+        "vietnamese": "Trước — Hãy ăn trước đi nhé. Tôi sẽ ăn sau.",
+        "grammarPoint": "先に (TIÊN) · さきに",
+        "explanation": "「先に」(さきに) nghĩa là \"trước, làm trước\". Chữ 「先」(Tiên) khi đứng độc lập đọc âm Kun là さき (âm On せん dùng trong 「先生・先週」)."
+      },
+      {
+        "id": "kanji-03-q09",
+        "number": 9,
+        "type": "kanji",
+        "prompt": "<u>食べて</u>",
+        "options": [
+          "とべて",
+          "のべて",
+          "たべて",
+          "くべて"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[食|た]べて",
+        "vietnamese": "Ăn — Hãy ăn trước đi nhé. Tôi sẽ ăn sau.",
+        "grammarPoint": "食べる (THỰC) · たべる → たべて",
+        "explanation": "「食べて」(たべて) là thể て của động từ 「食べる」(たべる: ăn). Chữ 「食」(Thực) đọc âm Kun là た."
+      },
+      {
+        "id": "kanji-03-q10",
+        "number": 10,
+        "type": "kanji",
+        "prompt": "<u>後で</u>",
+        "options": [
+          "あとで",
+          "のちで",
+          "ごで",
+          "こうで"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[後|あと]で",
+        "vietnamese": "Sau đó — Hãy ăn trước đi nhé. Tôi sẽ ăn sau.",
+        "grammarPoint": "後で (HẬU) · あとで",
+        "explanation": "「後で」(あとで) nghĩa là \"sau đó, lát nữa\". Phân biệt với 「後ろ」(うしろ: phía sau) và âm On ご trong 「午後」(ごご: buổi chiều)."
+      }
+    ]
+  },
+  {
+    "id": "kanji-04",
+    "skill": "kanji",
+    "exerciseNumber": 4,
+    "title": "Bài 04",
+    "sourceTitle": "JLPT N5 – Kanji Exercise 04",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-kanji-exercise-4/",
+    "questions": [
+      {
+        "id": "kanji-04-q01",
+        "number": 1,
+        "type": "kanji",
+        "prompt": "[水|みず]を<u>買って</u>いきます。",
+        "options": [
+          "かって",
+          "つくって",
+          "とって",
+          "あらって"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[水|みず]を[買|か]っていきます。",
+        "vietnamese": "Tôi sẽ mua nước rồi đi.",
+        "grammarPoint": "買う (MÃI) · かう → かって",
+        "explanation": "「買って」(かって) là thể て của động từ 「買う」(かう: mua). Chữ 「買」 có bộ Bối 「貝」(vỏ sò/tiền tệ) ở dưới, liên quan đến mua bán."
+      },
+      {
+        "id": "kanji-04-q02",
+        "number": 2,
+        "type": "kanji",
+        "prompt": "お<u>先</u>にしつれいします。",
+        "options": [
+          "せん",
+          "ぜん",
+          "ざき",
+          "さき"
+        ],
+        "correctOption": 4,
+        "fullSentence": "お[先|さき]にしつれいします。",
+        "vietnamese": "Xin phép tôi về trước ạ.",
+        "grammarPoint": "お先に (TIÊN) · おさきに",
+        "explanation": "「お先にしつれいします」(おさきにしつれいします) là câu chào lịch sự khi ra về trước. Chữ 「先」 ở đây đọc là さき (không biến âm thành ざき)."
+      },
+      {
+        "id": "kanji-04-q03",
+        "number": 3,
+        "type": "kanji",
+        "prompt": "きのうはゆうはんに<u>ぎゅうにく</u>をたべた。",
+        "options": [
+          "牛内",
+          "午内",
+          "牛肉",
+          "午肉"
+        ],
+        "correctOption": 3,
+        "fullSentence": "きのうはゆうはんに[牛肉|ぎゅうにく]をたべた。",
+        "vietnamese": "Hôm qua tôi đã ăn thịt bò vào bữa tối.",
+        "grammarPoint": "牛肉 (NGƯU NHỤC) · ぎゅうにく",
+        "explanation": "「ぎゅうにく」 viết là 「牛肉」(Ngưu Nhục: thịt bò). Phân biệt 「牛」(bò, nét sổ nhô lên trên) với 「午」(ngọ, không nhô lên) và 「肉」(thịt) với 「内」(bên trong)."
+      },
+      {
+        "id": "kanji-04-q04",
+        "number": 4,
+        "type": "kanji",
+        "prompt": "<u>毎朝</u>、なんじにおきますか。",
+        "options": [
+          "まいにち",
+          "まいとし",
+          "まいげつ",
+          "まいあさ"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[毎朝|まいあさ]、なんじにおきますか。",
+        "vietnamese": "Mỗi sáng bạn thức dậy lúc mấy giờ?",
+        "grammarPoint": "毎朝 (MỖI TRIỀU) · まいあさ",
+        "explanation": "「毎朝」(まいあさ) nghĩa là \"mỗi sáng\", ghép từ 「毎」(まい: mỗi) và 「朝」(あさ: buổi sáng)."
+      },
+      {
+        "id": "kanji-04-q05",
+        "number": 5,
+        "type": "kanji",
+        "prompt": "わたしの<u>こども</u>ははながすきです。",
+        "options": [
+          "了ども",
+          "子ども",
+          "于ども",
+          "予ども"
+        ],
+        "correctOption": 2,
+        "fullSentence": "わたしの[子|こ]どもははながすきです。",
+        "vietnamese": "Con của tôi thích hoa.",
+        "grammarPoint": "子ども (TỬ) · こども",
+        "explanation": "「こども」 viết là 「子ども」(hoặc 「子供」), nghĩa là \"trẻ em, con cái\". Chữ 「子」(Tử) có nét ngang cắt ngang ở giữa (khác với 「了」)."
+      },
+      {
+        "id": "kanji-04-q06",
+        "number": 6,
+        "type": "kanji",
+        "prompt": "この[部屋|へや]は<u>明るく</u>てひろいです。",
+        "options": [
+          "かおるくて",
+          "あかるくて",
+          "あつるくて",
+          "あさるくて"
+        ],
+        "correctOption": 2,
+        "fullSentence": "この[部屋|へや]は[明|あか]るくてひろいです。",
+        "vietnamese": "Căn phòng này sáng sủa và rộng rãi.",
+        "grammarPoint": "明るい (MINH) · あかるい → あかるくて",
+        "explanation": "「明るくて」(あかるくて) là thể て của tính từ 「明るい」(あかるい: sáng sủa, vui vẻ). Chữ 「明」(Minh) ghép từ 「日」(mặt trời) và 「月」(mặt trăng)."
+      },
+      {
+        "id": "kanji-04-q07",
+        "number": 7,
+        "type": "kanji",
+        "prompt": "むいかの<u>ごご</u>にあいましょう。",
+        "options": [
+          "午役",
+          "牛役",
+          "午後",
+          "牛後"
+        ],
+        "correctOption": 3,
+        "fullSentence": "むいかの[午後|ごご]にあいましょう。",
+        "vietnamese": "Chúng ta hãy gặp nhau vào buổi chiều ngày mùng 6 nhé.",
+        "grammarPoint": "午後 (NGỌ HẬU) · ごご",
+        "explanation": "「ごご」 viết là 「午後」(Ngọ Hậu: buổi chiều / PM), trái nghĩa với 「午前」(ごぜん: buổi sáng / AM). Chú ý 「午」 không nhô nét sổ lên trên như 「牛」."
+      },
+      {
+        "id": "kanji-04-q08",
+        "number": 8,
+        "type": "kanji",
+        "prompt": "えきの<u>北口</u>をでて、まっすぐいってください。",
+        "options": [
+          "にしくち",
+          "にしぐち",
+          "きたくち",
+          "きたぐち"
+        ],
+        "correctOption": 4,
+        "fullSentence": "えきの[北口|きたぐち]をでて、まっすぐいってください。",
+        "vietnamese": "Hãy ra khỏi cửa Bắc của nhà ga rồi đi thẳng.",
+        "grammarPoint": "北口 (BẮC KHẨU) · きたぐち",
+        "explanation": "「北口」(きたぐち) nghĩa là \"cửa Bắc\" (của nhà ga). Khi 「口」(くち) đứng sau chỉ cửa ra theo phương hướng, âm く biến âm thành ぐ (きたぐち, みなみぐち)."
+      },
+      {
+        "id": "kanji-04-q09",
+        "number": 9,
+        "type": "kanji",
+        "prompt": "これはなんの<u>ぱーていー</u>ですか。",
+        "options": [
+          "ベーティー",
+          "バーティー",
+          "パーディー",
+          "パーティー"
+        ],
+        "correctOption": 4,
+        "fullSentence": "これはなんのパーティーですか。",
+        "vietnamese": "Đây là bữa tiệc gì vậy?",
+        "grammarPoint": "パーティー (Katakana) · ぱーてぃー",
+        "explanation": "「パーティー」(party: bữa tiệc) viết bằng Katakana gồm 「パ」(pa, dấu tròn) + trường âm 「ー」 + âm ghép 「ティ」(ti) + trường âm 「ー」."
+      },
+      {
+        "id": "kanji-04-q10",
+        "number": 10,
+        "type": "kanji",
+        "prompt": "せんせいは<u>黒い</u>めがねをかけています。",
+        "options": [
+          "しろい",
+          "くらい",
+          "くろい",
+          "からい"
+        ],
+        "correctOption": 3,
+        "fullSentence": "せんせいは[黒|くろ]いめがねをかけています。",
+        "vietnamese": "Thầy/Cô giáo đang đeo chiếc kính màu đen.",
+        "grammarPoint": "黒い (HẮC) · くろい",
+        "explanation": "「黒い」(くろい) là tính từ đuôi い nghĩa là \"màu đen\". Đừng nhầm cách đọc với 「暗い」(くらい: tối) hay 「辛い」(からい: cay)."
+      }
+    ]
+  },
+  {
+    "id": "kanji-05",
+    "skill": "kanji",
+    "exerciseNumber": 5,
+    "title": "Bài 05",
+    "sourceTitle": "JLPT N5 – Kanji Exercise 05",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-kanji-exercise-5/",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3, 4],
+        "title": "Câu ngữ cảnh (Câu 1 – Câu 4)",
+        "instruction": "Chọn cách đọc đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "きのうの<u>朝</u>は<u>七時</u>におきました。<u>雨</u>がふってさむかったから、あついコーヒーを<u>飲み</u>ました。"
+        ],
+        "vietnamese": [
+          "Sáng hôm qua tôi đã thức dậy lúc 7 giờ. Vì trời mưa và lạnh nên tôi đã uống cà phê nóng."
+        ]
+      },
+      {
+        "questionNumbers": [5, 6],
+        "title": "Câu ngữ cảnh (Câu 5 – Câu 6)",
+        "instruction": "Chọn chữ Hán đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "わたしは<u>きた</u>のくにで<u>うまれ</u>ました。"
+        ],
+        "vietnamese": [
+          "Tôi sinh ra ở một đất nước phương Bắc."
+        ]
+      },
+      {
+        "questionNumbers": [7, 8, 9, 10],
+        "title": "Câu ngữ cảnh (Câu 7 – Câu 10)",
+        "instruction": "Chọn cách đọc đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "「<u>学校</u>の<u>後ろ</u>に<u>何</u>がありますか。」「<u>小さい</u>こうえんがあります。」"
+        ],
+        "vietnamese": [
+          "“Phía sau trường học có gì vậy?” “Có một công viên nhỏ.”"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "kanji-05-q01",
+        "number": 1,
+        "type": "kanji",
+        "prompt": "<u>朝</u>",
+        "options": [
+          "あさ",
+          "ひる",
+          "よる",
+          "ばん"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[朝|あさ]",
+        "vietnamese": "Buổi sáng — Sáng hôm qua tôi đã thức dậy lúc 7 giờ.",
+        "grammarPoint": "朝 (TRIỀU) · あさ",
+        "explanation": "「朝」(あさ) nghĩa là \"buổi sáng\". Ghi nhớ các buổi trong ngày: 朝 (あさ - sáng), 昼 (ひる - trưa), 晩 (ばん - tối), 夜 (よる - đêm)."
+      },
+      {
+        "id": "kanji-05-q02",
+        "number": 2,
+        "type": "kanji",
+        "prompt": "<u>七時</u>",
+        "options": [
+          "ななじ",
+          "しちじ",
+          "はち",
+          "ろくじ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[七時|しちじ]",
+        "vietnamese": "7 giờ — Sáng hôm qua tôi đã thức dậy lúc 7 giờ.",
+        "grammarPoint": "七時 (THẤT THỜI) · しちじ",
+        "explanation": "「七時」(しちじ) nghĩa là \"7 giờ\". Trong JLPT N5, cách đọc chuẩn của 「七時」 là しちじ (cùng nhóm đặc biệt với 4 giờ よじ và 9 giờ くじ)."
+      },
+      {
+        "id": "kanji-05-q03",
+        "number": 3,
+        "type": "kanji",
+        "prompt": "<u>雨</u>",
+        "options": [
+          "あめ",
+          "うま",
+          "いみ",
+          "ゆめ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[雨|あめ]",
+        "vietnamese": "Mưa — Vì trời mưa và lạnh nên tôi đã uống cà phê nóng.",
+        "grammarPoint": "雨 (VŨ) · あめ",
+        "explanation": "「雨」(あめ) nghĩa là \"mưa\", là chữ tượng hình vẽ những hạt mưa rơi từ trên trời xuống qua khung cửa sổ."
+      },
+      {
+        "id": "kanji-05-q04",
+        "number": 4,
+        "type": "kanji",
+        "prompt": "<u>飲み</u>",
+        "options": [
+          "よみ",
+          "くみ",
+          "のみ",
+          "すみ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[飲|の]み",
+        "vietnamese": "Uống — Vì trời mưa và lạnh nên tôi đã uống cà phê nóng.",
+        "grammarPoint": "飲む (ẨM) · のむ → のみ",
+        "explanation": "「飲み(ました)」 là thể lịch sự quá khứ của động từ 「飲む」(のむ: uống). Chữ 「飲」 có bộ Thực 「飠」 bên trái liên quan đến ăn uống."
+      },
+      {
+        "id": "kanji-05-q05",
+        "number": 5,
+        "type": "kanji",
+        "prompt": "<u>きた</u>",
+        "options": [
+          "非",
+          "化",
+          "北",
+          "比"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[北|きた]",
+        "vietnamese": "Phía Bắc — Tôi sinh ra ở một đất nước phương Bắc.",
+        "grammarPoint": "北 (BẮC) · きた",
+        "explanation": "「きた」 viết là 「北」(Bắc), nghĩa là \"phía Bắc\". Phân biệt kỹ hình chữ 「北」 với các chữ gần giống như 「比」(so sánh) hay 「化」(biến hóa)."
+      },
+      {
+        "id": "kanji-05-q06",
+        "number": 6,
+        "type": "kanji",
+        "prompt": "<u>うまれ</u>",
+        "options": [
+          "主まれ",
+          "佳まれ",
+          "住まれ",
+          "生まれ"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[生|う]まれ",
+        "vietnamese": "Được sinh ra — Tôi sinh ra ở một đất nước phương Bắc.",
+        "grammarPoint": "生まれる (SINH) · うまれる",
+        "explanation": "「うまれ(ました)」 viết là 「生まれ(ました)」, từ động từ 「生まれる」(うまれる: được sinh ra). Chữ 「生」(Sinh) mang hình ảnh mầm cây mọc lên từ đất."
+      },
+      {
+        "id": "kanji-05-q07",
+        "number": 7,
+        "type": "kanji",
+        "prompt": "<u>学校</u>",
+        "options": [
+          "かっこう",
+          "がっこう",
+          "がこう",
+          "かこう"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[学校|がっこう]",
+        "vietnamese": "Trường học — Phía sau trường học có gì vậy?",
+        "grammarPoint": "学校 (HỌC HIỆU) · がっこう",
+        "explanation": "「学校」(がっこう) nghĩa là \"trường học\". Lưu ý âm ngắt 「っ」 ở giữa và trường âm 「う」 ở cuối (学 がく + 校 こう → がっこう)."
+      },
+      {
+        "id": "kanji-05-q08",
+        "number": 8,
+        "type": "kanji",
+        "prompt": "<u>後ろ</u>",
+        "options": [
+          "うしろ",
+          "いしろ",
+          "あしろ",
+          "おしろ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[後|うし]ろ",
+        "vietnamese": "Phía sau — Phía sau trường học có gì vậy?",
+        "grammarPoint": "後ろ (HẬU) · うしろ",
+        "explanation": "「後ろ」(うしろ) nghĩa là \"phía sau\" (chỉ vị trí). Khi có okurigana 「ろ」 đi kèm, chữ 「後」 đọc là うしろ (phân biệt với 「後で」 あとで: sau đó)."
+      },
+      {
+        "id": "kanji-05-q09",
+        "number": 9,
+        "type": "kanji",
+        "prompt": "<u>何</u>",
+        "options": [
+          "なに",
+          "なん",
+          "か",
+          "なんに"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[何|なに]",
+        "vietnamese": "Cái gì — Phía sau trường học có gì vậy?",
+        "grammarPoint": "何 (HÀ) · なに",
+        "explanation": "「何」 đứng trước trợ từ 「が」 đọc là なに (「何がありますか」: có cái gì?). Chữ 「何」 chỉ đọc là なん khi đứng trước các âm hàng t/d/n (như なんですか, なんじ)."
+      },
+      {
+        "id": "kanji-05-q10",
+        "number": 10,
+        "type": "kanji",
+        "prompt": "<u>小さい</u>",
+        "options": [
+          "ちさい",
+          "すくさい",
+          "ちいさい",
+          "しさい"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[小|ちい]さい",
+        "vietnamese": "Nhỏ — Có một công viên nhỏ.",
+        "grammarPoint": "小さい (TIỂU) · ちいさい",
+        "explanation": "「小さい」(ちいさい) nghĩa là \"nhỏ, bé\". Lưu ý có âm kéo dài 「い」 ở đầu: ちいさい (không phải ちさい)."
+      }
+    ]
+  },
+  {
+    "id": "kanji-06",
+    "skill": "kanji",
+    "exerciseNumber": 6,
+    "title": "Bài 06",
+    "sourceTitle": "JLPT N5 – Kanji Exercise 06",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-kanji-exercise-6/",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3, 4, 5],
+        "title": "Câu ngữ cảnh (Câu 1 – Câu 5)",
+        "instruction": "Chọn cách đọc đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "<u>雨</u>の[日|ひ]は<u>外</u>へ<u>出ない</u>で、<u>家</u>でゆっくり<u>休み</u>ます。"
+        ],
+        "vietnamese": [
+          "Vào ngày mưa, tôi không ra ngoài mà ở nhà nghỉ ngơi thong thả."
+        ]
+      },
+      {
+        "questionNumbers": [6, 7, 8],
+        "title": "Câu ngữ cảnh (Câu 6 – Câu 8)",
+        "instruction": "Chọn chữ Hán đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "<u>すいようび</u>は<u>がっこう</u>でおべんとうを<u>たべ</u>ます。"
+        ],
+        "vietnamese": [
+          "Thứ Tư tôi ăn cơm hộp (bento) ở trường học."
+        ]
+      },
+      {
+        "questionNumbers": [9, 10],
+        "title": "Câu ngữ cảnh (Câu 9 – Câu 10)",
+        "instruction": "Chọn cách đọc đúng cho các từ được gạch chân:",
+        "paragraphs": [
+          "ふうとうにお[金|かね]が<u>八万円</u><u>入って</u>いました。"
+        ],
+        "vietnamese": [
+          "Trong phong bì có 80.000 yên tiền mặt."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "kanji-06-q01",
+        "number": 1,
+        "type": "kanji",
+        "prompt": "<u>雨</u>",
+        "options": [
+          "うみ",
+          "かみ",
+          "あめ",
+          "あさ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[雨|あめ]",
+        "vietnamese": "Mưa — Vào ngày mưa, tôi không ra ngoài mà ở nhà nghỉ ngơi thong thả.",
+        "grammarPoint": "雨 (VŨ) · あめ",
+        "explanation": "「雨」(あめ) nghĩa là \"mưa\". Đừng nhầm cách đọc với 「海」(うみ: biển) hay 「紙」(かみ: giấy)."
+      },
+      {
+        "id": "kanji-06-q02",
+        "number": 2,
+        "type": "kanji",
+        "prompt": "<u>外</u>",
+        "options": [
+          "がい",
+          "そど",
+          "かい",
+          "そと"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[外|そと]",
+        "vietnamese": "Bên ngoài — Vào ngày mưa, tôi không ra ngoài mà ở nhà nghỉ ngơi thong thả.",
+        "grammarPoint": "外 (NGOẠI) · そと",
+        "explanation": "「外」(そと) nghĩa là \"bên ngoài\", trái nghĩa với 「中」(なか: bên trong). Chú ý âm cuối là と (không có dấu đục ど); âm On がい dùng trong từ ghép như 「外国」."
+      },
+      {
+        "id": "kanji-06-q03",
+        "number": 3,
+        "type": "kanji",
+        "prompt": "<u>出ない</u>",
+        "options": [
+          "だない",
+          "でない",
+          "しゅつない",
+          "しゅない"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[出|で]ない",
+        "vietnamese": "Không ra ngoài — Vào ngày mưa, tôi không ra ngoài mà ở nhà nghỉ ngơi thong thả.",
+        "grammarPoint": "出る (XUẤT) · でる → でない",
+        "explanation": "「出ない」(でない) là thể phủ định ngắn (thể ない) của tự động từ 「出る」(でる: ra ngoài). 「出ないで」 nghĩa là \"không ra ngoài mà...\"."
+      },
+      {
+        "id": "kanji-06-q04",
+        "number": 4,
+        "type": "kanji",
+        "prompt": "<u>家</u>",
+        "options": [
+          "いえ",
+          "や",
+          "けん",
+          "かん"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[家|いえ]",
+        "vietnamese": "Nhà — Vào ngày mưa, tôi không ra ngoài mà ở nhà nghỉ ngơi thong thả.",
+        "grammarPoint": "家 (GIA) · いえ",
+        "explanation": "「家」(いえ) nghĩa là \"nhà, ngôi nhà\" (cũng có thể đọc là うち tùy ngữ cảnh). Chữ 「家」 gồm bộ Miên 「宀」(mái nhà) ở trên."
+      },
+      {
+        "id": "kanji-06-q05",
+        "number": 5,
+        "type": "kanji",
+        "prompt": "<u>休み</u>",
+        "options": [
+          "やすみ",
+          "すすみ",
+          "すみ",
+          "やみ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[休|やす]み",
+        "vietnamese": "Nghỉ ngơi — Vào ngày mưa, tôi không ra ngoài mà ở nhà nghỉ ngơi thong thả.",
+        "grammarPoint": "休む (HƯU) · やすむ → やすみ",
+        "explanation": "「休み(ます)」 là thể ます của động từ 「休む」(やすむ: nghỉ ngơi). Chữ 「休」 gồm bộ Nhân đứng 「亻」(người) tựa vào chữ 「木」(cây)."
+      },
+      {
+        "id": "kanji-06-q06",
+        "number": 6,
+        "type": "kanji",
+        "prompt": "<u>すいようび</u>",
+        "options": [
+          "金曜日",
+          "水曜日",
+          "木曜日",
+          "火曜日"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[水曜日|すいようび]",
+        "vietnamese": "Thứ Tư — Thứ Tư tôi ăn cơm hộp (bento) ở trường học.",
+        "grammarPoint": "水曜日 (THỦY DIỆU NHẬT) · すいようび",
+        "explanation": "「すいようび」 viết là 「水曜日」(Thủy Diệu Nhật), nghĩa là \"thứ Tư\". Chữ 「水」(Thủy: nước) đọc âm On là すい."
+      },
+      {
+        "id": "kanji-06-q07",
+        "number": 7,
+        "type": "kanji",
+        "prompt": "<u>がっこう</u>",
+        "options": [
+          "学功",
+          "学赤",
+          "学変",
+          "学校"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[学校|がっこう]",
+        "vietnamese": "Trường học — Thứ Tư tôi ăn cơm hộp (bento) ở trường học.",
+        "grammarPoint": "学校 (HỌC HIỆU) · がっこう",
+        "explanation": "「がっこう」 viết là 「学校」(Học Hiệu), nghĩa là \"trường học\". Chữ 「校」 gồm bộ Mộc 「木」 bên trái và 「交」 bên phải."
+      },
+      {
+        "id": "kanji-06-q08",
+        "number": 8,
+        "type": "kanji",
+        "prompt": "<u>たべ</u>",
+        "options": [
+          "飲べ",
+          "食べ",
+          "館べ",
+          "吸べ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[食|た]べ",
+        "vietnamese": "Ăn — Thứ Tư tôi ăn cơm hộp (bento) ở trường học.",
+        "grammarPoint": "食べる (THỰC) · たべる",
+        "explanation": "「たべ(ます)」 viết là 「食べ(ます)」, từ động từ 「食べる」(たべる: ăn). Phân biệt với 「飲」(のむ: uống)."
+      },
+      {
+        "id": "kanji-06-q09",
+        "number": 9,
+        "type": "kanji",
+        "prompt": "<u>八万円</u>",
+        "options": [
+          "はちせんえん",
+          "はっせんえん",
+          "はちまんえん",
+          "はっちまんえん"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[八万円|はちまんえん]",
+        "vietnamese": "8 vạn yên (80.000 yên) — Trong phong bì có 80.000 yên tiền mặt.",
+        "grammarPoint": "八万円 (BÁT VẠN VIÊN) · はちまんえん",
+        "explanation": "「八万円」(はちまんえん) nghĩa là \"8 vạn yên\" (80.000 yên). Phân biệt 「万」(まん: 10.000) với 「千」(せん: 1.000), không có âm ngắt っ."
+      },
+      {
+        "id": "kanji-06-q10",
+        "number": 10,
+        "type": "kanji",
+        "prompt": "<u>入って</u>",
+        "options": [
+          "はいって",
+          "いって",
+          "はって",
+          "いいって"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[入|はい]って",
+        "vietnamese": "Đựng ở trong / vào — Trong phong bì có 80.000 yên tiền mặt.",
+        "grammarPoint": "入る (NHẬP) · はいる → はいって",
+        "explanation": "「入って」(はいって) là thể て của tự động từ 「入る」(はいる: có ở trong, đi vào). Kết hợp với 「いました」 diễn tả trạng thái tiền đang nằm sẵn trong phong bì."
+      }
+    ]
+  }
+]

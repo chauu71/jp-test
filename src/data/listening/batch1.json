@@ -1,0 +1,5883 @@
+[
+  {
+    "id": "listening-01",
+    "skill": "listening",
+    "exerciseNumber": 1,
+    "title": "Bài 01",
+    "sourceTitle": "JLPT N5 – Listening Exercise 01",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-1/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-1.pdf",
+    "vocabulary": [
+      {
+        "word": "[女|おんな]の[人|ひと]",
+        "reading": "おんなのひと",
+        "meaning": "người phụ nữ"
+      },
+      {
+        "word": "[男|おとこ]の[人|ひと]",
+        "reading": "おとこのひと",
+        "meaning": "người đàn ông"
+      },
+      {
+        "word": "[話|はな]す",
+        "reading": "はなす",
+        "meaning": "nói, nói chuyện"
+      },
+      {
+        "word": "コート",
+        "reading": "コート",
+        "meaning": "áo khoác dài"
+      },
+      {
+        "word": "どれ",
+        "reading": "どれ",
+        "meaning": "cái nào"
+      },
+      {
+        "word": "[先|さき]に",
+        "reading": "さきに",
+        "meaning": "trước, đi trước"
+      },
+      {
+        "word": "[帰|かえ]る",
+        "reading": "かえる",
+        "meaning": "về, trở về nhà"
+      },
+      {
+        "word": "[白|しろ]い",
+        "reading": "しろい",
+        "meaning": "màu trắng"
+      },
+      {
+        "word": "[長|なが]い",
+        "reading": "ながい",
+        "meaning": "dài"
+      },
+      {
+        "word": "ポケット",
+        "reading": "ポケット",
+        "meaning": "túi áo, túi quần"
+      },
+      {
+        "word": "テーブル",
+        "reading": "テーブル",
+        "meaning": "cái bàn"
+      },
+      {
+        "word": "[成|な]る",
+        "reading": "なる",
+        "meaning": "trở thành, trở nên"
+      },
+      {
+        "word": "お[皿|さら]",
+        "reading": "おさら",
+        "meaning": "cái đĩa"
+      },
+      {
+        "word": "[並|なら]べる",
+        "reading": "ならべる",
+        "meaning": "xếp hàng, bày biện"
+      },
+      {
+        "word": "[大|おお]きい",
+        "reading": "おおきい",
+        "meaning": "to, lớn"
+      },
+      {
+        "word": "[置|お]く",
+        "reading": "おく",
+        "meaning": "đặt, để"
+      },
+      {
+        "word": "[右側|みぎがわ]",
+        "reading": "みぎがわ",
+        "meaning": "bên phải, phía bên phải"
+      },
+      {
+        "word": "ナイフ",
+        "reading": "ナイフ",
+        "meaning": "con dao"
+      },
+      {
+        "word": "[左側|ひだりがわ]",
+        "reading": "ひだりがわ",
+        "meaning": "bên trái, phía bên trái"
+      },
+      {
+        "word": "フォーク",
+        "reading": "フォーク",
+        "meaning": "cái nĩa, dĩa"
+      },
+      {
+        "word": "お[箸|はし]",
+        "reading": "おはし",
+        "meaning": "đôi đũa"
+      },
+      {
+        "word": "[隣|となり]",
+        "reading": "となり",
+        "meaning": "bên cạnh, kế bên"
+      },
+      {
+        "word": "コーヒーカップ",
+        "reading": "コーヒーカップ",
+        "meaning": "tách cà phê"
+      },
+      {
+        "word": "[電話|でんわ]",
+        "reading": "でんわ",
+        "meaning": "điện thoại"
+      },
+      {
+        "word": "[家|いえ]",
+        "reading": "いえ",
+        "meaning": "ngôi nhà"
+      },
+      {
+        "word": "どこ",
+        "reading": "どこ",
+        "meaning": "ở đâu"
+      },
+      {
+        "word": "もしもし",
+        "reading": "もしもし",
+        "meaning": "a lô (khi gọi điện thoại)"
+      },
+      {
+        "word": "[駅|えき]",
+        "reading": "えき",
+        "meaning": "nhà ga"
+      },
+      {
+        "word": "[着|つ]く",
+        "reading": "つく",
+        "meaning": "đến nơi, tới"
+      },
+      {
+        "word": "[行|い]く",
+        "reading": "いく",
+        "meaning": "đi"
+      },
+      {
+        "word": "[道|みち]",
+        "reading": "みち",
+        "meaning": "con đường, lối đi"
+      },
+      {
+        "word": "[教|おし]える",
+        "reading": "おしえる",
+        "meaning": "dạy, chỉ dẫn"
+      },
+      {
+        "word": "[出|で]る",
+        "reading": "でる",
+        "meaning": "ra ngoài, đi ra"
+      },
+      {
+        "word": "[橋|はし]",
+        "reading": "はし",
+        "meaning": "cây cầu"
+      },
+      {
+        "word": "[渡|わた]る",
+        "reading": "わたる",
+        "meaning": "băng qua, đi qua (cầu/đường)"
+      },
+      {
+        "word": "[右|みぎ]",
+        "reading": "みぎ",
+        "meaning": "bên phải"
+      },
+      {
+        "word": "[曲|ま]がる",
+        "reading": "まがる",
+        "meaning": "rẽ, quẹo"
+      },
+      {
+        "word": "[公園|こうえん]",
+        "reading": "こうえん",
+        "meaning": "công viên"
+      },
+      {
+        "word": "[前|まえ]",
+        "reading": "まえ",
+        "meaning": "phía trước, trước"
+      },
+      {
+        "word": "[分|わ]かる",
+        "reading": "わかる",
+        "meaning": "hiểu, biết rõ"
+      },
+      {
+        "word": "いつ",
+        "reading": "いつ",
+        "meaning": "khi nào, bao giờ"
+      },
+      {
+        "word": "[買|か]い[物|もの]",
+        "reading": "かいもの",
+        "meaning": "việc mua sắm"
+      },
+      {
+        "word": "[来月|らいげつ]",
+        "reading": "らいげつ",
+        "meaning": "tháng sau"
+      },
+      {
+        "word": "[二日|ふつか]",
+        "reading": "ふつか",
+        "meaning": "mùng 2, hai ngày"
+      },
+      {
+        "word": "[八日|ようか]",
+        "reading": "ようか",
+        "meaning": "mùng 8, tám ngày"
+      },
+      {
+        "word": "[海|うみ]",
+        "reading": "うみ",
+        "meaning": "biển, bãi biển"
+      },
+      {
+        "word": "[近|ちか]く",
+        "reading": "ちかく",
+        "meaning": "gần, vùng lân cận"
+      },
+      {
+        "word": "[旅行|りょこう]",
+        "reading": "りょこう",
+        "meaning": "du lịch, chuyến đi"
+      },
+      {
+        "word": "[見|み]る",
+        "reading": "みる",
+        "meaning": "nhìn, xem"
+      },
+      {
+        "word": "[本|ほん]",
+        "reading": "ほん",
+        "meaning": "sách"
+      },
+      {
+        "word": "[読|よ]む",
+        "reading": "よむ",
+        "meaning": "đọc"
+      },
+      {
+        "word": "[美味|おい]しい",
+        "reading": "おいしい",
+        "meaning": "ngon"
+      },
+      {
+        "word": "[物|もの]",
+        "reading": "もの",
+        "meaning": "đồ vật, thứ"
+      },
+      {
+        "word": "[食|た]べる",
+        "reading": "たべる",
+        "meaning": "ăn"
+      },
+      {
+        "word": "[日|ひ]",
+        "reading": "ひ",
+        "meaning": "ngày, mặt trời"
+      },
+      {
+        "word": "[部屋|へや]",
+        "reading": "へや",
+        "meaning": "căn phòng"
+      },
+      {
+        "word": "[今|いま]",
+        "reading": "いま",
+        "meaning": "bây giờ"
+      },
+      {
+        "word": "みんな",
+        "reading": "みんな",
+        "meaning": "mọi người"
+      },
+      {
+        "word": "[待|ま]つ",
+        "reading": "まつ",
+        "meaning": "đợi, chờ đợi"
+      },
+      {
+        "word": "アパート",
+        "reading": "アパート",
+        "meaning": "chung cư, căn hộ"
+      },
+      {
+        "word": "[三階|さんがい]",
+        "reading": "さんがい",
+        "meaning": "tầng 3"
+      },
+      {
+        "word": "[階段|かいだん]",
+        "reading": "かいだん",
+        "meaning": "cầu thang"
+      },
+      {
+        "word": "[上|のぼ]る",
+        "reading": "のぼる",
+        "meaning": "leo lên, đi lên"
+      },
+      {
+        "word": "すぐ",
+        "reading": "すぐ",
+        "meaning": "ngay sát, ngay gần"
+      },
+      {
+        "word": "[近|ちか]い",
+        "reading": "ちかい",
+        "meaning": "gần"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-01-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_1.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2007_04_listen_quiz1.jpg"
+      },
+      {
+        "id": "listening-01-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_2.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2007_04_listen_quiz2.jpg"
+      },
+      {
+        "id": "listening-01-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_3.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2007_04_listen_quiz3.jpg"
+      },
+      {
+        "id": "listening-01-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_4.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2007_04_listen_quiz4.jpg"
+      },
+      {
+        "id": "listening-01-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_5.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2007_04_listen_quiz5.jpg"
+      }
+    ]
+  },
+  {
+    "id": "listening-02",
+    "skill": "listening",
+    "exerciseNumber": 2,
+    "title": "Bài 02",
+    "sourceTitle": "JLPT N5 – Listening Exercise 02",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-2/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-2.pdf",
+    "vocabulary": [
+      {
+        "word": "[冷蔵庫|れいぞうこ]",
+        "reading": "れいぞうこ",
+        "meaning": "tủ lạnh"
+      },
+      {
+        "word": "[何|なに]",
+        "reading": "なに",
+        "meaning": "cái gì"
+      },
+      {
+        "word": "[入|い]れる",
+        "reading": "いれる",
+        "meaning": "cho vào, bỏ vào"
+      },
+      {
+        "word": "[果物|くだもの]",
+        "reading": "くだもの",
+        "meaning": "trái cây, hoa quả"
+      },
+      {
+        "word": "お[菓子|かし]",
+        "reading": "おかし",
+        "meaning": "bánh kẹo"
+      },
+      {
+        "word": "[上|うえ]",
+        "reading": "うえ",
+        "meaning": "bên trên, trên"
+      },
+      {
+        "word": "ビール",
+        "reading": "ビール",
+        "meaning": "bia"
+      },
+      {
+        "word": "[温|あたた]かい",
+        "reading": "あたたかい",
+        "meaning": "ấm áp"
+      },
+      {
+        "word": "パーティー",
+        "reading": "パーティー",
+        "meaning": "bữa tiệc"
+      },
+      {
+        "word": "[時間|じかん]",
+        "reading": "じかん",
+        "meaning": "thời gian, tiếng đồng hồ"
+      },
+      {
+        "word": "[一緒|いっしょ]に",
+        "reading": "いっしょに",
+        "meaning": "cùng nhau"
+      },
+      {
+        "word": "[先生|せんせい]",
+        "reading": "せんせい",
+        "meaning": "giáo viên, thầy/cô"
+      },
+      {
+        "word": "[生徒|せいと]",
+        "reading": "せいと",
+        "meaning": "học sinh"
+      },
+      {
+        "word": "[右手|みぎて]",
+        "reading": "みぎて",
+        "meaning": "tay phải"
+      },
+      {
+        "word": "[右脇|みぎわき]",
+        "reading": "みぎわき",
+        "meaning": "nách phải, bên hông phải"
+      },
+      {
+        "word": "[持|も]つ",
+        "reading": "もつ",
+        "meaning": "cầm, mang, sở hữu"
+      },
+      {
+        "word": "[高|たか]い",
+        "reading": "たかい",
+        "meaning": "cao"
+      },
+      {
+        "word": "[挙|あ]げる",
+        "reading": "あげる",
+        "meaning": "giơ lên, nâng lên"
+      },
+      {
+        "word": "ゆっくり",
+        "reading": "ゆっくり",
+        "meaning": "chậm rãi, từ từ"
+      },
+      {
+        "word": "[次|つぎ]",
+        "reading": "つぎ",
+        "meaning": "tiếp theo"
+      },
+      {
+        "word": "[左|ひだり]",
+        "reading": "ひだり",
+        "meaning": "bên trái"
+      },
+      {
+        "word": "[手|て]",
+        "reading": "て",
+        "meaning": "bàn tay, tay"
+      },
+      {
+        "word": "まっすぐ",
+        "reading": "まっすぐ",
+        "meaning": "thẳng, thẳng đứng"
+      },
+      {
+        "word": "[横|よこ]に",
+        "reading": "よこに",
+        "meaning": "theo chiều ngang, sang ngang"
+      },
+      {
+        "word": "[写真|しゃしん]",
+        "reading": "しゃしん",
+        "meaning": "bức ảnh"
+      },
+      {
+        "word": "[建物|たてもの]",
+        "reading": "たてもの",
+        "meaning": "tòa nhà"
+      },
+      {
+        "word": "[撮|と]る",
+        "reading": "とる",
+        "meaning": "chụp (ảnh)"
+      },
+      {
+        "word": "[全部|ぜんぶ]",
+        "reading": "ぜんぶ",
+        "meaning": "toàn bộ, tất cả"
+      },
+      {
+        "word": "[入|はい]る",
+        "reading": "はいる",
+        "meaning": "vào trong, lọt vào (khung hình)"
+      },
+      {
+        "word": "[入|い]り[口|ぐち]",
+        "reading": "いりぐち",
+        "meaning": "lối vào, cổng vào"
+      },
+      {
+        "word": "[今月|こんげつ]",
+        "reading": "こんげつ",
+        "meaning": "tháng này"
+      },
+      {
+        "word": "カレンダー",
+        "reading": "カレンダー",
+        "meaning": "tờ lịch"
+      },
+      {
+        "word": "[来週|らいしゅう]",
+        "reading": "らいしゅう",
+        "meaning": "tuần sau"
+      },
+      {
+        "word": "[金曜日|きんようび]",
+        "reading": "きんようび",
+        "meaning": "thứ Sáu"
+      },
+      {
+        "word": "[十日|とおか]",
+        "reading": "とおか",
+        "meaning": "ngày mùng 10, mười ngày"
+      },
+      {
+        "word": "[忙|いそが]しい",
+        "reading": "いそがしい",
+        "meaning": "bận rộn"
+      },
+      {
+        "word": "[先月|せんげつ]",
+        "reading": "せんげつ",
+        "meaning": "tháng trước"
+      },
+      {
+        "word": "[本当|ほんとう]",
+        "reading": "ほんとう",
+        "meaning": "sự thật, thật sự"
+      },
+      {
+        "word": "[二人|ふたり]",
+        "reading": "ふたり",
+        "meaning": "hai người"
+      },
+      {
+        "word": "[店|みせ]",
+        "reading": "みせ",
+        "meaning": "cửa hàng, tiệm"
+      },
+      {
+        "word": "スカート",
+        "reading": "スカート",
+        "meaning": "chân váy"
+      },
+      {
+        "word": "いかが",
+        "reading": "いかが",
+        "meaning": "thế nào (lịch sự)"
+      },
+      {
+        "word": "[同|おな]じ",
+        "reading": "おなじ",
+        "meaning": "giống nhau, cùng"
+      },
+      {
+        "word": "[形|かたち]",
+        "reading": "かたち",
+        "meaning": "hình dáng, kiểu dáng"
+      },
+      {
+        "word": "[他|ほか]に",
+        "reading": "ほかに",
+        "meaning": "ngoài ra, khác nữa"
+      },
+      {
+        "word": "[黒|くろ]",
+        "reading": "くろ",
+        "meaning": "màu đen"
+      },
+      {
+        "word": "[灰色|はいいろ]",
+        "reading": "はいいろ",
+        "meaning": "màu xám"
+      },
+      {
+        "word": "[赤|あか]",
+        "reading": "あか",
+        "meaning": "màu đỏ"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-02-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_6.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2007_04_listen_quiz6.jpg"
+      },
+      {
+        "id": "listening-02-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_7.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2007_04_listen_quiz7.jpg"
+      },
+      {
+        "id": "listening-02-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_8.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2007_04_listen_quiz8.jpg"
+      },
+      {
+        "id": "listening-02-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_9.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2007_04_listen_quiz9.jpg"
+      },
+      {
+        "id": "listening-02-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_10.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-2-05.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-03",
+    "skill": "listening",
+    "exerciseNumber": 3,
+    "title": "Bài 03",
+    "sourceTitle": "JLPT N5 – Listening Exercise 03",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-3/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-3.pdf",
+    "vocabulary": [
+      {
+        "word": "[病院|びょういん]",
+        "reading": "びょういん",
+        "meaning": "bệnh viện"
+      },
+      {
+        "word": "また",
+        "reading": "また",
+        "meaning": "lại, nữa"
+      },
+      {
+        "word": "[明日|あした]",
+        "reading": "あした",
+        "meaning": "ngày mai"
+      },
+      {
+        "word": "[来|く]る",
+        "reading": "くる",
+        "meaning": "đến, tới"
+      },
+      {
+        "word": "[木曜日|もくようび]",
+        "reading": "もくようび",
+        "meaning": "thứ Năm"
+      },
+      {
+        "word": "[明後日|あさって]",
+        "reading": "あさって",
+        "meaning": "ngày kia"
+      },
+      {
+        "word": "[水曜日|すいようび]",
+        "reading": "すいようび",
+        "meaning": "thứ Tư"
+      },
+      {
+        "word": "[土曜日|どようび]",
+        "reading": "どようび",
+        "meaning": "thứ Bảy"
+      },
+      {
+        "word": "[何日|なんにち]",
+        "reading": "なんにち",
+        "meaning": "ngày mấy, bao nhiêu ngày"
+      },
+      {
+        "word": "プール",
+        "reading": "プール",
+        "meaning": "hồ bơi, bể bơi"
+      },
+      {
+        "word": "よく",
+        "reading": "よく",
+        "meaning": "thường xuyên"
+      },
+      {
+        "word": "[一週間|いっしゅうかん]",
+        "reading": "いっしゅうかん",
+        "meaning": "một tuần"
+      },
+      {
+        "word": "[三日|みっか]",
+        "reading": "みっか",
+        "meaning": "mùng 3, ba ngày"
+      },
+      {
+        "word": "[泳|およ]ぐ",
+        "reading": "およぐ",
+        "meaning": "bơi"
+      },
+      {
+        "word": "[仕事|しごと]",
+        "reading": "しごと",
+        "meaning": "công việc"
+      },
+      {
+        "word": "[一日|いちにち]",
+        "reading": "いちにち",
+        "meaning": "một ngày"
+      },
+      {
+        "word": "[昨日|きのう]",
+        "reading": "きのう",
+        "meaning": "hôm qua"
+      },
+      {
+        "word": "[何時|なんじ]",
+        "reading": "なんじ",
+        "meaning": "mấy giờ"
+      },
+      {
+        "word": "レストラン",
+        "reading": "レストラン",
+        "meaning": "nhà hàng"
+      },
+      {
+        "word": "[働|はたら]く",
+        "reading": "はたらく",
+        "meaning": "làm việc"
+      },
+      {
+        "word": "[時々|ときどき]",
+        "reading": "ときどき",
+        "meaning": "thỉnh thoảng"
+      },
+      {
+        "word": "[遅|おそ]い",
+        "reading": "おそい",
+        "meaning": "muộn, chậm"
+      },
+      {
+        "word": "いつも",
+        "reading": "いつも",
+        "meaning": "luôn luôn, thường xuyên"
+      },
+      {
+        "word": "[昼|ひる]",
+        "reading": "ひる",
+        "meaning": "buổi trưa, ban ngày"
+      },
+      {
+        "word": "[夜|よる]",
+        "reading": "よる",
+        "meaning": "buổi tối, ban đêm"
+      },
+      {
+        "word": "[夕方|ゆうがた]",
+        "reading": "ゆうがた",
+        "meaning": "chiều tối"
+      },
+      {
+        "word": "[大変|たいへん]",
+        "reading": "たいへん",
+        "meaning": "vất vả, khó khăn"
+      },
+      {
+        "word": "[好|す]き",
+        "reading": "すき",
+        "meaning": "thích"
+      },
+      {
+        "word": "[午後|ごご]",
+        "reading": "ごご",
+        "meaning": "buổi chiều, CH (p.m.)"
+      },
+      {
+        "word": "お[酒|さけ]",
+        "reading": "おさけ",
+        "meaning": "rượu"
+      },
+      {
+        "word": "[遠|とお]い",
+        "reading": "とおい",
+        "meaning": "xa"
+      },
+      {
+        "word": "[不便|ふべん]",
+        "reading": "ふべん",
+        "meaning": "bất tiện"
+      },
+      {
+        "word": "[学校|がっこう]",
+        "reading": "がっこう",
+        "meaning": "trường học"
+      },
+      {
+        "word": "[便利|べんり]",
+        "reading": "べんり",
+        "meaning": "tiện lợi"
+      },
+      {
+        "word": "いい",
+        "reading": "いい",
+        "meaning": "tốt, hay"
+      },
+      {
+        "word": "うるさい",
+        "reading": "うるさい",
+        "meaning": "ồn ào"
+      },
+      {
+        "word": "とても",
+        "reading": "とても",
+        "meaning": "rất"
+      },
+      {
+        "word": "[静|しず]か",
+        "reading": "しずか",
+        "meaning": "yên tĩnh"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-03-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_11.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-3-01.gif"
+      },
+      {
+        "id": "listening-03-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_12.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-3-02.gif"
+      },
+      {
+        "id": "listening-03-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_13.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-3-03.gif"
+      },
+      {
+        "id": "listening-03-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_14.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-3-04.gif"
+      },
+      {
+        "id": "listening-03-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_1_15.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-3-05.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-04",
+    "skill": "listening",
+    "exerciseNumber": 4,
+    "title": "Bài 04",
+    "sourceTitle": "JLPT N5 – Listening Exercise 04",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-4/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-4.pdf",
+    "vocabulary": [
+      {
+        "word": "[取|と]る",
+        "reading": "とる",
+        "meaning": "lấy, cầm lấy"
+      },
+      {
+        "word": "[下|した]",
+        "reading": "した",
+        "meaning": "bên dưới, dưới"
+      },
+      {
+        "word": "これ",
+        "reading": "これ",
+        "meaning": "cái này"
+      },
+      {
+        "word": "それ",
+        "reading": "それ",
+        "meaning": "cái đó"
+      },
+      {
+        "word": "[箱|はこ]",
+        "reading": "はこ",
+        "meaning": "cái hộp"
+      },
+      {
+        "word": "[男|おとこ]の[子|こ]",
+        "reading": "おとこのこ",
+        "meaning": "bé trai, cậu bé"
+      },
+      {
+        "word": "お[母|かあ]さん",
+        "reading": "おかあさん",
+        "meaning": "mẹ"
+      },
+      {
+        "word": "[渡|わた]す",
+        "reading": "わたす",
+        "meaning": "trao, đưa cho"
+      },
+      {
+        "word": "[被|かぶ]る",
+        "reading": "かぶる",
+        "meaning": "đội (mũ)"
+      },
+      {
+        "word": "どうして",
+        "reading": "どうして",
+        "meaning": "tại sao"
+      },
+      {
+        "word": "[風邪|かぜ]",
+        "reading": "かぜ",
+        "meaning": "cảm lạnh"
+      },
+      {
+        "word": "[皆|みな]さん",
+        "reading": "みなさん",
+        "meaning": "mọi người (lịch sự)"
+      },
+      {
+        "word": "[飲|の]み[物|もの]",
+        "reading": "のみもの",
+        "meaning": "đồ uống"
+      },
+      {
+        "word": "[忘|わす]れる",
+        "reading": "わすれる",
+        "meaning": "quên"
+      },
+      {
+        "word": "それから",
+        "reading": "それから",
+        "meaning": "sau đó, ngoài ra"
+      },
+      {
+        "word": "[雨|あめ]",
+        "reading": "あめ",
+        "meaning": "mưa"
+      },
+      {
+        "word": "[降|ふ]る",
+        "reading": "ふる",
+        "meaning": "rơi (mưa, tuyết)"
+      },
+      {
+        "word": "[傘|かさ]",
+        "reading": "かさ",
+        "meaning": "cái ô, cái dù"
+      },
+      {
+        "word": "[女|おんな]の[子|こ]",
+        "reading": "おんなのこ",
+        "meaning": "bé gái, cô bé"
+      },
+      {
+        "word": "[財布|さいふ]",
+        "reading": "さいふ",
+        "meaning": "cái ví"
+      },
+      {
+        "word": "[買|か]う",
+        "reading": "かう",
+        "meaning": "mua"
+      },
+      {
+        "word": "[色|いろ]",
+        "reading": "いろ",
+        "meaning": "màu sắc"
+      },
+      {
+        "word": "[丸|まる]い",
+        "reading": "まるい",
+        "meaning": "tròn"
+      },
+      {
+        "word": "[可愛|かわい]い",
+        "reading": "かわいい",
+        "meaning": "dễ thương"
+      },
+      {
+        "word": "[外国語|がいこくご]",
+        "reading": "がいこくご",
+        "meaning": "ngoại ngữ"
+      },
+      {
+        "word": "[国|くに]",
+        "reading": "くに",
+        "meaning": "đất nước, quốc gia"
+      },
+      {
+        "word": "そっち",
+        "reading": "そっち",
+        "meaning": "phía đó, đằng đó"
+      },
+      {
+        "word": "[日本|にほん]",
+        "reading": "にほん",
+        "meaning": "Nhật Bản"
+      },
+      {
+        "word": "こっち",
+        "reading": "こっち",
+        "meaning": "phía này, đằng này"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-04-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_1.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2005_04_listen_quiz1.gif"
+      },
+      {
+        "id": "listening-04-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_2.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2005_04_listen_quiz2.gif"
+      },
+      {
+        "id": "listening-04-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_3.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2005_04_listen_quiz3.gif"
+      },
+      {
+        "id": "listening-04-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_4.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2005_04_listen_quiz4.gif"
+      },
+      {
+        "id": "listening-04-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_5.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2005_04_listen_quiz5.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-05",
+    "skill": "listening",
+    "exerciseNumber": 5,
+    "title": "Bài 05",
+    "sourceTitle": "JLPT N5 – Listening Exercise 05",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-5/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-5.pdf",
+    "vocabulary": [
+      {
+        "word": "[毎日|まいにち]",
+        "reading": "まいにち",
+        "meaning": "mỗi ngày"
+      },
+      {
+        "word": "[会社|かいしゃ]",
+        "reading": "かいしゃ",
+        "meaning": "công ty"
+      },
+      {
+        "word": "どうやって",
+        "reading": "どうやって",
+        "meaning": "bằng cách nào"
+      },
+      {
+        "word": "[自転車|じてんしゃ]",
+        "reading": "じてんしゃ",
+        "meaning": "xe đạp"
+      },
+      {
+        "word": "[歩|ある]く",
+        "reading": "あるく",
+        "meaning": "đi bộ"
+      },
+      {
+        "word": "[少|すこ]し",
+        "reading": "すこし",
+        "meaning": "một chút, ít"
+      },
+      {
+        "word": "バス",
+        "reading": "バス",
+        "meaning": "xe buýt"
+      },
+      {
+        "word": "お[爺|じい]さん",
+        "reading": "おじいさん",
+        "meaning": "ông (nội/ngoại), cụ ông"
+      },
+      {
+        "word": "[七日|なのか]",
+        "reading": "なのか",
+        "meaning": "mùng 7, bảy ngày"
+      },
+      {
+        "word": "[違|ちが]う",
+        "reading": "ちがう",
+        "meaning": "khác, sai"
+      },
+      {
+        "word": "[今日|きょう]",
+        "reading": "きょう",
+        "meaning": "hôm nay"
+      },
+      {
+        "word": "[四日|よっか]",
+        "reading": "よっか",
+        "meaning": "mùng 4, bốn ngày"
+      },
+      {
+        "word": "[六日|むいか]",
+        "reading": "むいか",
+        "meaning": "mùng 6, sáu ngày"
+      },
+      {
+        "word": "[明後日|あさって]",
+        "reading": "あさって",
+        "meaning": "ngày kia"
+      },
+      {
+        "word": "[欲|ほ]しい",
+        "reading": "ほしい",
+        "meaning": "muốn, cần có"
+      },
+      {
+        "word": "ボタン",
+        "reading": "ボタン",
+        "meaning": "cúc áo, nút bấm"
+      },
+      {
+        "word": "[鍵|かぎ]",
+        "reading": "かぎ",
+        "meaning": "chìa khóa"
+      },
+      {
+        "word": "[捜|さが]す",
+        "reading": "さがす",
+        "meaning": "tìm kiếm"
+      },
+      {
+        "word": "[椅子|いす]",
+        "reading": "いす",
+        "meaning": "cái ghế"
+      },
+      {
+        "word": "[本棚|ほんだな]",
+        "reading": "ほんだな",
+        "meaning": "giá sách, tủ sách"
+      },
+      {
+        "word": "ほら",
+        "reading": "ほら",
+        "meaning": "kìa!, nhìn này!"
+      },
+      {
+        "word": "[横|よこ]",
+        "reading": "よこ",
+        "meaning": "bên cạnh, chiều ngang"
+      },
+      {
+        "word": "[昨日|きのう]",
+        "reading": "きのう",
+        "meaning": "hôm qua"
+      },
+      {
+        "word": "テニス",
+        "reading": "テニス",
+        "meaning": "quần vợt, tennis"
+      },
+      {
+        "word": "[楽|たの]しい",
+        "reading": "たのしい",
+        "meaning": "vui vẻ"
+      },
+      {
+        "word": "[疲|つか]れる",
+        "reading": "つかれる",
+        "meaning": "mệt mỏi"
+      },
+      {
+        "word": "サッカー",
+        "reading": "サッカー",
+        "meaning": "bóng đá"
+      },
+      {
+        "word": "[飲|の]む",
+        "reading": "のむ",
+        "meaning": "uống"
+      },
+      {
+        "word": "[元気|げんき]",
+        "reading": "げんき",
+        "meaning": "khỏe mạnh, tràn đầy năng lượng"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-05-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_6.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2005_04_listen_quiz6.gif"
+      },
+      {
+        "id": "listening-05-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_7.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2005_04_listen_quiz7.gif"
+      },
+      {
+        "id": "listening-05-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_8.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2005_04_listen_quiz8.gif"
+      },
+      {
+        "id": "listening-05-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_9.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2005_04_listen_quiz9.gif"
+      },
+      {
+        "id": "listening-05-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_10.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-5-05.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-06",
+    "skill": "listening",
+    "exerciseNumber": 6,
+    "title": "Bài 06",
+    "sourceTitle": "JLPT N5 – Listening Exercise 06",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-6/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-6.pdf",
+    "vocabulary": [
+      {
+        "word": "ただいま",
+        "reading": "ただいま",
+        "meaning": "tôi đã về!"
+      },
+      {
+        "word": "[牛肉|ぎゅうにく]",
+        "reading": "ぎゅうにく",
+        "meaning": "thịt bò"
+      },
+      {
+        "word": "[豚肉|ぶたにく]",
+        "reading": "ぶたにく",
+        "meaning": "thịt lợn, thịt heo"
+      },
+      {
+        "word": "[鶏肉|とりにく]",
+        "reading": "とりにく",
+        "meaning": "thịt gà"
+      },
+      {
+        "word": "[頼|たの]む",
+        "reading": "たのむ",
+        "meaning": "nhờ vả, gọi món"
+      },
+      {
+        "word": "どんな",
+        "reading": "どんな",
+        "meaning": "như thế nào, loại nào"
+      },
+      {
+        "word": "[天気|てんき]",
+        "reading": "てんき",
+        "meaning": "thời tiết"
+      },
+      {
+        "word": "[寒|さむ]い",
+        "reading": "さむい",
+        "meaning": "lạnh (thời tiết)"
+      },
+      {
+        "word": "[悪|わる]い",
+        "reading": "わるい",
+        "meaning": "xấu, tồi"
+      },
+      {
+        "word": "[雪|ゆき]",
+        "reading": "ゆき",
+        "meaning": "tuyết"
+      },
+      {
+        "word": "テレビ",
+        "reading": "テレビ",
+        "meaning": "ti vi"
+      },
+      {
+        "word": "[言|い]う",
+        "reading": "いう",
+        "meaning": "nói"
+      },
+      {
+        "word": "[晴|は]れ",
+        "reading": "はれ",
+        "meaning": "trời nắng, quang đãng"
+      },
+      {
+        "word": "[曇|くも]り",
+        "reading": "くもり",
+        "meaning": "trời nhiều mây, âm u"
+      },
+      {
+        "word": "[仕事|しごと]",
+        "reading": "しごと",
+        "meaning": "công việc"
+      },
+      {
+        "word": "[終|お]わる",
+        "reading": "おわる",
+        "meaning": "kết thúc, xong"
+      },
+      {
+        "word": "[映画|えいが]",
+        "reading": "えいが",
+        "meaning": "bộ phim"
+      },
+      {
+        "word": "[切符|きっぷ]",
+        "reading": "きっぷ",
+        "meaning": "tấm vé"
+      },
+      {
+        "word": "[残念|ざんねん]",
+        "reading": "ざんねん",
+        "meaning": "đáng tiếc"
+      },
+      {
+        "word": "[一人|ひとり]で",
+        "reading": "ひとりで",
+        "meaning": "một mình"
+      },
+      {
+        "word": "[服|ふく]",
+        "reading": "ふく",
+        "meaning": "quần áo"
+      },
+      {
+        "word": "[誰|だれ]",
+        "reading": "だれ",
+        "meaning": "ai"
+      },
+      {
+        "word": "[素敵|すてき]",
+        "reading": "すてき",
+        "meaning": "tuyệt vời, đẹp"
+      },
+      {
+        "word": "お[兄|にい]さん",
+        "reading": "おにいさん",
+        "meaning": "anh trai"
+      },
+      {
+        "word": "[弟|おとうと]さん",
+        "reading": "おとうとさん",
+        "meaning": "em trai (của người khác)"
+      },
+      {
+        "word": "[父|ちち]",
+        "reading": "ちち",
+        "meaning": "bố (của mình)"
+      },
+      {
+        "word": "[何人|なんにん]",
+        "reading": "なんにん",
+        "meaning": "bao nhiêu người"
+      },
+      {
+        "word": "[家族|かぞく]",
+        "reading": "かぞく",
+        "meaning": "gia đình"
+      },
+      {
+        "word": "[両親|りょうしん]",
+        "reading": "りょうしん",
+        "meaning": "bố mẹ, hai thân phụ mẫu"
+      },
+      {
+        "word": "[兄|あに]",
+        "reading": "あに",
+        "meaning": "anh trai (của mình)"
+      },
+      {
+        "word": "[一人|ひとり]",
+        "reading": "ひとり",
+        "meaning": "một người"
+      },
+      {
+        "word": "[姉|あね]",
+        "reading": "あね",
+        "meaning": "chị gái (của mình)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-06-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_11.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-6-01.gif"
+      },
+      {
+        "id": "listening-06-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_12.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-6-02.gif"
+      },
+      {
+        "id": "listening-06-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_13.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-6-03.gif"
+      },
+      {
+        "id": "listening-06-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_14.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-6-04.gif"
+      },
+      {
+        "id": "listening-06-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5_2_15.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-6-05.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-07",
+    "skill": "listening",
+    "exerciseNumber": 7,
+    "title": "Bài 07",
+    "sourceTitle": "JLPT N5 – Listening Exercise 07",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-7/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-7.pdf",
+    "vocabulary": [
+      {
+        "word": "[見|み]せる",
+        "reading": "みせる",
+        "meaning": "cho xem, chỉ cho thấy"
+      },
+      {
+        "word": "[花瓶|かびん]",
+        "reading": "かびん",
+        "meaning": "lọ hoa, bình hoa"
+      },
+      {
+        "word": "[二番目|にばんめ]",
+        "reading": "にばんめ",
+        "meaning": "thứ hai (trong thứ tự)"
+      },
+      {
+        "word": "[勉強|べんきょう]",
+        "reading": "べんきょう",
+        "meaning": "học tập"
+      },
+      {
+        "word": "[誰|だれ]か",
+        "reading": "だれか",
+        "meaning": "ai đó"
+      },
+      {
+        "word": "[教室|きょうしつ]",
+        "reading": "きょうしつ",
+        "meaning": "lớp học, phòng học"
+      },
+      {
+        "word": "[授業|じゅぎょう]",
+        "reading": "じゅぎょう",
+        "meaning": "giờ học, tiết học"
+      },
+      {
+        "word": "ページ",
+        "reading": "ページ",
+        "meaning": "trang (sách)"
+      },
+      {
+        "word": "[始|はじ]める",
+        "reading": "はじめる",
+        "meaning": "bắt đầu"
+      },
+      {
+        "word": "[読|よ]む",
+        "reading": "よむ",
+        "meaning": "đọc"
+      },
+      {
+        "word": "どのように",
+        "reading": "どのように",
+        "meaning": "như thế nào"
+      },
+      {
+        "word": "[日曜日|にちようび]",
+        "reading": "にちようび",
+        "meaning": "Chủ Nhật"
+      },
+      {
+        "word": "[花|はな]",
+        "reading": "はな",
+        "meaning": "bông hoa"
+      },
+      {
+        "word": "[水|みず]",
+        "reading": "みず",
+        "meaning": "nước"
+      },
+      {
+        "word": "きれい",
+        "reading": "きれい",
+        "meaning": "đẹp, sạch sẽ"
+      },
+      {
+        "word": "[洗|あら]う",
+        "reading": "あらう",
+        "meaning": "rửa, giặt"
+      },
+      {
+        "word": "[銀行|ぎんこう]",
+        "reading": "ぎんこう",
+        "meaning": "ngân hàng"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-07-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s1.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2004_04_listen_quiz1.gif"
+      },
+      {
+        "id": "listening-07-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s2.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2004_04_listen_quiz2.gif"
+      },
+      {
+        "id": "listening-07-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s3.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2004_04_listen_quiz3.gif"
+      },
+      {
+        "id": "listening-07-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s4.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2004_04_listen_quiz4.gif"
+      },
+      {
+        "id": "listening-07-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s5.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2004_04_listen_quiz5.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-08",
+    "skill": "listening",
+    "exerciseNumber": 8,
+    "title": "Bài 08",
+    "sourceTitle": "JLPT N5 – Listening Exercise 08",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-8/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-8.pdf",
+    "vocabulary": [
+      {
+        "word": "いらっしゃいませ",
+        "reading": "いらっしゃいませ",
+        "meaning": "xin kính chào quý khách"
+      },
+      {
+        "word": "お[姉|ねえ]さん",
+        "reading": "おねえさん",
+        "meaning": "chị gái"
+      },
+      {
+        "word": "あそこ",
+        "reading": "あそこ",
+        "meaning": "đằng kia, chỗ kia"
+      },
+      {
+        "word": "[人|ひと]",
+        "reading": "ひと",
+        "meaning": "người"
+      },
+      {
+        "word": "[履|は]く",
+        "reading": "はく",
+        "meaning": "đi (giày), mặc (quần/váy)"
+      },
+      {
+        "word": "[眼鏡|めがね]",
+        "reading": "めがね",
+        "meaning": "kính mắt"
+      },
+      {
+        "word": "[会|あ]う",
+        "reading": "あう",
+        "meaning": "gặp gỡ"
+      },
+      {
+        "word": "[毎週|まいしゅう]",
+        "reading": "まいしゅう",
+        "meaning": "mỗi tuần, hằng tuần"
+      },
+      {
+        "word": "[火曜日|かようび]",
+        "reading": "かようび",
+        "meaning": "thứ Ba"
+      },
+      {
+        "word": "[忙|いそが]しい",
+        "reading": "いそがしい",
+        "meaning": "bận rộn"
+      },
+      {
+        "word": "[大丈夫|だいじょうぶ]",
+        "reading": "だいじょうぶ",
+        "meaning": "không sao đâu, ổn"
+      },
+      {
+        "word": "[外|そと]",
+        "reading": "そと",
+        "meaning": "bên ngoài"
+      },
+      {
+        "word": "[今朝|けさ]",
+        "reading": "けさ",
+        "meaning": "sáng nay"
+      },
+      {
+        "word": "[困|こま]る",
+        "reading": "こまる",
+        "meaning": "gặp rắc rối, bối rối"
+      },
+      {
+        "word": "[晴|は]れる",
+        "reading": "はれる",
+        "meaning": "trời quang, nắng lên"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-08-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s6.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2004_04_listen_quiz6.gif"
+      },
+      {
+        "id": "listening-08-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s7.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2004_04_listen_quiz7.gif"
+      },
+      {
+        "id": "listening-08-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s8.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2004_04_listen_quiz8.gif"
+      },
+      {
+        "id": "listening-08-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s9.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2004_04_listen_quiz9.gif"
+      },
+      {
+        "id": "listening-08-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s10.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2004_04_listen_quiz10.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-09",
+    "skill": "listening",
+    "exerciseNumber": 9,
+    "title": "Bài 09",
+    "sourceTitle": "JLPT N5 – Listening Exercise 09",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-9/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-9.pdf",
+    "vocabulary": [
+      {
+        "word": "[歌|うた]",
+        "reading": "うた",
+        "meaning": "bài hát"
+      },
+      {
+        "word": "[聞|き]く",
+        "reading": "きく",
+        "meaning": "nghe"
+      },
+      {
+        "word": "[何時間|なんじかん]",
+        "reading": "なんじかん",
+        "meaning": "bao nhiêu tiếng"
+      },
+      {
+        "word": "バイオリン",
+        "reading": "バイオリン",
+        "meaning": "đàn vi-ô-lông"
+      },
+      {
+        "word": "[練習|れんしゅう]",
+        "reading": "れんしゅう",
+        "meaning": "luyện tập"
+      },
+      {
+        "word": "[上手|じょうず]",
+        "reading": "じょうず",
+        "meaning": "giỏi, khéo léo"
+      },
+      {
+        "word": "どのくらい",
+        "reading": "どのくらい",
+        "meaning": "khoảng bao lâu, khoảng bao nhiêu"
+      },
+      {
+        "word": "[休|やす]み",
+        "reading": "やすみ",
+        "meaning": "kỳ nghỉ, ngày nghỉ"
+      },
+      {
+        "word": "もっと",
+        "reading": "もっと",
+        "meaning": "hơn nữa, thêm nữa"
+      },
+      {
+        "word": "[何|なに]か",
+        "reading": "なにか",
+        "meaning": "cái gì đó"
+      },
+      {
+        "word": "[去年|きょねん]",
+        "reading": "きょねん",
+        "meaning": "năm ngoái"
+      },
+      {
+        "word": "[今年|ことし]",
+        "reading": "ことし",
+        "meaning": "năm nay"
+      },
+      {
+        "word": "[大学生|だいがくせい]",
+        "reading": "だいがくせい",
+        "meaning": "sinh viên đại học"
+      },
+      {
+        "word": "[医者|いしゃ]",
+        "reading": "いしゃ",
+        "meaning": "bác sĩ"
+      },
+      {
+        "word": "すごい",
+        "reading": "すごい",
+        "meaning": "tuyệt vời, lợi hại"
+      },
+      {
+        "word": "[友達|ともだち]",
+        "reading": "ともだち",
+        "meaning": "bạn bè"
+      },
+      {
+        "word": "[結婚|けっこん]",
+        "reading": "けっこん",
+        "meaning": "kết hôn"
+      },
+      {
+        "word": "[有名|ゆうめい]",
+        "reading": "ゆうめい",
+        "meaning": "nổi tiếng"
+      },
+      {
+        "word": "[休|やす]む",
+        "reading": "やすむ",
+        "meaning": "nghỉ ngơi, nghỉ học/làm"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-09-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s11.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-9-01.gif"
+      },
+      {
+        "id": "listening-09-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s12.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-9-02.gif"
+      },
+      {
+        "id": "listening-09-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s13.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-9-03.gif"
+      },
+      {
+        "id": "listening-09-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s14.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-9-04.gif"
+      },
+      {
+        "id": "listening-09-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s15.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-9-05.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-10",
+    "skill": "listening",
+    "exerciseNumber": 10,
+    "title": "Bài 10",
+    "sourceTitle": "JLPT N5 – Listening Exercise 10",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-10/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-10.pdf",
+    "vocabulary": [
+      {
+        "word": "これから",
+        "reading": "これから",
+        "meaning": "từ bây giờ, sắp tới"
+      },
+      {
+        "word": "すぐ",
+        "reading": "すぐ",
+        "meaning": "ngay lập tức"
+      },
+      {
+        "word": "[叔母|おば]さん",
+        "reading": "おばさん",
+        "meaning": "cô, dì, bác gái"
+      },
+      {
+        "word": "[御婆|おばあ]さん",
+        "reading": "おばあさん",
+        "meaning": "bà (nội/ngoại), cụ bà"
+      },
+      {
+        "word": "[二番|にばん]",
+        "reading": "にばん",
+        "meaning": "số 2, thứ hai"
+      },
+      {
+        "word": "[授業中|じゅぎょうちゅう]",
+        "reading": "じゅぎょうちゅう",
+        "meaning": "trong giờ học"
+      },
+      {
+        "word": "コーヒー",
+        "reading": "コーヒー",
+        "meaning": "cà phê"
+      },
+      {
+        "word": "[紅茶|こうちゃ]",
+        "reading": "こうちゃ",
+        "meaning": "hồng trà, trà đen"
+      },
+      {
+        "word": "[熱|あつ]い",
+        "reading": "あつい",
+        "meaning": "nóng (đồ vật, nước)"
+      },
+      {
+        "word": "[冷|つめ]たい",
+        "reading": "つめたい",
+        "meaning": "lạnh, mát lạnh (khi chạm/uống)"
+      },
+      {
+        "word": "お[茶|ちゃ]",
+        "reading": "おちゃ",
+        "meaning": "trà"
+      },
+      {
+        "word": "お[願|ねが]いします",
+        "reading": "おねがいします",
+        "meaning": "làm ơn, xin vui lòng"
+      },
+      {
+        "word": "[後|うし]ろ",
+        "reading": "うしろ",
+        "meaning": "phía sau"
+      },
+      {
+        "word": "[低|ひく]い",
+        "reading": "ひくい",
+        "meaning": "thấp"
+      },
+      {
+        "word": "[閉|し]める",
+        "reading": "しめる",
+        "meaning": "đóng (cửa)"
+      },
+      {
+        "word": "[電気|でんき]",
+        "reading": "でんき",
+        "meaning": "điện, đèn điện"
+      },
+      {
+        "word": "[消|け]す",
+        "reading": "けす",
+        "meaning": "tắt (đèn, điện)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-10-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s16.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-10-01.gif"
+      },
+      {
+        "id": "listening-10-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s17.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-10-02.gif"
+      },
+      {
+        "id": "listening-10-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s18.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-10-03.gif"
+      },
+      {
+        "id": "listening-10-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s19.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2003_04_listen_quiz1.gif"
+      },
+      {
+        "id": "listening-10-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s20.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2003_04_listen_quiz2.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-11",
+    "skill": "listening",
+    "exerciseNumber": 11,
+    "title": "Bài 11",
+    "sourceTitle": "JLPT N5 – Listening Exercise 11",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-11/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-11.pdf",
+    "vocabulary": [
+      {
+        "word": "[乗|の]る",
+        "reading": "のる",
+        "meaning": "lên xe, đi (phương tiện)"
+      },
+      {
+        "word": "[早|はや]く",
+        "reading": "はやく",
+        "meaning": "nhanh chóng, sớm"
+      },
+      {
+        "word": "[白|しろ]い",
+        "reading": "しろい",
+        "meaning": "màu trắng"
+      },
+      {
+        "word": "[違|ちが]う",
+        "reading": "ちがう",
+        "meaning": "khác, sai"
+      },
+      {
+        "word": "[小|ちい]さい",
+        "reading": "ちいさい",
+        "meaning": "nhỏ, bé"
+      },
+      {
+        "word": "[明日|あした]",
+        "reading": "あした",
+        "meaning": "ngày mai"
+      },
+      {
+        "word": "[朝|あさ]",
+        "reading": "あさ",
+        "meaning": "buổi sáng"
+      },
+      {
+        "word": "[食|た]べる",
+        "reading": "たべる",
+        "meaning": "ăn"
+      },
+      {
+        "word": "[朝|あさ]ご[飯|はん]",
+        "reading": "あさごはん",
+        "meaning": "bữa sáng"
+      },
+      {
+        "word": "パン",
+        "reading": "パン",
+        "meaning": "bánh mì"
+      },
+      {
+        "word": "[卵|たまご]",
+        "reading": "たまご",
+        "meaning": "trứng"
+      },
+      {
+        "word": "[飲|の]み[物|もの]",
+        "reading": "のみもの",
+        "meaning": "đồ uống"
+      },
+      {
+        "word": "[水|みず]",
+        "reading": "みず",
+        "meaning": "nước"
+      },
+      {
+        "word": "[料理|りょうり]",
+        "reading": "りょうり",
+        "meaning": "nấu ăn, món ăn"
+      },
+      {
+        "word": "[次|つぎ]",
+        "reading": "つぎ",
+        "meaning": "tiếp theo"
+      },
+      {
+        "word": "クラス",
+        "reading": "クラス",
+        "meaning": "lớp học"
+      },
+      {
+        "word": "[六月|ろくがつ]",
+        "reading": "ろくがつ",
+        "meaning": "tháng Sáu"
+      },
+      {
+        "word": "[七月|しちがつ]",
+        "reading": "しちがつ",
+        "meaning": "tháng Bảy"
+      },
+      {
+        "word": "[道|みち]",
+        "reading": "みち",
+        "meaning": "con đường, phố"
+      },
+      {
+        "word": "[聞|き]く",
+        "reading": "きく",
+        "meaning": "hỏi"
+      },
+      {
+        "word": "[薬屋|くすりや]",
+        "reading": "くすりや",
+        "meaning": "hiệu thuốc, nhà thuốc"
+      },
+      {
+        "word": "[辺|へん]",
+        "reading": "へん",
+        "meaning": "khu vực, vùng lân cận"
+      },
+      {
+        "word": "まっすぐ",
+        "reading": "まっすぐ",
+        "meaning": "thẳng phía trước"
+      },
+      {
+        "word": "[行|い]く",
+        "reading": "いく",
+        "meaning": "đi"
+      },
+      {
+        "word": "[二|ふた]つ[目|め]",
+        "reading": "ふたつめ",
+        "meaning": "thứ hai"
+      },
+      {
+        "word": "[交差点|こうさてん]",
+        "reading": "こうさてん",
+        "meaning": "ngã tư, giao lộ"
+      },
+      {
+        "word": "[右|みぎ]",
+        "reading": "みぎ",
+        "meaning": "bên phải"
+      },
+      {
+        "word": "[曲|ま]がる",
+        "reading": "まがる",
+        "meaning": "rẽ, quẹo"
+      },
+      {
+        "word": "[大|おお]きい",
+        "reading": "おおきい",
+        "meaning": "to, lớn"
+      },
+      {
+        "word": "[本屋|ほんや]",
+        "reading": "ほんや",
+        "meaning": "hiệu sách"
+      },
+      {
+        "word": "[見|み]える",
+        "reading": "みえる",
+        "meaning": "nhìn thấy được"
+      },
+      {
+        "word": "[隣|となり]",
+        "reading": "となり",
+        "meaning": "bên cạnh, kế bên"
+      },
+      {
+        "word": "[新聞|しんぶん]",
+        "reading": "しんぶん",
+        "meaning": "tờ báo"
+      },
+      {
+        "word": "[見|み]る",
+        "reading": "みる",
+        "meaning": "nhìn, xem"
+      },
+      {
+        "word": "[午後|ごご]",
+        "reading": "ごご",
+        "meaning": "buổi chiều, CH (p.m.)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-11-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s21.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2003_04_listen_quiz3.gif"
+      },
+      {
+        "id": "listening-11-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s22.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2003_04_listen_quiz4.gif"
+      },
+      {
+        "id": "listening-11-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s23.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2003_04_listen_quiz5.gif"
+      },
+      {
+        "id": "listening-11-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s24.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2003_04_listen_quiz6.gif"
+      },
+      {
+        "id": "listening-11-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0002/n5s25.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2003_04_listen_quiz7.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-12",
+    "skill": "listening",
+    "exerciseNumber": 12,
+    "title": "Bài 12",
+    "sourceTitle": "JLPT N5 – Listening Exercise 12",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-12/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-12.pdf",
+    "vocabulary": [
+      {
+        "word": "もらう",
+        "reading": "もらう",
+        "meaning": "nhận được"
+      },
+      {
+        "word": "[猫|ねこ]",
+        "reading": "ねこ",
+        "meaning": "con mèo"
+      },
+      {
+        "word": "[誕生日|たんじょうび]",
+        "reading": "たんじょうび",
+        "meaning": "sinh nhật"
+      },
+      {
+        "word": "くれる",
+        "reading": "くれる",
+        "meaning": "cho, tặng (cho mình)"
+      },
+      {
+        "word": "[犬|いぬ]",
+        "reading": "いぬ",
+        "meaning": "con chó"
+      },
+      {
+        "word": "[人形|にんぎょう]",
+        "reading": "にんぎょう",
+        "meaning": "búp bê"
+      },
+      {
+        "word": "[部屋|へや]",
+        "reading": "へや",
+        "meaning": "căn phòng"
+      },
+      {
+        "word": "[外|そと]",
+        "reading": "そと",
+        "meaning": "bên ngoài"
+      },
+      {
+        "word": "[花|はな]",
+        "reading": "はな",
+        "meaning": "bông hoa"
+      },
+      {
+        "word": "[置|お]く",
+        "reading": "おく",
+        "meaning": "đặt, để"
+      },
+      {
+        "word": "[好|す]き",
+        "reading": "すき",
+        "meaning": "thích"
+      },
+      {
+        "word": "[下|した]の[部屋|へや]",
+        "reading": "したのへや",
+        "meaning": "phòng tầng dưới"
+      },
+      {
+        "word": "ホテル",
+        "reading": "ホテル",
+        "meaning": "khách sạn"
+      },
+      {
+        "word": "[入|はい]る",
+        "reading": "はいる",
+        "meaning": "đi vào, bước vào"
+      },
+      {
+        "word": "[荷物|にもつ]",
+        "reading": "にもつ",
+        "meaning": "hành lý"
+      },
+      {
+        "word": "[自分|じぶん]",
+        "reading": "じぶん",
+        "meaning": "bản thân, tự mình"
+      },
+      {
+        "word": "[持|も]つ",
+        "reading": "もつ",
+        "meaning": "cầm, mang vác"
+      },
+      {
+        "word": "[晩|ばん]ご[飯|はん]",
+        "reading": "ばんごはん",
+        "meaning": "bữa tối"
+      },
+      {
+        "word": "[食堂|しょくどう]",
+        "reading": "しょくどう",
+        "meaning": "nhà ăn, phòng ăn"
+      },
+      {
+        "word": "[時半|じはん]",
+        "reading": "じはん",
+        "meaning": "giờ rưỡi"
+      },
+      {
+        "word": "お[風呂|ふろ]",
+        "reading": "おふろ",
+        "meaning": "bồn tắm, phòng tắm"
+      },
+      {
+        "word": "[名前|なまえ]",
+        "reading": "なまえ",
+        "meaning": "tên"
+      },
+      {
+        "word": "[番号|ばんごう]",
+        "reading": "ばんごう",
+        "meaning": "số, con số"
+      },
+      {
+        "word": "[書|か]く",
+        "reading": "かく",
+        "meaning": "viết"
+      },
+      {
+        "word": "[紙|かみ]",
+        "reading": "かみ",
+        "meaning": "giấy"
+      },
+      {
+        "word": "[写真|しゃしん]",
+        "reading": "しゃしん",
+        "meaning": "bức ảnh"
+      },
+      {
+        "word": "[左|ひだり]",
+        "reading": "ひだり",
+        "meaning": "bên trái"
+      },
+      {
+        "word": "[会|あ]う",
+        "reading": "あう",
+        "meaning": "gặp gỡ"
+      },
+      {
+        "word": "[遅|おそ]く",
+        "reading": "おそく",
+        "meaning": "muộn"
+      },
+      {
+        "word": "[昼|ひる]ご[飯|はん]",
+        "reading": "ひるごはん",
+        "meaning": "bữa trưa"
+      },
+      {
+        "word": "ちょうどいい",
+        "reading": "ちょうどいい",
+        "meaning": "vừa đẹp, vừa đúng lúc"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-12-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s26.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2003_04_listen_quiz8.gif"
+      },
+      {
+        "id": "listening-12-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s27.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2003_04_listen_quiz9.gif"
+      },
+      {
+        "id": "listening-12-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s28.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2003_04_listen_quiz10.gif"
+      },
+      {
+        "id": "listening-12-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s29.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2003_04_listen_quiz11.gif"
+      },
+      {
+        "id": "listening-12-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s30.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-12-05.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-13",
+    "skill": "listening",
+    "exerciseNumber": 13,
+    "title": "Bài 13",
+    "sourceTitle": "JLPT N5 – Listening Exercise 13",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-13/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-13.pdf",
+    "vocabulary": [
+      {
+        "word": "お[父|とう]さん",
+        "reading": "おとうさん",
+        "meaning": "bố"
+      },
+      {
+        "word": "お[母|かあ]さん",
+        "reading": "おかあさん",
+        "meaning": "mẹ"
+      },
+      {
+        "word": "[話|はな]す",
+        "reading": "はなす",
+        "meaning": "nói, nói chuyện"
+      },
+      {
+        "word": "[今晩|こんばん]",
+        "reading": "こんばん",
+        "meaning": "tối nay"
+      },
+      {
+        "word": "サッカー",
+        "reading": "サッカー",
+        "meaning": "bóng đá"
+      },
+      {
+        "word": "[練習|れんしゅう]",
+        "reading": "れんしゅう",
+        "meaning": "luyện tập"
+      },
+      {
+        "word": "[寝|ね]る",
+        "reading": "ねる",
+        "meaning": "ngủ, đi ngủ"
+      },
+      {
+        "word": "[起|お]きる",
+        "reading": "おきる",
+        "meaning": "thức dậy"
+      },
+      {
+        "word": "この[後|あと]",
+        "reading": "このあと",
+        "meaning": "sau đây, sau lúc này"
+      },
+      {
+        "word": "[休|やす]む",
+        "reading": "やすむ",
+        "meaning": "nghỉ ngơi, giải lao"
+      },
+      {
+        "word": "[飲|の]む",
+        "reading": "のむ",
+        "meaning": "uống"
+      },
+      {
+        "word": "ケーキ",
+        "reading": "ケーキ",
+        "meaning": "bánh ngọt, bánh kem"
+      },
+      {
+        "word": "もうすぐ",
+        "reading": "もうすぐ",
+        "meaning": "sắp sửa, chẳng mấy chốc"
+      },
+      {
+        "word": "[出|で]かける",
+        "reading": "でかける",
+        "meaning": "đi ra ngoài"
+      },
+      {
+        "word": "やっぱり",
+        "reading": "やっぱり",
+        "meaning": "quả nhiên, đúng như nghĩ"
+      },
+      {
+        "word": "[作|つく]る",
+        "reading": "つくる",
+        "meaning": "làm, chế biến"
+      },
+      {
+        "word": "[肉|にく]",
+        "reading": "にく",
+        "meaning": "thịt"
+      },
+      {
+        "word": "[魚|さかな]",
+        "reading": "さかな",
+        "meaning": "cá"
+      },
+      {
+        "word": "[野菜|やさい]",
+        "reading": "やさい",
+        "meaning": "rau củ"
+      },
+      {
+        "word": "カレー",
+        "reading": "カレー",
+        "meaning": "cà ri"
+      },
+      {
+        "word": "[昨日|きのう]",
+        "reading": "きのう",
+        "meaning": "hôm qua"
+      },
+      {
+        "word": "[今朝|けさ]",
+        "reading": "けさ",
+        "meaning": "sáng nay"
+      },
+      {
+        "word": "[電車|でんしゃ]",
+        "reading": "でんしゃ",
+        "meaning": "tàu điện"
+      },
+      {
+        "word": "[南|みなみ]",
+        "reading": "みなみ",
+        "meaning": "phía nam"
+      },
+      {
+        "word": "[公園|こうえん]",
+        "reading": "こうえん",
+        "meaning": "công viên"
+      },
+      {
+        "word": "[借|か]りる",
+        "reading": "かりる",
+        "meaning": "mượn, thuê"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-13-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s31.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-13-01.gif"
+      },
+      {
+        "id": "listening-13-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s32.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-13-02.gif"
+      },
+      {
+        "id": "listening-13-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s33.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-13-03.gif"
+      },
+      {
+        "id": "listening-13-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s34.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-13-04.gif"
+      },
+      {
+        "id": "listening-13-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s35.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-13-05.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-14",
+    "skill": "listening",
+    "exerciseNumber": 14,
+    "title": "Bài 14",
+    "sourceTitle": "JLPT N5 – Listening Exercise 14",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-14/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-14.pdf",
+    "vocabulary": [
+      {
+        "word": "[会社|かいしゃ]",
+        "reading": "かいしゃ",
+        "meaning": "công ty"
+      },
+      {
+        "word": "[来|く]る",
+        "reading": "くる",
+        "meaning": "đến, tới"
+      },
+      {
+        "word": "うち",
+        "reading": "うち",
+        "meaning": "nhà (của mình)"
+      },
+      {
+        "word": "[近|ちか]い",
+        "reading": "ちかい",
+        "meaning": "gần"
+      },
+      {
+        "word": "[図書館|としょかん]",
+        "reading": "としょかん",
+        "meaning": "thư viện"
+      },
+      {
+        "word": "そば",
+        "reading": "そば",
+        "meaning": "bên cạnh, gần sát"
+      },
+      {
+        "word": "[面白|おもしろ]い",
+        "reading": "おもしろい",
+        "meaning": "thú vị, hay"
+      },
+      {
+        "word": "[涼|すず]しい",
+        "reading": "すずしい",
+        "meaning": "mát mẻ"
+      },
+      {
+        "word": "[静|しず]か",
+        "reading": "しずか",
+        "meaning": "yên tĩnh"
+      },
+      {
+        "word": "[暑|あつ]い",
+        "reading": "あつい",
+        "meaning": "nóng (thời tiết)"
+      },
+      {
+        "word": "デパート",
+        "reading": "デパート",
+        "meaning": "trung tâm thương mại, bách hóa"
+      },
+      {
+        "word": "[中|なか]",
+        "reading": "なか",
+        "meaning": "bên trong"
+      },
+      {
+        "word": "[靴|くつ]",
+        "reading": "くつ",
+        "meaning": "giày dép"
+      },
+      {
+        "word": "[売|う]る",
+        "reading": "うる",
+        "meaning": "bán"
+      },
+      {
+        "word": "ネクタイ",
+        "reading": "ネクタイ",
+        "meaning": "cà vạt"
+      },
+      {
+        "word": "[階|かい]",
+        "reading": "かい",
+        "meaning": "tầng lầu"
+      },
+      {
+        "word": "[建物|たてもの]",
+        "reading": "たてもの",
+        "meaning": "tòa nhà"
+      },
+      {
+        "word": "あちら",
+        "reading": "あちら",
+        "meaning": "phía kia, đằng kia (lịch sự)"
+      },
+      {
+        "word": "[夏休|なつやす]み",
+        "reading": "なつやすみ",
+        "meaning": "kỳ nghỉ hè"
+      },
+      {
+        "word": "[国|くに]",
+        "reading": "くに",
+        "meaning": "đất nước, quốc gia"
+      },
+      {
+        "word": "[帰|かえ]る",
+        "reading": "かえる",
+        "meaning": "trở về, về quê/nhà"
+      },
+      {
+        "word": "[両親|りょうしん]",
+        "reading": "りょうしん",
+        "meaning": "bố mẹ, hai thân phụ mẫu"
+      },
+      {
+        "word": "[北|きた]",
+        "reading": "きた",
+        "meaning": "phía bắc"
+      },
+      {
+        "word": "[一年中|いちねんじゅう]",
+        "reading": "いちねんじゅう",
+        "meaning": "quanh năm, suốt cả năm"
+      },
+      {
+        "word": "[電話|でんわ]",
+        "reading": "でんわ",
+        "meaning": "điện thoại"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-14-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s36.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-14-01.gif"
+      },
+      {
+        "id": "listening-14-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s37.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-14-02.gif"
+      },
+      {
+        "id": "listening-14-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s38.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-14-03.gif"
+      },
+      {
+        "id": "listening-14-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s39.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-14-04.gif"
+      },
+      {
+        "id": "listening-14-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s40.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2002_04_listen_quiz1.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-15",
+    "skill": "listening",
+    "exerciseNumber": 15,
+    "title": "Bài 15",
+    "sourceTitle": "JLPT N5 – Listening Exercise 15",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-15/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-15.pdf",
+    "vocabulary": [
+      {
+        "word": "[店|みせ]",
+        "reading": "みせ",
+        "meaning": "cửa hàng"
+      },
+      {
+        "word": "[早|はや]い",
+        "reading": "はやい",
+        "meaning": "sớm, nhanh"
+      },
+      {
+        "word": "[最後|さいご]",
+        "reading": "さいご",
+        "meaning": "cuối cùng"
+      },
+      {
+        "word": "[背|せ]が[高|たか]い",
+        "reading": "せがたかい",
+        "meaning": "cao (vóc dáng người)"
+      },
+      {
+        "word": "[長|なが]い",
+        "reading": "ながい",
+        "meaning": "dài"
+      },
+      {
+        "word": "[楽|たの]しみ",
+        "reading": "たのしみ",
+        "meaning": "mong chờ, niềm vui"
+      },
+      {
+        "word": "[始|はじ]まる",
+        "reading": "はじまる",
+        "meaning": "bắt đầu (tự động từ)"
+      },
+      {
+        "word": "[映画館|えいがかん]",
+        "reading": "えいがかん",
+        "meaning": "rạp chiếu phim"
+      },
+      {
+        "word": "[忘|わす]れる",
+        "reading": "わすれる",
+        "meaning": "quên"
+      },
+      {
+        "word": "[鞄|かばん]",
+        "reading": "かばん",
+        "meaning": "cái cặp, túi xách"
+      },
+      {
+        "word": "[他|ほか]に",
+        "reading": "ほかに",
+        "meaning": "ngoài ra, khác nữa"
+      },
+      {
+        "word": "[絵|え]",
+        "reading": "え",
+        "meaning": "bức tranh, hình vẽ"
+      },
+      {
+        "word": "ハンカチ",
+        "reading": "ハンカチ",
+        "meaning": "khăn tay"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-15-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s41.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2002_04_listen_quiz2.gif"
+      },
+      {
+        "id": "listening-15-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s42.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2002_04_listen_quiz3.gif"
+      },
+      {
+        "id": "listening-15-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s43.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2002_04_listen_quiz4.gif"
+      },
+      {
+        "id": "listening-15-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s44.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2002_04_listen_quiz5.gif"
+      },
+      {
+        "id": "listening-15-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s45.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2002_04_listen_quiz6.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-16",
+    "skill": "listening",
+    "exerciseNumber": 16,
+    "title": "Bài 16",
+    "sourceTitle": "JLPT N5 – Listening Exercise 16",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-16/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-16.pdf",
+    "vocabulary": [
+      {
+        "word": "[椅子|いす]",
+        "reading": "いす",
+        "meaning": "cái ghế"
+      },
+      {
+        "word": "[窓|まど]",
+        "reading": "まど",
+        "meaning": "cửa sổ"
+      },
+      {
+        "word": "[本棚|ほんだな]",
+        "reading": "ほんだな",
+        "meaning": "giá sách, tủ sách"
+      },
+      {
+        "word": "ドア",
+        "reading": "ドア",
+        "meaning": "cửa ra vào"
+      },
+      {
+        "word": "[横|よこ]",
+        "reading": "よこ",
+        "meaning": "bên cạnh, ngang"
+      },
+      {
+        "word": "[暖|あたた]かい",
+        "reading": "あたたかい",
+        "meaning": "ấm áp (thời tiết)"
+      },
+      {
+        "word": "[一日|いちにち]",
+        "reading": "いちにち",
+        "meaning": "một ngày"
+      },
+      {
+        "word": "[風|かぜ]",
+        "reading": "かぜ",
+        "meaning": "gió"
+      },
+      {
+        "word": "[強|つよ]い",
+        "reading": "つよい",
+        "meaning": "mạnh"
+      },
+      {
+        "word": "[色|いろ]",
+        "reading": "いろ",
+        "meaning": "màu sắc"
+      },
+      {
+        "word": "[丸|まる]い",
+        "reading": "まるい",
+        "meaning": "tròn"
+      },
+      {
+        "word": "[弟|おとうと]",
+        "reading": "おとうと",
+        "meaning": "em trai"
+      },
+      {
+        "word": "[眼鏡|めがね]",
+        "reading": "めがね",
+        "meaning": "kính mắt"
+      },
+      {
+        "word": "[休|やす]み",
+        "reading": "やすみ",
+        "meaning": "nghỉ ngơi, ngày nghỉ"
+      },
+      {
+        "word": "[友達|ともだち]",
+        "reading": "ともだち",
+        "meaning": "bạn bè"
+      },
+      {
+        "word": "[旅行|りょこう]",
+        "reading": "りょこう",
+        "meaning": "du lịch, chuyến đi"
+      },
+      {
+        "word": "[海|うみ]",
+        "reading": "うみ",
+        "meaning": "biển, bãi biển"
+      },
+      {
+        "word": "[山|やま]",
+        "reading": "やま",
+        "meaning": "ngọn núi"
+      },
+      {
+        "word": "[登|のぼ]る",
+        "reading": "のぼる",
+        "meaning": "leo (núi)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-16-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s46.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2002_04_listen_quiz7.gif"
+      },
+      {
+        "id": "listening-16-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s47.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2002_04_listen_quiz8.gif"
+      },
+      {
+        "id": "listening-16-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s48.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2002_04_listen_quiz9.gif"
+      },
+      {
+        "id": "listening-16-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s49.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2002_04_listen_quiz10.gif"
+      },
+      {
+        "id": "listening-16-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s50.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-16-05.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-17",
+    "skill": "listening",
+    "exerciseNumber": 17,
+    "title": "Bài 17",
+    "sourceTitle": "JLPT N5 – Listening Exercise 17",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-17/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-17.pdf",
+    "vocabulary": [
+      {
+        "word": "きれい",
+        "reading": "きれい",
+        "meaning": "đẹp, xinh đẹp"
+      },
+      {
+        "word": "[撮|と]る",
+        "reading": "とる",
+        "meaning": "chụp (ảnh)"
+      },
+      {
+        "word": "ここ",
+        "reading": "ここ",
+        "meaning": "ở đây"
+      },
+      {
+        "word": "カメラ",
+        "reading": "カメラ",
+        "meaning": "máy ảnh"
+      },
+      {
+        "word": "[押|お]す",
+        "reading": "おす",
+        "meaning": "ấn, nhấn, đẩy"
+      },
+      {
+        "word": "[駅|えき]",
+        "reading": "えき",
+        "meaning": "nhà ga"
+      },
+      {
+        "word": "[喫茶店|きっさてん]",
+        "reading": "きっさてん",
+        "meaning": "quán cà phê, quán giải khát"
+      },
+      {
+        "word": "[近|ちか]い",
+        "reading": "ちかい",
+        "meaning": "gần"
+      },
+      {
+        "word": "はじめまして",
+        "reading": "はじめまして",
+        "meaning": "rất hân hạnh được gặp mặt"
+      },
+      {
+        "word": "[一年前|いちねんまえ]",
+        "reading": "いちねんまえ",
+        "meaning": "một năm trước"
+      },
+      {
+        "word": "[日本語|にほんご]",
+        "reading": "にほんご",
+        "meaning": "tiếng Nhật"
+      },
+      {
+        "word": "[音楽|おんがく]",
+        "reading": "おんがく",
+        "meaning": "âm nhạc"
+      },
+      {
+        "word": "スポーツ",
+        "reading": "スポーツ",
+        "meaning": "thể thao"
+      },
+      {
+        "word": "コンピューター",
+        "reading": "コンピューター",
+        "meaning": "máy tính"
+      },
+      {
+        "word": "[四月|しがつ]",
+        "reading": "しがつ",
+        "meaning": "tháng Tư"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-17-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s51.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-17-01.gif"
+      },
+      {
+        "id": "listening-17-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s52.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-17-02.gif"
+      },
+      {
+        "id": "listening-17-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s53.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-17-03.gif"
+      },
+      {
+        "id": "listening-17-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s54.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-17-04.gif"
+      },
+      {
+        "id": "listening-17-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s55.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-17-05.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-18",
+    "skill": "listening",
+    "exerciseNumber": 18,
+    "title": "Bài 18",
+    "sourceTitle": "JLPT N5 – Listening Exercise 18",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-18/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-18.pdf",
+    "vocabulary": [
+      {
+        "word": "[取|と]る",
+        "reading": "とる",
+        "meaning": "lấy, cầm lấy"
+      },
+      {
+        "word": "[切|き]る",
+        "reading": "きる",
+        "meaning": "cắt"
+      },
+      {
+        "word": "[物|もの]",
+        "reading": "もの",
+        "meaning": "đồ vật, thứ"
+      },
+      {
+        "word": "はさみ",
+        "reading": "はさみ",
+        "meaning": "cái kéo"
+      },
+      {
+        "word": "ケーキ",
+        "reading": "ケーキ",
+        "meaning": "bánh ngọt, bánh kem"
+      },
+      {
+        "word": "ナイフ",
+        "reading": "ナイフ",
+        "meaning": "con dao"
+      },
+      {
+        "word": "お[皿|さら]",
+        "reading": "おさら",
+        "meaning": "cái đĩa"
+      },
+      {
+        "word": "[何歳|なんさい]",
+        "reading": "なんさい",
+        "meaning": "bao nhiêu tuổi"
+      },
+      {
+        "word": "[今|いま]",
+        "reading": "いま",
+        "meaning": "bây giờ, hiện tại"
+      },
+      {
+        "word": "もうすぐ",
+        "reading": "もうすぐ",
+        "meaning": "sắp sửa, chẳng mấy chốc"
+      },
+      {
+        "word": "[二十歳|はたち]",
+        "reading": "はたち",
+        "meaning": "20 tuổi"
+      },
+      {
+        "word": "[来週|らいしゅう]",
+        "reading": "らいしゅう",
+        "meaning": "tuần sau"
+      },
+      {
+        "word": "[大人|おとな]",
+        "reading": "おとな",
+        "meaning": "người lớn"
+      },
+      {
+        "word": "[全部|ぜんぶ]",
+        "reading": "ぜんぶ",
+        "meaning": "tất cả, toàn bộ"
+      },
+      {
+        "word": "[授業|じゅぎょう]",
+        "reading": "じゅぎょう",
+        "meaning": "giờ học, bài học"
+      },
+      {
+        "word": "[病院|びょういん]",
+        "reading": "びょういん",
+        "meaning": "bệnh viện"
+      },
+      {
+        "word": "[鍵|かぎ]",
+        "reading": "かぎ",
+        "meaning": "chìa khóa"
+      },
+      {
+        "word": "[番号|ばんごう]",
+        "reading": "ばんごう",
+        "meaning": "số, dãy số"
+      },
+      {
+        "word": "[何番|なんばん]",
+        "reading": "なんばん",
+        "meaning": "số mấy"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-18-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s56.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-18-01.gif"
+      },
+      {
+        "id": "listening-18-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s57.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-18-02.gif"
+      },
+      {
+        "id": "listening-18-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s58.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-18-03.gif"
+      },
+      {
+        "id": "listening-18-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s59.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-18-04.gif"
+      },
+      {
+        "id": "listening-18-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s60.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2001_04_listen_quiz1.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-19",
+    "skill": "listening",
+    "exerciseNumber": 19,
+    "title": "Bài 19",
+    "sourceTitle": "JLPT N5 – Listening Exercise 19",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-19/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-19.pdf",
+    "vocabulary": [
+      {
+        "word": "[箱|はこ]",
+        "reading": "はこ",
+        "meaning": "cái hộp"
+      },
+      {
+        "word": "[花瓶|かびん]",
+        "reading": "かびん",
+        "meaning": "lọ hoa, bình hoa"
+      },
+      {
+        "word": "[置|お]く",
+        "reading": "おく",
+        "meaning": "đặt, để"
+      },
+      {
+        "word": "[毎度|まいど]",
+        "reading": "まいど",
+        "meaning": "mỗi lần"
+      },
+      {
+        "word": "[忘|わす]れ[物|もの]",
+        "reading": "わすれもの",
+        "meaning": "đồ bỏ quên, đồ thất lạc"
+      },
+      {
+        "word": "どなた",
+        "reading": "どなた",
+        "meaning": "vị nào, ai (lịch sự)"
+      },
+      {
+        "word": "[四角|しかく]い",
+        "reading": "しかくい",
+        "meaning": "hình vuông, vuông vức"
+      },
+      {
+        "word": "[大|おお]きい",
+        "reading": "おおきい",
+        "meaning": "to, lớn"
+      },
+      {
+        "word": "[黒|くろ]い",
+        "reading": "くろい",
+        "meaning": "màu đen"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-19-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s61.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2001_04_listen_quiz2.gif"
+      },
+      {
+        "id": "listening-19-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s62.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2001_04_listen_quiz3.gif"
+      },
+      {
+        "id": "listening-19-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s63.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2001_04_listen_quiz4.gif"
+      },
+      {
+        "id": "listening-19-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s64.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2001_04_listen_quiz5.gif"
+      },
+      {
+        "id": "listening-19-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s65.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2001_04_listen_quiz6.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-20",
+    "skill": "listening",
+    "exerciseNumber": 20,
+    "title": "Bài 20",
+    "sourceTitle": "JLPT N5 – Listening Exercise 20",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-20/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-20.pdf",
+    "vocabulary": [
+      {
+        "word": "[順番|じゅんばん]",
+        "reading": "じゅんばん",
+        "meaning": "thứ tự, lượt"
+      },
+      {
+        "word": "[練習|れんしゅう]",
+        "reading": "れんしゅう",
+        "meaning": "luyện tập"
+      },
+      {
+        "word": "[少|すこ]し",
+        "reading": "すこし",
+        "meaning": "một chút, ít"
+      },
+      {
+        "word": "まず",
+        "reading": "まず",
+        "meaning": "trước hết, đầu tiên"
+      },
+      {
+        "word": "[走|はし]る",
+        "reading": "はしる",
+        "meaning": "chạy"
+      },
+      {
+        "word": "グラフ",
+        "reading": "グラフ",
+        "meaning": "biểu đồ"
+      },
+      {
+        "word": "[食|た]べ[物|もの]",
+        "reading": "たべもの",
+        "meaning": "đồ ăn, thức ăn"
+      },
+      {
+        "word": "[少|すく]ない",
+        "reading": "すくない",
+        "meaning": "ít"
+      },
+      {
+        "word": "たいてい",
+        "reading": "たいてい",
+        "meaning": "thông thường, phần lớn"
+      },
+      {
+        "word": "[牛乳|ぎゅうにゅう]",
+        "reading": "ぎゅうにゅう",
+        "meaning": "sữa bò"
+      },
+      {
+        "word": "ボールペン",
+        "reading": "ボールペン",
+        "meaning": "bút bi"
+      },
+      {
+        "word": "[貸|か]す",
+        "reading": "かす",
+        "meaning": "cho mượn"
+      },
+      {
+        "word": "[赤|あか]い",
+        "reading": "あかい",
+        "meaning": "màu đỏ"
+      },
+      {
+        "word": "[青|あお]い",
+        "reading": "あおい",
+        "meaning": "màu xanh dương"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-20-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s66.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2001_04_listen_quiz7.gif"
+      },
+      {
+        "id": "listening-20-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s67.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2001_04_listen_quiz8.gif"
+      },
+      {
+        "id": "listening-20-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s68.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2001_04_listen_quiz9.gif"
+      },
+      {
+        "id": "listening-20-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s69.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/2001_04_listen_quiz10.gif"
+      },
+      {
+        "id": "listening-20-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0003/n5s70.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/image/jlpt-n5-listening-20-05.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-21",
+    "skill": "listening",
+    "exerciseNumber": 21,
+    "title": "Bài 21",
+    "sourceTitle": "JLPT N5 – Listening Exercise 21",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-21/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-21.pdf",
+    "vocabulary": [
+      {
+        "word": "[買|か]い[物|もの]",
+        "reading": "かいもの",
+        "meaning": "việc mua sắm"
+      },
+      {
+        "word": "[行|い]く",
+        "reading": "いく",
+        "meaning": "đi"
+      },
+      {
+        "word": "[魚|さかな]",
+        "reading": "さかな",
+        "meaning": "cá"
+      },
+      {
+        "word": "[肉|にく]",
+        "reading": "にく",
+        "meaning": "thịt"
+      },
+      {
+        "word": "[果物|くだもの]",
+        "reading": "くだもの",
+        "meaning": "trái cây, hoa quả"
+      },
+      {
+        "word": "[本屋|ほんや]",
+        "reading": "ほんや",
+        "meaning": "hiệu sách"
+      },
+      {
+        "word": "ほか",
+        "reading": "ほか",
+        "meaning": "khác, ngoài ra"
+      },
+      {
+        "word": "[違|ちが]う",
+        "reading": "ちがう",
+        "meaning": "khác nhau, sai"
+      },
+      {
+        "word": "ジュース",
+        "reading": "ジュース",
+        "meaning": "nước ép trái cây"
+      },
+      {
+        "word": "コーヒー",
+        "reading": "コーヒー",
+        "meaning": "cà phê"
+      },
+      {
+        "word": "[飲|の]む",
+        "reading": "のむ",
+        "meaning": "uống"
+      },
+      {
+        "word": "[書|か]く",
+        "reading": "かく",
+        "meaning": "viết"
+      },
+      {
+        "word": "[椅子|いす]",
+        "reading": "いす",
+        "meaning": "cái ghế"
+      },
+      {
+        "word": "[座|すわ]る",
+        "reading": "すわる",
+        "meaning": "ngồi"
+      },
+      {
+        "word": "[読|よ]む",
+        "reading": "よむ",
+        "meaning": "đọc"
+      },
+      {
+        "word": "[何|なに]か",
+        "reading": "なにか",
+        "meaning": "cái gì đó"
+      },
+      {
+        "word": "[明日|あした]",
+        "reading": "あした",
+        "meaning": "ngày mai"
+      },
+      {
+        "word": "[天気|てんき]",
+        "reading": "てんき",
+        "meaning": "thời tiết"
+      },
+      {
+        "word": "[風|かぜ]",
+        "reading": "かぜ",
+        "meaning": "gió"
+      },
+      {
+        "word": "[強|つよ]い",
+        "reading": "つよい",
+        "meaning": "mạnh"
+      },
+      {
+        "word": "[朝|あさ]",
+        "reading": "あさ",
+        "meaning": "buổi sáng"
+      },
+      {
+        "word": "[雨|あめ]",
+        "reading": "あめ",
+        "meaning": "mưa"
+      },
+      {
+        "word": "[暖|あたた]かい",
+        "reading": "あたたかい",
+        "meaning": "ấm áp"
+      },
+      {
+        "word": "ホテル",
+        "reading": "ホテル",
+        "meaning": "khách sạn"
+      },
+      {
+        "word": "[探|さが]す",
+        "reading": "さがす",
+        "meaning": "tìm kiếm"
+      },
+      {
+        "word": "[安|やす]い",
+        "reading": "やすい",
+        "meaning": "rẻ"
+      },
+      {
+        "word": "ところ",
+        "reading": "ところ",
+        "meaning": "nơi, địa điểm"
+      },
+      {
+        "word": "[駅|えき]",
+        "reading": "えき",
+        "meaning": "nhà ga"
+      },
+      {
+        "word": "[遠|とお]い",
+        "reading": "とおい",
+        "meaning": "xa"
+      },
+      {
+        "word": "[何曜日|なんようび]",
+        "reading": "なんようび",
+        "meaning": "thứ mấy"
+      },
+      {
+        "word": "[宿題|しゅくだい]",
+        "reading": "しゅくだい",
+        "meaning": "bài tập về nhà"
+      },
+      {
+        "word": "[明後日|あさって]",
+        "reading": "あさって",
+        "meaning": "ngày kia"
+      },
+      {
+        "word": "[金曜日|きんようび]",
+        "reading": "きんようび",
+        "meaning": "thứ Sáu"
+      },
+      {
+        "word": "[木曜日|もくようび]",
+        "reading": "もくようび",
+        "meaning": "thứ Năm"
+      },
+      {
+        "word": "[水曜日|すいようび]",
+        "reading": "すいようび",
+        "meaning": "thứ Tư"
+      },
+      {
+        "word": "[大変|たいへん]",
+        "reading": "たいへん",
+        "meaning": "rất, vô cùng, vất vả"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-21-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0010/n5s71.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-21-01.gif"
+      },
+      {
+        "id": "listening-21-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0010/n5s72.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-21-02.gif"
+      },
+      {
+        "id": "listening-21-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 2,
+        "fullSentence": "Đáp án đúng: Lựa chọn 2",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0010/n5s73.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-21-03.gif"
+      },
+      {
+        "id": "listening-21-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0010/n5s74.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-21-04.gif"
+      },
+      {
+        "id": "listening-21-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0010/n5s75.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-21-05.gif"
+      }
+    ]
+  },
+  {
+    "id": "listening-22",
+    "skill": "listening",
+    "exerciseNumber": 22,
+    "title": "Bài 22",
+    "sourceTitle": "JLPT N5 – Listening Exercise 22",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-listening-exercise-22/",
+    "transcriptPdfUrl": "https://japanesetest4you.com/pdf/n5-listening-22.pdf",
+    "vocabulary": [
+      {
+        "word": "アイスクリーム",
+        "reading": "アイスクリーム",
+        "meaning": "kem"
+      },
+      {
+        "word": "いくつ",
+        "reading": "いくつ",
+        "meaning": "bao nhiêu cái, mấy tuổi"
+      },
+      {
+        "word": "[買|か]う",
+        "reading": "かう",
+        "meaning": "mua"
+      },
+      {
+        "word": "[家族|かぞく]",
+        "reading": "かぞく",
+        "meaning": "gia đình"
+      },
+      {
+        "word": "じゃあ",
+        "reading": "じゃあ",
+        "meaning": "vậy thì, thế thì"
+      },
+      {
+        "word": "[明日|あした]",
+        "reading": "あした",
+        "meaning": "ngày mai"
+      },
+      {
+        "word": "どこ",
+        "reading": "どこ",
+        "meaning": "ở đâu"
+      },
+      {
+        "word": "[会|あ]う",
+        "reading": "あう",
+        "meaning": "gặp"
+      },
+      {
+        "word": "[喫茶店|きっさてん]",
+        "reading": "きっさてん",
+        "meaning": "quán cà phê"
+      },
+      {
+        "word": "[店|みせ]",
+        "reading": "みせ",
+        "meaning": "cửa hàng"
+      },
+      {
+        "word": "[休|やす]み",
+        "reading": "やすみ",
+        "meaning": "ngày nghỉ, kỳ nghỉ"
+      },
+      {
+        "word": "そうか",
+        "reading": "そうか",
+        "meaning": "vậy à, ra thế"
+      },
+      {
+        "word": "[隣|となり]",
+        "reading": "となり",
+        "meaning": "bên cạnh"
+      },
+      {
+        "word": "どう",
+        "reading": "どう",
+        "meaning": "như thế nào"
+      },
+      {
+        "word": "[前|まえ]",
+        "reading": "まえ",
+        "meaning": "trước, phía trước"
+      },
+      {
+        "word": "[寒|さむ]い",
+        "reading": "さむい",
+        "meaning": "lạnh"
+      },
+      {
+        "word": "[中|なか]",
+        "reading": "なか",
+        "meaning": "bên trong"
+      },
+      {
+        "word": "[分|わ]かる",
+        "reading": "わかる",
+        "meaning": "hiểu"
+      },
+      {
+        "word": "ジュース",
+        "reading": "ジュース",
+        "meaning": "nước ép trái cây"
+      },
+      {
+        "word": "[飲|の]む",
+        "reading": "のむ",
+        "meaning": "uống"
+      },
+      {
+        "word": "[甘|あま]い",
+        "reading": "あまい",
+        "meaning": "ngọt"
+      },
+      {
+        "word": "もの",
+        "reading": "もの",
+        "meaning": "đồ vật, thứ"
+      },
+      {
+        "word": "[年|ねん]",
+        "reading": "ねん",
+        "meaning": "năm"
+      },
+      {
+        "word": "お[茶|ちゃ]",
+        "reading": "おちゃ",
+        "meaning": "trà"
+      },
+      {
+        "word": "[山|やま]",
+        "reading": "やま",
+        "meaning": "ngọn núi"
+      },
+      {
+        "word": "[上|うえ]",
+        "reading": "うえ",
+        "meaning": "bên trên, trên"
+      },
+      {
+        "word": "[登|のぼ]る",
+        "reading": "のぼる",
+        "meaning": "leo lên"
+      },
+      {
+        "word": "[昨日|きのう]",
+        "reading": "きのう",
+        "meaning": "hôm qua"
+      },
+      {
+        "word": "[雪|ゆき]",
+        "reading": "ゆき",
+        "meaning": "tuyết"
+      },
+      {
+        "word": "[静|しず]か",
+        "reading": "しずか",
+        "meaning": "yên tĩnh"
+      },
+      {
+        "word": "[人|ひと]",
+        "reading": "ひと",
+        "meaning": "người, mọi người"
+      },
+      {
+        "word": "[多|おお]い",
+        "reading": "おおい",
+        "meaning": "nhiều"
+      },
+      {
+        "word": "[昼|ひる]ごはん",
+        "reading": "ひるごはん",
+        "meaning": "bữa trưa"
+      },
+      {
+        "word": "[時|じ]",
+        "reading": "じ",
+        "meaning": "giờ"
+      },
+      {
+        "word": "[時間|じかん]",
+        "reading": "じかん",
+        "meaning": "thời gian, giờ đồng hồ"
+      },
+      {
+        "word": "[持|も]つ",
+        "reading": "もつ",
+        "meaning": "có, mang theo"
+      },
+      {
+        "word": "[貸|か]す",
+        "reading": "かす",
+        "meaning": "cho mượn"
+      },
+      {
+        "word": "よかった",
+        "reading": "よかった",
+        "meaning": "may quá, thật tốt quá"
+      },
+      {
+        "word": "お[金|かね]",
+        "reading": "おかね",
+        "meaning": "tiền bạc"
+      },
+      {
+        "word": "[食|た]べ[物|もの]",
+        "reading": "たべもの",
+        "meaning": "đồ ăn, thức ăn"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listening-22-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 1.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0010/n5s76.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-22-01.gif"
+      },
+      {
+        "id": "listening-22-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 2.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0010/n5s77.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-22-02.gif"
+      },
+      {
+        "id": "listening-22-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 1,
+        "fullSentence": "Đáp án đúng: Lựa chọn 1",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 3.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0010/n5s78.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-22-03.gif"
+      },
+      {
+        "id": "listening-22-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 4,
+        "fullSentence": "Đáp án đúng: Lựa chọn 4",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 4.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0010/n5s79.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-22-04.gif"
+      },
+      {
+        "id": "listening-22-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "Nghe đoạn hội thoại và chọn đáp án đúng (1 – 4):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOption": 3,
+        "fullSentence": "Đáp án đúng: Lựa chọn 3",
+        "vietnamese": "Mở file Script PDF ở đầu bài để đối chiếu toàn bộ lời thoại chi tiết của Câu 5.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Quan sát kỹ hình minh họa trước khi nghe, nghe lại ở tốc độ 0.75x và đối chiếu với Script PDF + bảng Từ mới của bài để nắm bắt từ khóa chính.",
+        "audio": {
+          "src": "https://japanesetest4you.com/choukai/0010/n5s80.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [],
+          "vietnameseTranscript": []
+        },
+        "imageUrl": "https://japanesetest4you.com/images/listening/jlpt-n5-listening-22-05.gif"
+      }
+    ]
+  }
+]

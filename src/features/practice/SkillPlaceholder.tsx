@@ -13,7 +13,7 @@ const READY_CAPABILITIES: Record<SkillId, string[]> = {
   grammar: [],
   listening: [
     'Trình phát Audio tích hợp nút tua ±5 giây và chỉnh tốc độ 0.75x / 1x / 1.25x',
-    'Ẩn / hiện Script tiếng Nhật kèm Furigana và bản dịch hội thoại tiếng Việt',
+    'Kèm hình minh họa, bảng từ mới tiếng Việt và đường dẫn Script PDF',
     'Chấm đáp án ngay lập tức và tự động lưu câu nghe sai vào mục Ôn tập',
   ],
   reading: [
@@ -22,9 +22,14 @@ const READY_CAPABILITIES: Record<SkillId, string[]> = {
     'Giải thích ngắn gọn dẫn chứng chọn đáp án dưới mỗi câu hỏi',
   ],
   vocabulary: [
-    'Hiển thị Kanji kèm Furigana bật/tắt để tự kiểm tra cách đọc',
+    'Hiển thị Kanji kèm Furigana bật/tắt linh hoạt',
     'Chấm điểm ngay lập tức, dịch câu ví dụ và giải thích ngắn gọn',
     'Gắn cờ đánh dấu từ vựng hay quên để ôn riêng',
+  ],
+  kanji: [
+    'Ẩn Furigana trên từ gạch chân đang kiểm tra để tự luyện đọc',
+    'Hiện đầy đủ Furigana, âm Hán-Việt và mẹo nhớ nhanh khi mở đáp án',
+    'Tự động lưu chữ Hán hay nhầm vào mục Ôn tập',
   ],
 };
 

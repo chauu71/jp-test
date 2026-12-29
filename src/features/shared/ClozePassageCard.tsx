@@ -24,14 +24,16 @@ export const ClozePassageCard: React.FC<ClozePassageCardProps> = ({ passage, sho
           <BookOpen size={16} />
           {rangeLabel}
         </span>
-        <button
-          type="button"
-          className="action-btn"
-          onClick={() => setShowTranslation((prev) => !prev)}
-        >
-          {showTranslation ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
-          {showTranslation ? 'Ẩn dịch đoạn văn' : 'Hiện dịch đoạn văn'}
-        </button>
+        {passage.vietnamese.length > 0 && (
+          <button
+            type="button"
+            className="action-btn"
+            onClick={() => setShowTranslation((prev) => !prev)}
+          >
+            {showTranslation ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
+            {showTranslation ? 'Ẩn dịch đoạn văn' : 'Hiện dịch đoạn văn'}
+          </button>
+        )}
       </div>
 
       {passage.instruction && <p className="passage-instruction">{passage.instruction}</p>}
@@ -42,9 +44,24 @@ export const ClozePassageCard: React.FC<ClozePassageCardProps> = ({ passage, sho
             <RubyText text={para} showFurigana={showFurigana} />
           </p>
         ))}
+
+        {passage.imageUrls && passage.imageUrls.length > 0 && (
+          <div className="passage-images">
+            {passage.imageUrls.map((url, idx) => (
+              <img
+                key={idx}
+                src={url}
+                alt={`${rangeLabel} — hình ${idx + 1}`}
+                className="passage-image"
+                referrerPolicy="no-referrer"
+                loading="lazy"
+              />
+            ))}
+          </div>
+        )}
       </div>
 
-      {showTranslation && (
+      {showTranslation && passage.vietnamese.length > 0 && (
         <div className="passage-translation">
           {passage.vietnamese.map((para, idx) => (
             <p key={idx}>{para}</p>
