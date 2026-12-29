@@ -8,9 +8,10 @@ import {
   Eye,
   XCircle,
 } from 'lucide-react';
-import type { ClozePassage, Question } from '../types';
-import { RubyText } from './RubyText';
+import type { Question, ReadingPassage } from '../../types';
+import { AudioPlayerCard } from './AudioPlayerCard';
 import { ClozePassageCard } from './ClozePassageCard';
+import { RubyText } from './RubyText';
 
 interface QuestionCardProps {
   question: Question;
@@ -20,7 +21,7 @@ interface QuestionCardProps {
   isWrongInPool: boolean;
   isAnswerOpen: boolean;
   sourceLabel?: string;
-  reviewPassage?: ClozePassage;
+  reviewPassage?: ReadingPassage;
   showMasteredButton?: boolean;
   onSelectOption: (questionId: string, optionNumber: number) => void;
   onToggleAnswer: (questionId: string) => void;
@@ -50,6 +51,17 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
 
   const cardStateClass = hasAnswered ? (isCorrect ? 'state-correct' : 'state-wrong') : '';
 
+  const typeBadge =
+    question.type === 'star'
+      ? 'Sắp xếp câu ★'
+      : question.type === 'cloze'
+        ? 'Điền vào đoạn văn'
+        : question.type === 'listening'
+          ? 'Nghe hiểu'
+          : question.type === 'reading'
+            ? 'Đọc hiểu'
+            : null;
+
   return (
     <article id={`question-${question.id}`} className={`question-card ${cardStateClass}`}>
       <div className="question-top">
@@ -58,13 +70,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
             {sourceLabel ? sourceLabel : `Câu ${question.number}`}
           </span>
 
-          {question.type === 'star' && (
-            <span className="question-type-tag">Sắp xếp câu ★</span>
-          )}
-
-          {question.type === 'cloze' && (
-            <span className="question-type-tag">Điền vào đoạn văn</span>
-          )}
+          {typeBadge && <span className="question-type-tag">{typeBadge}</span>}
 
           {hasAnswered && (
             <span className={`question-status-pill ${isCorrect ? 'is-correct' : 'is-wrong'}`}>
@@ -123,6 +129,18 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
         </div>
       )}
 
+      {question.audio && (
+        <AudioPlayerCard audio={question.audio} showFurigana={showFurigana} />
+      )}
+
+      {question.imageUrl && (
+        <img
+          src={question.imageUrl}
+          alt={`Hình minh họa câu ${question.number}`}
+          className="question-image"
+        />
+      )}
+
       <p className="question-prompt">
         <RubyText text={question.prompt} showFurigana={showFurigana} />
       </p>
@@ -156,11 +174,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
               aria-pressed={isThisSelected}
             >
               <span className="option-index">{optNum}</span>
-              <RubyText
-                text={opt}
-                showFurigana={showFurigana}
-                className="option-label"
-              />
+              <RubyText text={opt} showFurigana={showFurigana} className="option-label" />
               {hasAnswered && isThisCorrect && (
                 <CheckCircle2 size={18} className="option-state-icon" />
               )}
@@ -189,9 +203,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
       {isAnswerOpen && (
         <div className="answer-drawer">
           <div className="answer-row">
-            <span className="answer-label">
-              Đáp án đúng: Chọn {question.correctOption}
-            </span>
+            <span className="answer-label">Đáp án đúng: Chọn {question.correctOption}</span>
             <div className="answer-sentence">
               <RubyText text={question.fullSentence} showFurigana={showFurigana} />
             </div>
@@ -204,7 +216,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
 
           <div className="answer-row">
             <span className="answer-label">
-              Ngữ pháp
+              Giải thích
               <span className="grammar-tag">{question.grammarPoint}</span>
             </span>
             <p className="answer-explain">{question.explanation}</p>

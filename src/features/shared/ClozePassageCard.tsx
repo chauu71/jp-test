@@ -1,23 +1,28 @@
 import React, { useState } from 'react';
 import { BookOpen, ChevronDown, ChevronUp } from 'lucide-react';
-import type { ClozePassage } from '../types';
+import type { ReadingPassage } from '../../types';
 import { RubyText } from './RubyText';
 
 interface ClozePassageCardProps {
-  passage: ClozePassage;
+  passage: ReadingPassage;
   showFurigana: boolean;
 }
 
 export const ClozePassageCard: React.FC<ClozePassageCardProps> = ({ passage, showFurigana }) => {
   const [showTranslation, setShowTranslation] = useState(false);
 
+  const rangeLabel =
+    passage.title ??
+    `Đoạn văn cho Câu ${passage.questionNumbers[0]} – Câu ${
+      passage.questionNumbers[passage.questionNumbers.length - 1]
+    }`;
+
   return (
-    <section className="passage-card" aria-label="Đoạn văn điền từ">
+    <section className="passage-card" aria-label={rangeLabel}>
       <div className="passage-header">
         <span className="passage-badge">
           <BookOpen size={16} />
-          Đoạn văn cho Câu {passage.questionNumbers[0]} – Câu{' '}
-          {passage.questionNumbers[passage.questionNumbers.length - 1]}
+          {rangeLabel}
         </span>
         <button
           type="button"
@@ -29,7 +34,7 @@ export const ClozePassageCard: React.FC<ClozePassageCardProps> = ({ passage, sho
         </button>
       </div>
 
-      <p className="passage-instruction">{passage.instruction}</p>
+      {passage.instruction && <p className="passage-instruction">{passage.instruction}</p>}
 
       <div className="passage-body">
         {passage.paragraphs.map((para, idx) => (

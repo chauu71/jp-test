@@ -16,7 +16,6 @@ export const RubyText: React.FC<RubyTextProps> = ({ text, showFurigana, classNam
       {parts.map((part, idx) => {
         if (!part) return null;
 
-        // [Kanji|furigana]
         if (part.startsWith('[') && part.endsWith(']') && part.includes('|')) {
           const inner = part.slice(1, -1);
           const sepIndex = inner.indexOf('|');
@@ -37,7 +36,6 @@ export const RubyText: React.FC<RubyTextProps> = ({ text, showFurigana, classNam
           );
         }
 
-        // Star ordering slot …★…
         if (part === '…★…') {
           return (
             <span key={idx} className="star-slot" aria-label="vị trí sao">
@@ -46,12 +44,10 @@ export const RubyText: React.FC<RubyTextProps> = ({ text, showFurigana, classNam
           );
         }
 
-        // Fill-in blank _______
         if (/^_{3,}$/.test(part)) {
           return <span key={idx} className="blank-slot" aria-label="chỗ trống" />;
         }
 
-        // Cloze blank marker 「１」..「５」
         if (/^「[１-５1-5]」$/.test(part)) {
           return (
             <span key={idx} className="cloze-marker">
@@ -60,7 +56,6 @@ export const RubyText: React.FC<RubyTextProps> = ({ text, showFurigana, classNam
           );
         }
 
-        // Handle explicit newlines if any
         if (part.includes('\n')) {
           return (
             <React.Fragment key={idx}>
