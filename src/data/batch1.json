@@ -1,0 +1,892 @@
+[
+  {
+    "exerciseNumber": 1,
+    "title": "Bài 01",
+    "sourceTitle": "JLPT N5 – Grammar Exercise 01",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-grammar-exercise-1/",
+    "questions": [
+      {
+        "id": "ex01-q01",
+        "number": 1,
+        "type": "standard",
+        "prompt": "まいにちしんぶん　_______ [読|よ]みます。",
+        "options": [
+          "へ",
+          "を",
+          "に",
+          "が"
+        ],
+        "correctOption": 2,
+        "fullSentence": "まいにちしんぶんを[読|よ]みます。",
+        "vietnamese": "Tôi đọc báo mỗi ngày.",
+        "grammarPoint": "Trợ từ を",
+        "explanation": "Trợ từ 「を」 đứng sau danh từ để chỉ tân ngữ trực tiếp chịu tác động của ngoại động từ (ở đây là 「読みます」 - đọc). 「しんぶんを読みます」 có nghĩa là \"đọc báo\"."
+      },
+      {
+        "id": "ex01-q02",
+        "number": 2,
+        "type": "standard",
+        "prompt": "[田中|たなか]さんは　_______ [来|き]ていませんよ。",
+        "options": [
+          "もう",
+          "だけ",
+          "まだ",
+          "まで"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[田中|たなか]さんはまだ[来|き]ていませんよ。",
+        "vietnamese": "Anh/Chị Tanaka vẫn chưa đến đâu.",
+        "grammarPoint": "まだ + Vていません",
+        "explanation": "Phó từ 「まだ」 đi cùng động từ phủ định 「Vていません」 diễn tả một hành động hay trạng thái vẫn chưa xảy ra cho đến hiện tại (\"vẫn chưa...\"). Trong khi đó 「もう」 thường dùng cho việc đã xảy ra (\"đã rồi\")."
+      },
+      {
+        "id": "ex01-q03",
+        "number": 3,
+        "type": "standard",
+        "prompt": "ナイフ　_______ パンをきりました。",
+        "options": [
+          "で",
+          "を",
+          "に",
+          "が"
+        ],
+        "correctOption": 1,
+        "fullSentence": "ナイフでパンをきりました。",
+        "vietnamese": "Tôi đã cắt bánh mì bằng dao.",
+        "grammarPoint": "Trợ từ で (công cụ, phương tiện)",
+        "explanation": "Trợ từ 「で」 đặt sau danh từ chỉ công cụ, phương tiện hoặc cách thức thực hiện hành động (\"bằng...\"). Ở đây 「ナイフで」 nghĩa là \"bằng dao\"."
+      },
+      {
+        "id": "ex01-q04",
+        "number": 4,
+        "type": "standard",
+        "prompt": "[家|いえ]にかえってねたほう　_______ いいですよ。",
+        "options": [
+          "と",
+          "に",
+          "が",
+          "は"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[家|いえ]にかえってねたほうがいいですよ。",
+        "vietnamese": "Bạn nên về nhà ngủ thì hơn đấy.",
+        "grammarPoint": "Vた + ほうがいいです",
+        "explanation": "Cấu trúc 「Vた + ほうがいいです」 dùng để đưa ra lời khuyên \"nên làm gì đó\". Trợ từ cố định đứng giữa 「ほう」 và 「いいです」 là 「が」."
+      },
+      {
+        "id": "ex01-q05",
+        "number": 5,
+        "type": "standard",
+        "prompt": "お[母|かあ]さん、もうあそびに　_______ もいいですか？",
+        "options": [
+          "[行|い]く",
+          "[行|い]って",
+          "[行|い]った",
+          "[行|い]っている"
+        ],
+        "correctOption": 2,
+        "fullSentence": "お[母|かあ]さん、もうあそびに[行|い]ってもいいですか？",
+        "vietnamese": "Mẹ ơi, con đi chơi được chưa ạ?",
+        "grammarPoint": "Vてもいいですか",
+        "explanation": "Mẫu câu 「Vてもいいですか」 dùng để xin phép ai đó (\"làm ... có được không?\"). Động từ trước 「もいいですか」 phải chia về thể て, nên 「行く」 chuyển thành 「行って」."
+      },
+      {
+        "id": "ex01-q06",
+        "number": 6,
+        "type": "standard",
+        "prompt": "すいようびには[日本語|にほんご]のテスト　_______ 。",
+        "options": [
+          "はいます",
+          "はあります",
+          "がいます",
+          "があります"
+        ],
+        "correctOption": 4,
+        "fullSentence": "すいようびには[日本語|にほんご]のテストがあります。",
+        "vietnamese": "Vào thứ Tư sẽ có bài kiểm tra tiếng Nhật.",
+        "grammarPoint": "Nがあります (sự kiện, đồ vật)",
+        "explanation": "Động từ 「あります」 dùng để nói về sự tồn tại của đồ vật, cây cối hoặc sự kiện/lịch trình (như bài kiểm tra 「テスト」), còn 「います」 dùng cho người và động vật. Danh từ chủ thể đi kèm trợ từ 「が」 nên chọn 「があります」."
+      },
+      {
+        "id": "ex01-q07",
+        "number": 7,
+        "type": "standard",
+        "prompt": "あなたのかみは　_______ よ。",
+        "options": [
+          "[長|なが]ってすぎます",
+          "[長|なが]くすぎます",
+          "[長|なが]いすぎます",
+          "[長|なが]すぎます"
+        ],
+        "correctOption": 4,
+        "fullSentence": "あなたのかみは[長|なが]すぎますよ。",
+        "vietnamese": "Tóc của bạn dài quá rồi đấy.",
+        "grammarPoint": "Aい(bỏ い) + すぎます",
+        "explanation": "Cấu trúc 「すぎます」 biểu thị mức độ quá đà (\"quá...\"). Khi kết hợp với tính từ đuôi い, ta bỏ 「い」 rồi cộng trực tiếp 「すぎます」, do đó 「長い」 → 「長すぎます」."
+      },
+      {
+        "id": "ex01-q08",
+        "number": 8,
+        "type": "standard",
+        "prompt": "わたしはけいかんに　_______ です。",
+        "options": [
+          "なりたい",
+          "したい",
+          "いきたい",
+          "いたい"
+        ],
+        "correctOption": 1,
+        "fullSentence": "わたしはけいかんになりたいです。",
+        "vietnamese": "Tôi muốn trở thành cảnh sát.",
+        "grammarPoint": "Nになりたいです",
+        "explanation": "Động từ 「なる」 đi với 「Nに」 có nghĩa là \"trở thành N\". Chia sang thể mong muốn 「〜たい」 ta được 「なりたいです」 (muốn trở thành cảnh sát)."
+      },
+      {
+        "id": "ex01-q09",
+        "number": 9,
+        "type": "standard",
+        "prompt": "わたしは、これから　_______ に[行|い]きます。",
+        "options": [
+          "およぐ",
+          "およいで",
+          "およぎ",
+          "およいだ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "わたしは、これからおよぎに[行|い]きます。",
+        "vietnamese": "Bây giờ tôi chuẩn bị đi bơi.",
+        "grammarPoint": "Vます(bỏ ます) + に行きます",
+        "explanation": "Mẫu câu 「Vます(bỏ ます) + に行きます」 diễn tả mục đích di chuyển (\"đi đâu đó để làm gì\"). Động từ 「およぎます」 bỏ 「ます」 thành 「およぎ」, tạo thành 「およぎに行きます」 (đi bơi)."
+      },
+      {
+        "id": "ex01-q10",
+        "number": 10,
+        "type": "standard",
+        "prompt": "あの[人|ひと]たちはどこに[行|い]っているん　_______ 。",
+        "options": [
+          "だろう",
+          "つもりだ",
+          "から",
+          "けれども"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あの[人|ひと]たちはどこに[行|い]っているんだろう。",
+        "vietnamese": "Không biết những người kia đang đi đâu nhỉ?",
+        "grammarPoint": "〜んだろう (phỏng đoán / tự hỏi)",
+        "explanation": "「〜んだろう」 (thể ngắn của 「〜んでしょう」) đi cùng từ để hỏi như 「どこ」 diễn tả sự phỏng đoán hoặc băn khoăn tự hỏi (\"không biết là... nhỉ\"). 「つもりだ」 (dự định), 「から」 (vì), 「けれども」 (nhưng) đều không phù hợp về nghĩa."
+      }
+    ]
+  },
+  {
+    "exerciseNumber": 2,
+    "title": "Bài 02",
+    "sourceTitle": "JLPT N5 – Grammar Exercise 02",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-grammar-exercise-2/",
+    "questions": [
+      {
+        "id": "ex02-q01",
+        "number": 1,
+        "type": "standard",
+        "prompt": "この[本|ほん]は　_______ [読|よ]みました。",
+        "options": [
+          "どう",
+          "もう",
+          "も",
+          "まだ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "この[本|ほん]はもう[読|よ]みました。",
+        "vietnamese": "Cuốn sách này tôi đã đọc rồi.",
+        "grammarPoint": "もう + Vました",
+        "explanation": "Phó từ 「もう」 kết hợp với động từ ở thì quá khứ khẳng định 「Vました」 mang nghĩa \"đã ... rồi\". 「まだ」 không đi với quá khứ khẳng định 「読みました」 trong ngữ cảnh hoàn thành này."
+      },
+      {
+        "id": "ex02-q02",
+        "number": 2,
+        "type": "standard",
+        "prompt": "[山田|やまだ]さんはたいへんいい[人|ひと]ですよ。なにもわるいことはきいたことが　_______ わ。",
+        "options": [
+          "しません",
+          "いません",
+          "なりません",
+          "ありません"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[山田|やまだ]さんはたいへんいい[人|ひと]ですよ。なにもわるいことはきいたことがありませんわ。",
+        "vietnamese": "Anh/Chị Yamada là người rất tốt đấy. Tôi chưa từng nghe điều gì xấu về anh/chị ấy cả.",
+        "grammarPoint": "Vた + ことがあります / ありません",
+        "explanation": "Cấu trúc 「Vた + ことがあります」 diễn tả kinh nghiệm đã từng làm gì; dạng phủ định là 「Vた + ことがありません」 (chưa từng làm gì). Ở đây 「きいたことがありません」 nghĩa là \"chưa từng nghe\"."
+      },
+      {
+        "id": "ex02-q03",
+        "number": 3,
+        "type": "standard",
+        "prompt": "ここにじゅうしょを[書|か]いて　_______ か？",
+        "options": [
+          "ください",
+          "くださいます",
+          "くださいません",
+          "くださいましょうか"
+        ],
+        "correctOption": 3,
+        "fullSentence": "ここにじゅうしょを[書|か]いてくださいませんか？",
+        "vietnamese": "Bạn có thể vui lòng viết địa chỉ vào đây giúp tôi không?",
+        "grammarPoint": "Vてくださいませんか",
+        "explanation": "「Vてくださいませんか」 là cách nhờ vả rất lịch sự (\"bạn vui lòng làm ... giúp tôi có được không?\"). Không dùng 「くださいか」 hay 「くださいますか」 để nhờ vả trong câu hỏi."
+      },
+      {
+        "id": "ex02-q04",
+        "number": 4,
+        "type": "standard",
+        "prompt": "あなたはあそこへ[行|い]って　_______ いけませんよ。",
+        "options": [
+          "が",
+          "は",
+          "と",
+          "に"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あなたはあそこへ[行|い]ってはいけませんよ。",
+        "vietnamese": "Bạn không được phép đi đến chỗ kia đâu đấy.",
+        "grammarPoint": "Vてはいけません",
+        "explanation": "Mẫu câu cấm đoán 「Vてはいけません」 có nghĩa là \"không được làm gì đó\". Trợ từ cố định sau thể て trong cấu trúc này là 「は」."
+      },
+      {
+        "id": "ex02-q05",
+        "number": 5,
+        "type": "standard",
+        "prompt": "どれ　_______ ここではたらいていましたか？",
+        "options": [
+          "まで",
+          "もう",
+          "より",
+          "くらい"
+        ],
+        "correctOption": 4,
+        "fullSentence": "どれくらいここではたらいていましたか？",
+        "vietnamese": "Bạn đã làm việc ở đây khoảng bao lâu?",
+        "grammarPoint": "どれくらい (khoảng bao lâu / bao nhiêu)",
+        "explanation": "Cụm từ để hỏi 「どれくらい」 (hoặc 「どのくらい」) dùng để hỏi về khoảng thời gian, số lượng hoặc mức độ ước lượng (\"khoảng bao lâu / bao nhiêu\")."
+      },
+      {
+        "id": "ex02-q06",
+        "number": 6,
+        "type": "standard",
+        "prompt": "わたしはおんがくをきく_______ [好|す]きです。",
+        "options": [
+          "のが",
+          "ので",
+          "のに",
+          "のは"
+        ],
+        "correctOption": 1,
+        "fullSentence": "わたしはおんがくをきくのが[好|す]きです。",
+        "vietnamese": "Tôi thích nghe nhạc.",
+        "grammarPoint": "Vる + のが好きです",
+        "explanation": "Để biến động từ thành danh từ làm đối tượng cho tính từ chỉ sở thích 「好きです」, ta dùng 「Vる + の」 kèm trợ từ 「が」. Do đó 「おんがくをきくのが好きです」 nghĩa là \"thích việc nghe nhạc\"."
+      },
+      {
+        "id": "ex02-q07",
+        "number": 7,
+        "type": "standard",
+        "prompt": "わたしは[一人|ひとり]でクリスマスをすごす _______ です。",
+        "options": [
+          "たい",
+          "つもり",
+          "だろう",
+          "ほう"
+        ],
+        "correctOption": 2,
+        "fullSentence": "わたしは[一人|ひとり]でクリスマスをすごすつもりです。",
+        "vietnamese": "Tôi dự định sẽ đón Giáng sinh một mình.",
+        "grammarPoint": "Vる + つもりです",
+        "explanation": "Mẫu câu 「Vる + つもりです」 diễn tả dự định hoặc ý định làm gì đó của người nói (\"dự định sẽ...\"). 「たい」 đi với thể ます bỏ ます chứ không đi sau thể từ điển 「すごす」."
+      },
+      {
+        "id": "ex02-q08",
+        "number": 8,
+        "type": "standard",
+        "prompt": "_______ ながら[水|みず]を[飲|の]まないでください。",
+        "options": [
+          "あるく",
+          "あるいて",
+          "あるき",
+          "あるかな"
+        ],
+        "correctOption": 3,
+        "fullSentence": "あるきながら[水|みず]を[飲|の]まないでください。",
+        "vietnamese": "Xin đừng vừa đi bộ vừa uống nước.",
+        "grammarPoint": "V1ます(bỏ ます) + ながら + V2",
+        "explanation": "Cấu trúc 「V1ながらV2」 diễn tả hai hành động diễn ra đồng thời (\"vừa V1 vừa V2\"). Động từ trước 「ながら」 phải chia về thể ます bỏ 「ます」, nên 「あるきます」 → 「あるきながら」."
+      },
+      {
+        "id": "ex02-q09",
+        "number": 9,
+        "type": "standard",
+        "prompt": "れいぞうこにビールが[入|はい]っている　_______ 、そこにすわって[飲|の]みましょう。",
+        "options": [
+          "から",
+          "と",
+          "なら",
+          "たら"
+        ],
+        "correctOption": 1,
+        "fullSentence": "れいぞうこにビールが[入|はい]っているから、そこにすわって[飲|の]みましょう。",
+        "vietnamese": "Vì trong tủ lạnh có bia nên chúng ta hãy ngồi ở đó uống đi.",
+        "grammarPoint": "〜から (nguyên nhân, lý do)",
+        "explanation": "Liên từ 「から」 đặt cuối mệnh đề nguyên nhân, mang nghĩa \"vì ... nên ...\". Nó thường dùng khi vế sau là lời rủ rê, yêu cầu hoặc đề nghị như 「飲みましょう」."
+      },
+      {
+        "id": "ex02-q10",
+        "number": 10,
+        "type": "standard",
+        "prompt": "わたしのことをいつまでも　_______ ください。",
+        "options": [
+          "わすれない",
+          "わすれないて",
+          "わすれなくて",
+          "わすれないで"
+        ],
+        "correctOption": 4,
+        "fullSentence": "わたしのことをいつまでもわすれないでください。",
+        "vietnamese": "Xin đừng bao giờ quên tôi nhé.",
+        "grammarPoint": "Vないでください",
+        "explanation": "Mẫu câu 「Vないでください」 dùng để yêu cầu hoặc đề nghị ai đó đừng làm việc gì (\"xin đừng...\"). Động từ 「わすれる」 chia sang thể ない thành 「わすれない」, thêm 「でください」 được 「わすれないでください」."
+      }
+    ]
+  },
+  {
+    "exerciseNumber": 3,
+    "title": "Bài 03",
+    "sourceTitle": "JLPT N5 – Grammar Exercise 03",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-grammar-exercise-3/",
+    "questions": [
+      {
+        "id": "ex03-q01",
+        "number": 1,
+        "type": "standard",
+        "prompt": "まっすぐベッドに[行|い]きなさい。[明日|あした]は　_______ なりますよ。",
+        "options": [
+          "いそがしいに",
+          "いそがしく",
+          "いそがしい",
+          "いそがしくて"
+        ],
+        "correctOption": 2,
+        "fullSentence": "まっすぐベッドに[行|い]きなさい。[明日|あした]はいそがしくなりますよ。",
+        "vietnamese": "Hãy đi thẳng lên giường ngủ đi. Ngày mai sẽ trở nên bận rộn đấy.",
+        "grammarPoint": "Aい(い → く) + なります",
+        "explanation": "Để diễn tả sự thay đổi trạng thái (\"trở nên...\") với tính từ đuôi い, ta đổi 「い」 thành 「く」 rồi cộng 「なります」. Vì vậy 「いそがしい」 chuyển thành 「いそがしくなります」."
+      },
+      {
+        "id": "ex03-q02",
+        "number": 2,
+        "type": "standard",
+        "prompt": "とうきょうにかえる　_______ 、もういちどあなたに[会|あ]いたいです。",
+        "options": [
+          "まえ",
+          "まえで",
+          "まえに",
+          "まえには"
+        ],
+        "correctOption": 3,
+        "fullSentence": "とうきょうにかえるまえに、もういちどあなたに[会|あ]いたいです。",
+        "vietnamese": "Trước khi quay về Tokyo, tôi muốn gặp bạn thêm một lần nữa.",
+        "grammarPoint": "Vる + まえに",
+        "explanation": "Cấu trúc 「V1る + まえに、V2」 có nghĩa là \"trước khi làm V1 thì làm V2\". Trợ từ 「に」 đi sau 「まえ」 để đánh dấu mốc thời điểm xảy ra hành động."
+      },
+      {
+        "id": "ex03-q03",
+        "number": 3,
+        "type": "standard",
+        "prompt": "もうすこし　_______ してくださいませんか。",
+        "options": [
+          "しずかに",
+          "しずかだ",
+          "しずか",
+          "しずかで"
+        ],
+        "correctOption": 1,
+        "fullSentence": "もうすこししずかにしてくださいませんか。",
+        "vietnamese": "Bạn có thể giữ yên lặng thêm một chút được không?",
+        "grammarPoint": "Aな(bỏ な) + に + します",
+        "explanation": "Khi tính từ đuôi な bổ nghĩa cho động từ 「します」 (làm cho trở nên...), ta thay 「な」 bằng 「に」. 「しずか（な）」 trở thành 「しずかにします」 (giữ yên lặng)."
+      },
+      {
+        "id": "ex03-q04",
+        "number": 4,
+        "type": "standard",
+        "prompt": "わたしは、あなたに　_______ にここに[来|き]ました。",
+        "options": [
+          "[会|あ]う",
+          "[会|あ]って",
+          "[会|あ]い",
+          "[会|あ]います"
+        ],
+        "correctOption": 3,
+        "fullSentence": "わたしは、あなたに[会|あ]いにここに[来|き]ました。",
+        "vietnamese": "Tôi đã đến đây để gặp bạn.",
+        "grammarPoint": "Vます(bỏ ます) + に来ます",
+        "explanation": "Cấu trúc 「Vます(bỏ ます) + に行きます/来ます」 biểu thị mục đích của việc di chuyển. Động từ 「会います」 bỏ 「ます」 thành 「会い」, tạo thành 「会いに来ました」 (đến để gặp)."
+      },
+      {
+        "id": "ex03-q05",
+        "number": 5,
+        "type": "standard",
+        "prompt": "そんなにしんぱい　_______ な。[彼|かれ]はぜったい[大丈夫|だいじょうぶ]だ。",
+        "options": [
+          "し",
+          "する",
+          "した",
+          "している"
+        ],
+        "correctOption": 2,
+        "fullSentence": "そんなにしんぱいするな。[彼|かれ]はぜったい[大丈夫|だいじょうぶ]だ。",
+        "vietnamese": "Đừng lo lắng đến thế. Anh ấy chắc chắn không sao đâu.",
+        "grammarPoint": "Vる + な (thể cấm đoán)",
+        "explanation": "Thể cấm đoán 「Vる + な」 (\"đừng làm...\") được tạo bằng cách thêm 「な」 ngay sau động từ thể từ điển. Vì vậy 「しんぱいする」 + 「な」 → 「しんぱいするな」 (đừng lo lắng)."
+      },
+      {
+        "id": "ex03-q06",
+        "number": 6,
+        "type": "standard",
+        "prompt": "わたしたちはもうあの[家|いえ]にすんで　_______ 。",
+        "options": [
+          "あります",
+          "いました",
+          "います",
+          "いません"
+        ],
+        "correctOption": 4,
+        "fullSentence": "わたしたちはもうあの[家|いえ]にすんでいません。",
+        "vietnamese": "Chúng tôi không còn sống ở ngôi nhà đó nữa rồi.",
+        "grammarPoint": "もう + Vていません (không còn... nữa)",
+        "explanation": "「もう」 đi cùng thể phủ định hiện tại tiếp diễn 「Vていません」 diễn tả trạng thái từng tồn tại nhưng nay không còn nữa (\"không còn ... nữa rồi\"). 「すんでいません」 nghĩa là \"không còn sống (ở đó) nữa\"."
+      },
+      {
+        "id": "ex03-q07",
+        "number": 7,
+        "type": "standard",
+        "prompt": "それ、[母|はは]には　_______ ほうがいいですよ。",
+        "options": [
+          "[言|い]うな",
+          "[言|い]わないで",
+          "[言|い]わない",
+          "[言|い]わなくて"
+        ],
+        "correctOption": 3,
+        "fullSentence": "それ、[母|はは]には[言|い]わないほうがいいですよ。",
+        "vietnamese": "Chuyện đó bạn không nên nói với mẹ thì hơn đấy.",
+        "grammarPoint": "Vない + ほうがいいです",
+        "explanation": "Cấu trúc khuyên ngăn \"không nên làm gì\" là 「Vない + ほうがいいです」. Động từ chia về thể ない (「言わない」) rồi nối trực tiếp với 「ほうがいいです」."
+      },
+      {
+        "id": "ex03-q08",
+        "number": 8,
+        "type": "standard",
+        "prompt": "こどもたちが[先生|せんせい]のまわりに　_______ います。",
+        "options": [
+          "すわり",
+          "すわって",
+          "すわる",
+          "すわった"
+        ],
+        "correctOption": 2,
+        "fullSentence": "こどもたちが[先生|せんせい]のまわりにすわっています。",
+        "vietnamese": "Bọn trẻ đang ngồi xung quanh thầy/cô giáo.",
+        "grammarPoint": "Vています (trạng thái tiếp diễn)",
+        "explanation": "Mẫu 「Vています」 diễn tả trạng thái đang duy trì sau khi hành động đã thực hiện (\"đang ngồi\"). Động từ 「すわる」 chia sang thể て là 「すわって」, ghép với 「います」 thành 「すわっています」."
+      },
+      {
+        "id": "ex03-q09",
+        "number": 9,
+        "type": "standard",
+        "prompt": "[兄|あに]はたにんにものを[教|おし]える　_______ [上手|じょうず]なんです。",
+        "options": [
+          "のは",
+          "のが",
+          "ので",
+          "のに"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[兄|あに]はたにんにものを[教|おし]えるのが[上手|じょうず]なんです。",
+        "vietnamese": "Anh trai tôi rất giỏi trong việc dạy dỗ người khác.",
+        "grammarPoint": "Vる + のが上手です",
+        "explanation": "Tính từ chỉ năng lực 「上手（じょうず）」 đi với trợ từ 「が」. Khi đối tượng là một hành động, ta danh từ hóa động từ bằng 「Vる + の」 rồi thêm 「が」 → 「教えるのが上手」."
+      },
+      {
+        "id": "ex03-q10",
+        "number": 10,
+        "type": "standard",
+        "prompt": "かのじょのへやはあまりきれい　_______ 。",
+        "options": [
+          "いません",
+          "じゃいません",
+          "ありません",
+          "じゃありません"
+        ],
+        "correctOption": 4,
+        "fullSentence": "かのじょのへやはあまりきれいじゃありません。",
+        "vietnamese": "Phòng của cô ấy không sạch sẽ lắm.",
+        "grammarPoint": "あまり + Aな + じゃありません",
+        "explanation": "「きれい」 là tính từ đuôi な (dù kết thúc bằng い), nên dạng phủ định lịch sự là 「きれいじゃありません」 (hoặc 「きれいではありません」). Phó từ 「あまり」 luôn đi với dạng phủ định để chỉ nghĩa \"không ... lắm\"."
+      }
+    ]
+  },
+  {
+    "exerciseNumber": 4,
+    "title": "Bài 04",
+    "sourceTitle": "JLPT N5 – Grammar Exercise 04",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-grammar-exercise-4/",
+    "questions": [
+      {
+        "id": "ex04-q01",
+        "number": 1,
+        "type": "standard",
+        "prompt": "わたしはここにいちど　_______ [来|き]たことがあります。",
+        "options": [
+          "だけ",
+          "もう",
+          "まだ",
+          "まえ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "わたしはここにいちどだけ[来|き]たことがあります。",
+        "vietnamese": "Tôi đã từng đến đây chỉ một lần.",
+        "grammarPoint": "Trợ từ だけ (chỉ)",
+        "explanation": "Trợ từ 「だけ」 đặt sau danh từ hoặc số lượng từ để giới hạn phạm vi (\"chỉ...\"). 「いちどだけ」 có nghĩa là \"chỉ một lần\"."
+      },
+      {
+        "id": "ex04-q02",
+        "number": 2,
+        "type": "standard",
+        "prompt": "アキラ　_______ わたし　_______ あなたのともだちなんですよ。",
+        "options": [
+          "は/は",
+          "や/や",
+          "と/と",
+          "も/も"
+        ],
+        "correctOption": 4,
+        "fullSentence": "アキラもわたしもあなたのともだちなんですよ。",
+        "vietnamese": "Cả Akira và tôi đều là bạn của bạn đấy.",
+        "grammarPoint": "AもBも (cả A lẫn B đều...)",
+        "explanation": "Cấu trúc 「AもBも」 dùng để gộp hai đối tượng có chung đặc điểm hoặc hành động (\"cả A lẫn B đều...\"). Ở đây cả Akira và tôi đều là bạn của bạn."
+      },
+      {
+        "id": "ex04-q03",
+        "number": 3,
+        "type": "standard",
+        "prompt": "[母|はは]はとなりのおくさんと[少|すこ]し[話|はなし]を　_______ から[家|いえ]にかえっていった。",
+        "options": [
+          "し",
+          "する",
+          "して",
+          "した"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[母|はは]はとなりのおくさんと[少|すこ]し[話|はなし]をしてから[家|いえ]にかえっていった。",
+        "vietnamese": "Mẹ tôi nói chuyện một chút với bà hàng xóm rồi mới về nhà.",
+        "grammarPoint": "V1てから、V2 (sau khi... rồi mới...)",
+        "explanation": "Mẫu câu 「V1てから、V2」 diễn tả trình tự thời gian: làm xong V1 rồi mới làm V2. Động từ 「する」 chia về thể て là 「して」, tạo thành 「話をしてから」."
+      },
+      {
+        "id": "ex04-q04",
+        "number": 4,
+        "type": "standard",
+        "prompt": "[家|いえ]にいるよりここ　_______ ほうがきけんですよ。",
+        "options": [
+          "を",
+          "な",
+          "に",
+          "の"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[家|いえ]にいるよりここのほうがきけんですよ。",
+        "vietnamese": "Ở đây nguy hiểm hơn là ở nhà đấy.",
+        "grammarPoint": "AよりBのほうが〜 (so sánh hơn)",
+        "explanation": "Trong câu so sánh hơn 「AよりBのほうが〜」 (B ... hơn A), khi B là danh từ hoặc đại từ chỉ nơi chốn như 「ここ」, ta phải dùng trợ từ 「の」 trước 「ほう」."
+      },
+      {
+        "id": "ex04-q05",
+        "number": 5,
+        "type": "standard",
+        "prompt": "わたしがあなた　_______ ならんで[立|た]ってもいいですか？",
+        "options": [
+          "と",
+          "で",
+          "を",
+          "に"
+        ],
+        "correctOption": 1,
+        "fullSentence": "わたしがあなたとならんで[立|た]ってもいいですか？",
+        "vietnamese": "Tôi đứng cạnh bạn có được không?",
+        "grammarPoint": "Trợ từ と (cùng với ai)",
+        "explanation": "Trợ từ 「と」 chỉ đối tượng cùng thực hiện hành động (\"cùng với...\"). 「あなたとならんで立つ」 có nghĩa là \"đứng sóng vai/đứng cạnh cùng với bạn\"."
+      },
+      {
+        "id": "ex04-q06",
+        "number": 6,
+        "type": "standard",
+        "prompt": "コーヒーでも[飲|の]みながら　_______ 。",
+        "options": [
+          "[話|はな]します",
+          "[話|はな]しません",
+          "[話|はな]しましょう",
+          "[話|はな]しましよう"
+        ],
+        "correctOption": 3,
+        "fullSentence": "コーヒーでも[飲|の]みながら[話|はな]しましょう。",
+        "vietnamese": "Chúng ta hãy vừa uống cà phê hay gì đó vừa nói chuyện nhé.",
+        "grammarPoint": "Vましょう (rủ rê, đề nghị)",
+        "explanation": "「Vましょう」 dùng để rủ rê cùng làm việc gì đó (\"hãy cùng...\"). Lưu ý chính tả phải dùng âm ghép với chữ 「ょ」 nhỏ là 「話しましょう」, không phải 「しましよう」."
+      },
+      {
+        "id": "ex04-q07",
+        "number": 7,
+        "type": "standard",
+        "prompt": "みなさん、なぜここにあつまったか、わかっている　_______ 。",
+        "options": [
+          "でした",
+          "でしました",
+          "でしょう",
+          "でしましょう"
+        ],
+        "correctOption": 3,
+        "fullSentence": "みなさん、なぜここにあつまったか、わかっているでしょう。",
+        "vietnamese": "Mọi người chắc hẳn đều biết tại sao chúng ta tập trung ở đây phải không.",
+        "grammarPoint": "Thể thông thường + でしょう",
+        "explanation": "「でしょう」 đứng sau thể thông thường (ở đây là 「わかっている」) diễn tả sự suy đoán có cơ sở hoặc xác nhận sự đồng tình của người nghe (\"chắc hẳn là... / đúng không?\")."
+      },
+      {
+        "id": "ex04-q08",
+        "number": 8,
+        "type": "standard",
+        "prompt": "わたしの[学校|がっこう]にはたくさんの[学生|がくせい]が　_______ 。",
+        "options": [
+          "いっています",
+          "います",
+          "あります",
+          "あっています"
+        ],
+        "correctOption": 2,
+        "fullSentence": "わたしの[学校|がっこう]にはたくさんの[学生|がくせい]がいます。",
+        "vietnamese": "Ở trường tôi có rất nhiều học sinh/sinh viên.",
+        "grammarPoint": "N(người/động vật) がいます",
+        "explanation": "Để nói về sự tồn tại của người hoặc động vật (ở đây là 「学生」 - học sinh/sinh viên), ta dùng động từ 「います」 chứ không dùng 「あります」."
+      },
+      {
+        "id": "ex04-q09",
+        "number": 9,
+        "type": "standard",
+        "prompt": "このじしょはここ　_______ つかってください。",
+        "options": [
+          "に",
+          "の",
+          "で",
+          "を"
+        ],
+        "correctOption": 3,
+        "fullSentence": "このじしょはここでつかってください。",
+        "vietnamese": "Xin hãy sử dụng cuốn từ điển này ở đây.",
+        "grammarPoint": "Trợ từ で (địa điểm diễn ra hành động)",
+        "explanation": "Trợ từ 「で」 đi sau danh từ chỉ nơi chốn để biểu thị địa điểm diễn ra một hành động (\"tại / ở...\"). Ở đây hành động 「つかう」 (sử dụng) diễn ra tại 「ここ」 nên dùng 「ここで」."
+      },
+      {
+        "id": "ex04-q10",
+        "number": 10,
+        "type": "standard",
+        "prompt": "なにか　_______ ことがありますか？",
+        "options": [
+          "[言|い]たい",
+          "[言|い]いたい",
+          "[言|い]うたい",
+          "[言|い]ってたい"
+        ],
+        "correctOption": 2,
+        "fullSentence": "なにか[言|い]いたいことがありますか？",
+        "vietnamese": "Bạn có điều gì muốn nói không?",
+        "grammarPoint": "Vます(bỏ ます) + たい (mong muốn)",
+        "explanation": "Thể mong muốn 「〜たい」 ghép từ động từ thể ます bỏ 「ます」 cộng 「たい」. Động từ 「言います」 bỏ 「ます」 thành 「言い」, ghép với 「たい」 được 「言いたい」 (muốn nói)."
+      }
+    ]
+  },
+  {
+    "exerciseNumber": 5,
+    "title": "Bài 05",
+    "sourceTitle": "JLPT N5 – Grammar Exercise 05",
+    "sourceUrl": "https://japanesetest4you.com/japanese-language-proficiency-test-jlpt-n5-grammar-exercise-5/",
+    "questions": [
+      {
+        "id": "ex05-q01",
+        "number": 1,
+        "type": "standard",
+        "prompt": "これ　_______ ちずです。",
+        "options": [
+          "に",
+          "を",
+          "は",
+          "や"
+        ],
+        "correctOption": 3,
+        "fullSentence": "これはちずです。",
+        "vietnamese": "Đây là bản đồ.",
+        "grammarPoint": "Trợ từ は (chủ đề câu)",
+        "explanation": "Trợ từ 「は」 dùng để đánh dấu chủ đề của câu trong mẫu khẳng định cơ bản 「AはBです」 (A là B). 「これはちずです」 nghĩa là \"Đây là bản đồ\"."
+      },
+      {
+        "id": "ex05-q02",
+        "number": 2,
+        "type": "standard",
+        "prompt": "スーパー　_______ かいものをしました。",
+        "options": [
+          "か",
+          "に",
+          "で",
+          "へ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "スーパーでかいものをしました。",
+        "vietnamese": "Tôi đã đi mua sắm ở siêu thị.",
+        "grammarPoint": "Trợ từ で (địa điểm diễn ra hành động)",
+        "explanation": "Trợ từ 「で」 chỉ địa điểm nơi hành động xảy ra. Vì hành động \"mua sắm\" (「かいものをしました」) diễn ra tại siêu thị nên dùng 「スーパーで」."
+      },
+      {
+        "id": "ex05-q03",
+        "number": 3,
+        "type": "standard",
+        "prompt": "[犬|いぬ]が２ひきいます。ねこ　_______ ２ひきいます。",
+        "options": [
+          "や",
+          "も",
+          "で",
+          "に"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[犬|いぬ]が２ひきいます。ねこも２ひきいます。",
+        "vietnamese": "Có 2 con chó. Mèo cũng có 2 con.",
+        "grammarPoint": "Trợ từ も (cũng)",
+        "explanation": "Trợ từ 「も」 mang nghĩa \"cũng\", dùng thay cho 「は」 hoặc 「が」 khi sự vật sau có cùng trạng thái hoặc số lượng giống sự vật đã nhắc trước đó."
+      },
+      {
+        "id": "ex05-q04",
+        "number": 4,
+        "type": "standard",
+        "prompt": "らいげつおきなわへりょこう　_______ [行|い]きます。",
+        "options": [
+          "と",
+          "が",
+          "を",
+          "に"
+        ],
+        "correctOption": 4,
+        "fullSentence": "らいげつおきなわへりょこうに[行|い]きます。",
+        "vietnamese": "Tháng sau tôi sẽ đi du lịch Okinawa.",
+        "grammarPoint": "N(mục đích) + に行きます",
+        "explanation": "Trợ từ 「に」 đứng sau danh từ chỉ hành động (như 「りょこう」 - du lịch) trước động từ di chuyển 「行きます」 để chỉ mục đích (\"đi để du lịch\")."
+      },
+      {
+        "id": "ex05-q05",
+        "number": 5,
+        "type": "standard",
+        "prompt": "ぼくはまいにち[中国語|ちゅうごくご]　_______ べんきょうします。",
+        "options": [
+          "と",
+          "の",
+          "や",
+          "を"
+        ],
+        "correctOption": 4,
+        "fullSentence": "ぼくはまいにち[中国語|ちゅうごくご]をべんきょうします。",
+        "vietnamese": "Hằng ngày tôi học tiếng Trung Quốc.",
+        "grammarPoint": "Trợ từ を (tân ngữ trực tiếp)",
+        "explanation": "Trợ từ 「を」 đánh dấu đối tượng trực tiếp của hành động 「べんきょうします」 (học). 「中国語をべんきょうします」 có nghĩa là \"học tiếng Trung Quốc\"."
+      },
+      {
+        "id": "ex05-q06",
+        "number": 6,
+        "type": "standard",
+        "prompt": "– らいしゅうもひとりで[来|き]ますか？- いいえ、らいしゅうはともだち　_______ [来|き]ます。",
+        "options": [
+          "と",
+          "は",
+          "へ",
+          "が"
+        ],
+        "correctOption": 1,
+        "fullSentence": "「らいしゅうもひとりで[来|き]ますか？」「いいえ、らいしゅうはともだちと[来|き]ます。」",
+        "vietnamese": "\"Tuần sau bạn cũng đến một mình à?\" \"Không, tuần sau tôi sẽ đến cùng bạn bè.\"",
+        "grammarPoint": "Trợ từ と (cùng với)",
+        "explanation": "Trợ từ 「と」 đứng sau danh từ chỉ người để biểu thị người cùng thực hiện hành động (\"cùng với...\"). 「ともだちと来ます」 nghĩa là \"đến cùng với bạn\"."
+      },
+      {
+        "id": "ex05-q07",
+        "number": 7,
+        "type": "standard",
+        "prompt": "“どういたしまして”はえいご　_______ なんといいますか？",
+        "options": [
+          "が",
+          "を",
+          "で",
+          "に"
+        ],
+        "correctOption": 3,
+        "fullSentence": "「どういたしまして」はえいごでなんといいますか？",
+        "vietnamese": "\"Douitashimashite\" trong tiếng Anh nói như thế nào?",
+        "grammarPoint": "Ngôn ngữ + で (bằng ngôn ngữ nào)",
+        "explanation": "Trợ từ 「で」 còn được dùng sau tên ngôn ngữ để chỉ phương tiện giao tiếp (\"bằng tiếng...\"). 「えいごでなんといいますか」 là mẫu câu quen thuộc hỏi \"bằng tiếng Anh nói thế nào?\"."
+      },
+      {
+        "id": "ex05-q08",
+        "number": 8,
+        "type": "standard",
+        "prompt": "ここにじゅうしょ　_______ せいねんがっぴをかいてください。",
+        "options": [
+          "で",
+          "を",
+          "と",
+          "も"
+        ],
+        "correctOption": 3,
+        "fullSentence": "ここにじゅうしょとせいねんがっぴをかいてください。",
+        "vietnamese": "Xin hãy viết địa chỉ và ngày tháng năm sinh vào đây.",
+        "grammarPoint": "Trợ từ と (liệt kê danh từ: A và B)",
+        "explanation": "Trợ từ 「と」 dùng để nối và liệt kê đầy đủ các danh từ với nghĩa \"và\". Ở đây 「じゅうしょとせいねんがっぴ」 nghĩa là \"địa chỉ và ngày tháng năm sinh\"."
+      },
+      {
+        "id": "ex05-q09",
+        "number": 9,
+        "type": "standard",
+        "prompt": "わたしはいつもうちからがっこう　_______ くるまで[行|い]きます。",
+        "options": [
+          "しか",
+          "まで",
+          "ごろ",
+          "で"
+        ],
+        "correctOption": 2,
+        "fullSentence": "わたしはいつもうちからがっこうまでくるまで[行|い]きます。",
+        "vietnamese": "Tôi luôn đi bằng ô tô từ nhà đến trường.",
+        "grammarPoint": "AからBまで (từ A đến B)",
+        "explanation": "Cặp trợ từ 「〜から〜まで」 diễn tả điểm xuất phát và điểm kết thúc về không gian hoặc thời gian (\"từ ... đến ...\"). 「うちからがっこうまで」 nghĩa là \"từ nhà đến trường\"."
+      },
+      {
+        "id": "ex05-q10",
+        "number": 10,
+        "type": "standard",
+        "prompt": "このバスはゆうびんきょくのまえ　_______ とおります。",
+        "options": [
+          "で",
+          "に",
+          "へ",
+          "を"
+        ],
+        "correctOption": 4,
+        "fullSentence": "このバスはゆうびんきょくのまえをとおります。",
+        "vietnamese": "Chuyến xe buýt này đi ngang qua phía trước bưu điện.",
+        "grammarPoint": "N(địa điểm) + を + động từ di chuyển qua",
+        "explanation": "Trợ từ 「を」 kết hợp với các động từ di chuyển đi ngang qua một địa điểm như 「とおる」 (đi qua), 「わたる」 (băng qua), 「あるく」 (đi dạo qua). 「まえをとおります」 nghĩa là \"đi qua phía trước\"."
+      }
+    ]
+  }
+]
