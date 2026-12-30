@@ -1,6 +1,6 @@
 export type SkillId = 'grammar' | 'listening' | 'reading' | 'vocabulary' | 'kanji';
 
-export type SourceId = 'japanesetest4you' | 'jlptpracticetest';
+export type SourceId = 'japanesetest4you' | 'jlptpracticetest' | 'thejapanesepage';
 
 export type JlptLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1';
 

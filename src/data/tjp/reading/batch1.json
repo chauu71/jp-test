@@ -1,0 +1,386 @@
+[
+  {
+    "id": "tjp-reading-01",
+    "skill": "reading",
+    "sourceId": "thejapanesepage",
+    "exerciseNumber": 1,
+    "title": "Bộ 01",
+    "sourceTitle": "The Japanese Page — Nhật ký của John (#1–#6)",
+    "sourceUrl": "https://thejapanesepage.com/jlpt-n5-reading/",
+    "passages": [
+      {
+        "questionNumbers": [1, 2],
+        "title": "Đoạn 1 · Nhật ký của John #1",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "きのうは、としょかん に [行|い]きました。[本|ほん] を たくさん [読|よ]みました。でも、かりません でした。かえりに、コンビニ で ざっし と べんとう を かいました。[日本|にほん]の コンビニ は、とても べんり です。"
+        ],
+        "vietnamese": [
+          "Hôm qua tôi đã đi thư viện. Tôi đã đọc rất nhiều sách. Tuy nhiên, tôi đã không mượn cuốn nào. Trên đường về, tôi đã mua tạp chí và cơm hộp ở cửa hàng tiện lợi. Cửa hàng tiện lợi ở Nhật thật sự rất tiện lợi."
+        ]
+      },
+      {
+        "questionNumbers": [3, 4],
+        "title": "Đoạn 2 · Nhật ký của John #2",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "[今日|きょう]は、あさ、へや の そうじ を しました。せんたく も しました。[天気|てんき] が よかった ので、せんたくもの が よく かわきました。ゆうがた は、きんじょ を さんぽ しました。しょうらい は、いぬ を かって いっしょに さんぽ したい です。"
+        ],
+        "vietnamese": [
+          "Sáng hôm nay tôi đã dọn dẹp phòng. Tôi cũng đã giặt giũ nữa. Vì thời tiết đẹp nên quần áo giặt đã khô rất ráo. Buổi chiều tối, tôi đi dạo quanh khu phố. Trong tương lai, tôi muốn nuôi một chú chó và cùng đi dạo với nó."
+        ]
+      },
+      {
+        "questionNumbers": [5],
+        "title": "Đoạn 3 · Nhật ký của John #3",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "[今日|きょう]は、[学校|がっこう]に ちこく しました。あさ おきる のが すこし おそかった ので、バスに のれません でした。[先生|せんせい]に おこられました。[明日|あした]は、めざまし[時計|どけい] を つかいます。"
+        ],
+        "vietnamese": [
+          "Hôm nay tôi đã đi học muộn. Vì buổi sáng ngủ dậy hơi trễ nên tôi đã không kịp lên xe buýt. Tôi bị thầy/cô giáo mắng. Ngày mai tôi sẽ dùng đồng hồ báo thức."
+        ]
+      },
+      {
+        "questionNumbers": [6, 7],
+        "title": "Đoạn 4 · Nhật ký của John #4",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "[今日|きょう]と あしたは、[学校|がっこう]が [休|やす]み です。[今日|きょう]は、[友|とも]だちと こうえんに [行|い]きます。あしたは、[山|やま]に [行|い]きます。あさ はやく おきて、[友|とも]だちと いっしょに のぼります。[今夜|こんや]は、はやく ねます。"
+        ],
+        "vietnamese": [
+          "Hôm nay và ngày mai trường được nghỉ. Hôm nay tôi sẽ đi công viên cùng bạn. Ngày mai tôi sẽ đi núi. Tôi sẽ dậy thật sớm vào buổi sáng và cùng bạn leo núi. Tối nay tôi sẽ đi ngủ sớm."
+        ]
+      },
+      {
+        "questionNumbers": [8],
+        "title": "Đoạn 5 · Nhật ký của John #5",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "[今日|きょう]は、スーパーに かいもの に [行|い]きました。まめ の かんづめ と パン を かいました。ブロッコリー と にんじん も かいました。さかな が セール で やすかった です。でも、さかな が あまり [好|す]きじゃない ので、かいません でした。"
+        ],
+        "vietnamese": [
+          "Hôm nay tôi đã đi siêu thị mua sắm. Tôi đã mua đậu đóng hộp và bánh mì. Tôi cũng mua cả bông cải xanh và cà rốt. Cá đang giảm giá nên rất rẻ. Tuy nhiên, vì không thích cá lắm nên tôi đã không mua."
+        ]
+      },
+      {
+        "questionNumbers": [9, 10],
+        "title": "Đoạn 6 · Nhật ký của John #6",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "[今日|きょう]は、たくさん の しゅくだい が [出|で]ました。[日本語|にほんご] で てがみ を [書|か]いて ください と いわれました。[日本|にほん] の [友|とも]だち に [書|か]きました。それから [日本語|にほんご] の あたらしい ことば を おぼえました。かんじ も すこし おぼえました。"
+        ],
+        "vietnamese": [
+          "Hôm nay có rất nhiều bài tập về nhà. Tôi được yêu cầu hãy viết một bức thư bằng tiếng Nhật. Tôi đã viết cho người bạn ở Nhật. Sau đó, tôi đã học thuộc các từ vựng tiếng Nhật mới. Tôi cũng đã nhớ thêm được một ít chữ Kanji."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "tjp-reading-01-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "きのう は、どこ へ [行|い]きましたか？",
+        "options": [
+          "コンビニ",
+          "としょかん",
+          "コンビニ と としょかん",
+          "[学校|がっこう]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "コンビニ と としょかん",
+        "vietnamese": "Hôm qua đã đi đâu? — Cửa hàng tiện lợi và thư viện.",
+        "grammarPoint": "Đọc hiểu chi tiết (địa điểm)",
+        "explanation": "Đoạn văn viết 「きのうは、としょかんに行きました」 (hôm qua đã đi thư viện) và 「かえりに、コンビニでざっしとべんとうをかいました」 (trên đường về ghé cửa hàng tiện lợi mua tạp chí và cơm hộp), nên John đã đi cả hai nơi."
+      },
+      {
+        "id": "tjp-reading-01-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "コンビニ で [何|なに] を かいましたか？",
+        "options": [
+          "ざっし",
+          "[本|ほん]",
+          "べんとう",
+          "ざっし と べんとう"
+        ],
+        "correctOption": 4,
+        "fullSentence": "ざっし と べんとう",
+        "vietnamese": "Đã mua gì ở cửa hàng tiện lợi? — Tạp chí và cơm hộp.",
+        "grammarPoint": "Đọc hiểu chi tiết (đồ vật)",
+        "explanation": "Đoạn văn nêu rõ 「コンビニで ざっし と べんとう を かいました」 (đã mua tạp chí và cơm hộp ở cửa hàng tiện lợi)."
+      },
+      {
+        "id": "tjp-reading-01-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "[今日|きょう]は、あさ、[何|なに]を しました か？",
+        "options": [
+          "さんぽ",
+          "そうじ",
+          "そうじ と せんたく",
+          "せんたく"
+        ],
+        "correctOption": 3,
+        "fullSentence": "そうじ と せんたく",
+        "vietnamese": "Sáng hôm nay đã làm gì? — Dọn dẹp và giặt giũ.",
+        "grammarPoint": "Đọc hiểu chi tiết (hành động)",
+        "explanation": "Đoạn văn viết 「今日は、あさ、へやのそうじをしました。せんたくもしました」 (sáng nay dọn phòng và cũng giặt giũ luôn), nên chọn cả hai việc."
+      },
+      {
+        "id": "tjp-reading-01-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "ゆうがたは [何|なに]を しました か？",
+        "options": [
+          "さんぽ",
+          "いぬ と さんぽ",
+          "せんたく",
+          "べんきょう"
+        ],
+        "correctOption": 1,
+        "fullSentence": "さんぽ",
+        "vietnamese": "Buổi chiều tối đã làm gì? — Đi dạo.",
+        "grammarPoint": "Phân biệt thực tế và mong muốn",
+        "explanation": "Đoạn văn nói 「ゆうがたは、きんじょをさんぽしました」 (chiều tối đi dạo quanh khu phố). Việc đi dạo cùng chó chỉ là mong muốn trong tương lai (「しょうらいは、いぬをかって いっしょにさんぽしたいです」)."
+      },
+      {
+        "id": "tjp-reading-01-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "ジョンさんは、どうして ちこく しましたか？",
+        "options": [
+          "バスが おくれた。",
+          "あさ、おきる のが おそかった。",
+          "[先生|せんせい]に おこられた。",
+          "めざまし[時計|どけい] が なかった。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あさ、おきる のが おそかった。",
+        "vietnamese": "Tại sao John lại đi học muộn? — Vì buổi sáng dậy muộn.",
+        "grammarPoint": "Đọc hiểu nguyên nhân (～ので)",
+        "explanation": "Đoạn văn giải thích rõ nguyên nhân: 「あさ おきる のが すこし おそかった ので、バスに のれません でした」 (vì sáng dậy hơi muộn nên đã không kịp lên xe buýt)."
+      },
+      {
+        "id": "tjp-reading-01-q06",
+        "number": 6,
+        "type": "reading",
+        "prompt": "[休|やす]みは いつ です か？",
+        "options": [
+          "[今日|きょう] と あした",
+          "きのう と [今日|きょう]",
+          "[今日|きょう] だけ",
+          "あした だけ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[今日|きょう] と あした",
+        "vietnamese": "Ngày nghỉ là khi nào? — Hôm nay và ngày mai.",
+        "grammarPoint": "Đọc hiểu chi tiết (thời gian)",
+        "explanation": "Câu đầu tiên của đoạn văn viết rõ: 「今日と あしたは、学校が 休み です」 (hôm nay và ngày mai trường được nghỉ)."
+      },
+      {
+        "id": "tjp-reading-01-q07",
+        "number": 7,
+        "type": "reading",
+        "prompt": "あしたは、[何|なに]を しますか？",
+        "options": [
+          "こうえん に [行|い]く。",
+          "[学校|がっこう] に [行|い]く。",
+          "[山|やま] に のぼる。",
+          "ねる。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[山|やま] に のぼる。",
+        "vietnamese": "Ngày mai sẽ làm gì? — Leo núi.",
+        "grammarPoint": "Đọc hiểu kế hoạch tương lai",
+        "explanation": "Đoạn văn ghi 「あしたは、山に行きます。あさはやくおきて、友だちといっしょにのぼります」 (ngày mai sẽ đi núi và dậy sớm leo núi cùng bạn). Đi công viên là việc của hôm nay."
+      },
+      {
+        "id": "tjp-reading-01-q08",
+        "number": 8,
+        "type": "reading",
+        "prompt": "スーパー で かわなかった もの は、[何|なん]でしょう？",
+        "options": [
+          "まめ の かんづめ",
+          "さかな",
+          "ブロッコリー と にんじん",
+          "[何|なに]も かいません でした。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "さかな",
+        "vietnamese": "Thứ đã không mua ở siêu thị là gì? — Cá.",
+        "grammarPoint": "Đọc hiểu câu phủ định (～ませんでした)",
+        "explanation": "Đoạn văn cho biết John đã mua đậu hộp, bánh mì, bông cải xanh và cà rốt, nhưng 「さかながあまり好きじゃないので、かいませんでした」 (vì không thích cá lắm nên đã không mua)."
+      },
+      {
+        "id": "tjp-reading-01-q09",
+        "number": 9,
+        "type": "reading",
+        "prompt": "どんな しゅくだい が でました か？",
+        "options": [
+          "[日本語|にほんご] で てがみ を [書|か]いて ください。",
+          "ひらがな を おぼえて ください。",
+          "かんじ を かいて ください。",
+          "きょうか[書|しょ] を [読|よ]んで ください。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[日本語|にほんご] で てがみ を [書|か]いて ください。",
+        "vietnamese": "Bài tập về nhà được giao là gì? — Hãy viết thư bằng tiếng Nhật.",
+        "grammarPoint": "Đọc hiểu chi tiết (nội dung yêu cầu)",
+        "explanation": "Đoạn văn nêu rõ yêu cầu bài tập: 「日本語で てがみを 書いてください と いわれました」 (được yêu cầu hãy viết một bức thư bằng tiếng Nhật)."
+      },
+      {
+        "id": "tjp-reading-01-q10",
+        "number": 10,
+        "type": "reading",
+        "prompt": "だれに てがみ を [書|か]きました？",
+        "options": [
+          "お[母|かあ]さん",
+          "[友|とも]だち",
+          "[先生|せんせい]",
+          "じぶん"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[友|とも]だち",
+        "vietnamese": "Đã viết thư cho ai? — Bạn.",
+        "grammarPoint": "Đọc hiểu chi tiết (đối tượng)",
+        "explanation": "Đoạn văn viết 「日本の 友だちに 書きました」 (đã viết cho người bạn ở Nhật), nên đáp án đúng là 友だち."
+      }
+    ]
+  },
+  {
+    "id": "tjp-reading-02",
+    "skill": "reading",
+    "sourceId": "thejapanesepage",
+    "exerciseNumber": 2,
+    "title": "Bộ 02",
+    "sourceTitle": "The Japanese Page — Đoạn ngắn thực tế (#7–#9)",
+    "sourceUrl": "https://thejapanesepage.com/jlpt-n5-reading/",
+    "passages": [
+      {
+        "questionNumbers": [1, 2],
+        "title": "Đoạn 1 · Giảm giá tuần này",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "[今|こん]しゅう の セールは とうふ と チョコレート です。[先|せん]しゅう より やすい です。とうふは 100[円|えん]、そして チョコレートは 50[円|えん] です。とうふ １こ と チョコレート ２こを かいました。たまねぎも ほしかった、けど わすれました。"
+        ],
+        "vietnamese": [
+          "Mặt hàng giảm giá tuần này là đậu phụ và sô-cô-la. Rẻ hơn so với tuần trước. Đậu phụ giá 100 yên, còn sô-cô-la giá 50 yên. Tôi đã mua 1 miếng đậu phụ và 2 thanh sô-cô-la. Tôi cũng muốn mua hành tây nữa nhưng lại quên mất."
+        ]
+      },
+      {
+        "questionNumbers": [3],
+        "title": "Đoạn 2 · Trà Nhật Bản",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "[日本人|にほんじん]は、おちゃ が [大|だい]すき です。しょくじ の [時|とき]、おちゃを のむ [人|ひと] が おおい です。ウーロンちゃ や むぎちゃ も のみます。さとう や ミルク は [入|い]れません。おちゃ は、からだ に いい です。[日本人|にほんじん]は、おちゃ を たくさん のみます。コンビニ でも いろんな おちゃ が うっています。"
+        ],
+        "vietnamese": [
+          "Người Nhật rất thích trà. Có nhiều người uống trà trong bữa ăn. Họ cũng uống cả trà ô long hay trà lúa mạch. Họ không cho đường hay sữa vào trà. Trà rất tốt cho sức khỏe. Người Nhật uống rất nhiều trà. Ở cửa hàng tiện lợi cũng có bán đủ loại trà khác nhau."
+        ]
+      },
+      {
+        "questionNumbers": [4, 5],
+        "title": "Đoạn 3 · Cơm hộp Bento",
+        "instruction": "Đọc đoạn văn sau và trả lời câu hỏi:",
+        "paragraphs": [
+          "[日本|にほん] では、たくさん の [人|ひと] が おべんとう を [食|た]べます。おべんとうやさん や コンビニ には、いろいろな おべんとう が うっています。とても べんり です。",
+          "わかい お[母|かあ]さんたちは、のり や たまご を つかって かわいい おべんとう を つくります。[子|こ]どもたちは、とても すき です。",
+          "えき には、「えき べん」という おべんとう が うっています。[日本|にほん]では どこでも おべんとう が あります。"
+        ],
+        "vietnamese": [
+          "Ở Nhật Bản có rất nhiều người ăn cơm hộp bento. Ở tiệm bán cơm hộp hay cửa hàng tiện lợi có bán rất nhiều loại bento khác nhau. Rất tiện lợi.",
+          "Các bà mẹ trẻ dùng rong biển hay trứng để làm những hộp bento dễ thương. Trẻ em rất thích những hộp cơm này.",
+          "Ở nhà ga có bán loại cơm hộp gọi là \"Ekiben\". Ở Nhật Bản, đi đâu cũng có cơm hộp bento."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "tjp-reading-02-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "[今日|きょう]は、[何|なに] を かいました か？",
+        "options": [
+          "とうふ と チョコレート と たまねぎ",
+          "たまねぎ だけ",
+          "とうふ と チョコレート ２こ",
+          "ぜんぶ わすれました"
+        ],
+        "correctOption": 3,
+        "fullSentence": "とうふ と チョコレート ２こ",
+        "vietnamese": "Hôm nay đã mua gì? — Đậu phụ và 2 thanh sô-cô-la.",
+        "grammarPoint": "Đọc hiểu chi tiết (mua sắm)",
+        "explanation": "Đoạn văn viết 「とうふ １こ と チョコレート ２こを かいました」 (đã mua 1 miếng đậu phụ và 2 thanh sô-cô-la), còn hành tây thì quên không mua (「たまねぎも ほしかった、けど わすれました」)."
+      },
+      {
+        "id": "tjp-reading-02-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "いくら はらいましたか？",
+        "options": [
+          "100[円|えん]",
+          "200[円|えん]",
+          "300[円|えん]",
+          "1000[円|えん]"
+        ],
+        "correctOption": 2,
+        "fullSentence": "200[円|えん]",
+        "vietnamese": "Đã trả bao nhiêu tiền? — 200 yên.",
+        "grammarPoint": "Đọc hiểu tính toán giá tiền",
+        "explanation": "Đậu phụ giá 100 yên (mua 1 miếng) và sô-cô-la giá 50 yên (mua 2 thanh), tổng cộng là 100 + 50 × 2 = 200 yên."
+      },
+      {
+        "id": "tjp-reading-02-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "[日本人|にほんじん]は おちゃに なにを いれます か？",
+        "options": [
+          "なにも いれません",
+          "ミルク",
+          "さとう",
+          "ミルク と さとう"
+        ],
+        "correctOption": 1,
+        "fullSentence": "なにも いれません",
+        "vietnamese": "Người Nhật cho gì vào trà? — Không cho gì cả.",
+        "grammarPoint": "Đọc hiểu câu phủ định",
+        "explanation": "Đoạn văn nêu rõ 「さとう や ミルク は 入れません」 (không cho đường hay sữa), tức là không cho thêm gì vào trà cả."
+      },
+      {
+        "id": "tjp-reading-02-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "おべんとうは どこに あります か？",
+        "options": [
+          "いえ だけ",
+          "コンビニ だけ",
+          "おべんとうやさん だけ",
+          "どこでも"
+        ],
+        "correctOption": 4,
+        "fullSentence": "どこでも",
+        "vietnamese": "Có thể tìm thấy cơm hộp bento ở đâu? — Ở bất cứ đâu.",
+        "grammarPoint": "Đọc hiểu thông tin khái quát",
+        "explanation": "Câu cuối của đoạn văn khẳng định trực tiếp: 「日本では どこでも おべんとう が あります」 (ở Nhật Bản, đâu đâu cũng có cơm hộp bento)."
+      },
+      {
+        "id": "tjp-reading-02-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "わかい お[母|かあ]さんたちは どう やって かわいい おべんとうを つくります か？",
+        "options": [
+          "えきべんを つかいます。",
+          "のり や たまごを つかいます。",
+          "こどもが つくります。",
+          "おべんとうは かわいくない です。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "のり や たまごを つかいます。",
+        "vietnamese": "Các bà mẹ trẻ làm cơm hộp dễ thương bằng cách nào? — Dùng rong biển và trứng.",
+        "grammarPoint": "Đọc hiểu cách thức (～をつかって)",
+        "explanation": "Đoạn 2 viết rõ 「わかい お母さんたちは、のり や たまご を つかって かわいい おべんとう を つくります」 (các bà mẹ trẻ dùng rong biển hay trứng để làm hộp cơm bento dễ thương)."
+      }
+    ]
+  }
+]

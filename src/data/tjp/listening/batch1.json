@@ -1,0 +1,512 @@
+[
+  {
+    "id": "tjp-listening-01",
+    "skill": "listening",
+    "sourceId": "thejapanesepage",
+    "exerciseNumber": 1,
+    "title": "Bộ 01",
+    "sourceTitle": "The Japanese Page — Nghe hiểu #1–#4",
+    "sourceUrl": "https://thejapanesepage.com/jlpt-n5-listening/",
+    "vocabulary": [
+      {
+        "word": "[公園|こうえん]",
+        "reading": "こうえん",
+        "meaning": "công viên"
+      },
+      {
+        "word": "[水着|みずぎ]に[着替|きが]える",
+        "reading": "みずぎにきがえる",
+        "meaning": "thay đồ bơi"
+      },
+      {
+        "word": "[自由|じゆう]に",
+        "reading": "じゆうに",
+        "meaning": "tự do, thoải mái"
+      },
+      {
+        "word": "〜た[後|あと]に",
+        "reading": "たあとに",
+        "meaning": "sau khi làm ..."
+      },
+      {
+        "word": "[最後|さいご]に",
+        "reading": "さいごに",
+        "meaning": "cuối cùng"
+      },
+      {
+        "word": "[宿題|しゅくだい]を[出|だ]す",
+        "reading": "しゅくだいをだす",
+        "meaning": "giao bài tập về nhà"
+      },
+      {
+        "word": "〜まで",
+        "reading": "まで",
+        "meaning": "đến, cho đến"
+      },
+      {
+        "word": "[難|むずか]しいので",
+        "reading": "むずかしいので",
+        "meaning": "vì khó nên"
+      },
+      {
+        "word": "〜だけ",
+        "reading": "だけ",
+        "meaning": "chỉ"
+      },
+      {
+        "word": "[雪|ゆき]が[降|ふ]る",
+        "reading": "ゆきがふる",
+        "meaning": "tuyết rơi"
+      },
+      {
+        "word": "[晴|は]れる",
+        "reading": "はれる",
+        "meaning": "trời nắng, quang đãng"
+      },
+      {
+        "word": "〜そうです",
+        "reading": "そうです",
+        "meaning": "có vẻ như ..."
+      },
+      {
+        "word": "〜てほしい",
+        "reading": "てほしい",
+        "meaning": "muốn (việc gì đó) xảy ra"
+      },
+      {
+        "word": "[映画|えいが]",
+        "reading": "えいが",
+        "meaning": "phim, điện ảnh"
+      },
+      {
+        "word": "[見|み]に[行|い]きませんか",
+        "reading": "みにいきませんか",
+        "meaning": "đi xem ... không? (lời mời)"
+      },
+      {
+        "word": "[駅|えき]の[前|まえ]",
+        "reading": "えきのまえ",
+        "meaning": "trước nhà ga"
+      },
+      {
+        "word": "ちょっと[早|はや]い",
+        "reading": "ちょっとはやい",
+        "meaning": "hơi sớm"
+      }
+    ],
+    "questions": [
+      {
+        "id": "tjp-listening-01-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "[学生|がくせい]は[最後|さいご]に[何|なに]をしますか。",
+        "options": [
+          "[水着|みずぎ]に[着替|きが]える",
+          "プールで[泳|およ]ぐ",
+          "[公園|こうえん]で[遊|あそ]ぶ",
+          "お[弁当|べんとう]を[食|た]べる"
+        ],
+        "correctOption": 4,
+        "fullSentence": "お[弁当|べんとう]を[食|た]べる",
+        "vietnamese": "Hỏi học sinh sẽ làm gì cuối cùng; đáp án đúng là ăn cơm hộp (sau khi bơi ở hồ bơi).",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Giáo viên dặn theo thứ tự: trước tiên thay đồ bơi (「はじめに水着に着替えてください」), sau đó bơi tự do (「その後は自由に泳いでください」), và ăn cơm hộp sau khi bơi xong (「お弁当は、プールで泳いだ後に食べてください」). Do đó việc làm cuối cùng là ăn cơm hộp (đáp án 4).",
+        "audio": {
+          "src": "https://thejapanesepage.com/wp-content/uploads/2021/07/mondai-1.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "[一番|いちばん]。[先生|せんせい]が[学生|がくせい]に[話|はなし]をしています。[学生|がくせい]は[最後|さいご]に[何|なに]をしますか。",
+            "[先生|せんせい]：[今|いま]から[公園|こうえん]に[遊|あそ]びに[行|い]きます。",
+            "[先生|せんせい]：[公園|こうえん]にはプールがありますから、[初|はじ]めに[水着|みずぎ]に[着替|きが]えてください。",
+            "[先生|せんせい]：その[後|あと]は[自由|じゆう]に[泳|およ]いでください。",
+            "[先生|せんせい]：お[弁当|べんとう]は、プールで[泳|およ]いだ[後|あと]に[食|た]べてください。",
+            "[最後|さいご]に[何|なに]をしますか。"
+          ],
+          "vietnameseTranscript": [
+            "Câu 1. Giáo viên đang nói chuyện với học sinh. Học sinh sẽ làm gì cuối cùng?",
+            "Giáo viên: Bây giờ chúng ta sẽ đi chơi ở công viên.",
+            "Giáo viên: Vì ở công viên có hồ bơi nên trước tiên các em hãy thay đồ bơi nhé.",
+            "Giáo viên: Sau đó các em cứ bơi tự do thoải mái.",
+            "Giáo viên: Cơm hộp thì hãy ăn sau khi bơi ở hồ bơi xong nhé.",
+            "Học sinh sẽ làm gì cuối cùng?"
+          ]
+        }
+      },
+      {
+        "id": "tjp-listening-01-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "[宿題|しゅくだい]は[何|なん]ですか。",
+        "options": [
+          "[30|さんじゅう]ページ",
+          "[31|さんじゅういち]ページ",
+          "[32|さんじゅうに]ページ[全部|ぜんぶ]",
+          "[32|さんじゅうに]ページの[一番|いちばん]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[32|さんじゅうに]ページの[一番|いちばん]",
+        "vietnamese": "Hỏi bài tập về nhà là gì; đáp án đúng là bài số 1 ở trang 32.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Lớp đã đọc đến trang 30 và để trang 31 sang ngày mai. Giáo viên nói bài tập về nhà là trang 32 nhưng vì hơi nhiều nên chỉ làm bài số 1: 「ちょっと多いので、32ページの一番だけです」. Do đó đáp án đúng là 4.",
+        "audio": {
+          "src": "https://thejapanesepage.com/wp-content/uploads/2021/07/mondai-2.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "[二番|にばん]。[先生|せんせい]が[学生|がくせい]に[宿題|しゅくだい]を[出|だ]しています。[宿題|しゅくだい]は[何|なん]ですか。",
+            "[先生|せんせい]：[今日|きょう]は[30|さんじゅう]ページまで[読|よ]みました。",
+            "[先生|せんせい]：[31|さんじゅういち]ページはちょっと[難|むずか]しいので、[明日|あした][読|よ]みます。",
+            "[先生|せんせい]：[宿題|しゅくだい]は[32|さんじゅうに]ページです。",
+            "[先生|せんせい]：ちょっと[多|おお]いので、[32|さんじゅうに]ページの[一番|いちばん]だけです。",
+            "[今日|きょう]の[宿題|しゅくだい]は[何|なん]ですか。"
+          ],
+          "vietnameseTranscript": [
+            "Câu 2. Giáo viên đang giao bài tập về nhà cho học sinh. Bài tập về nhà là gì?",
+            "Giáo viên: Hôm nay chúng ta đã đọc đến trang 30.",
+            "Giáo viên: Trang 31 hơi khó nên ngày mai chúng ta sẽ đọc.",
+            "Giáo viên: Bài tập về nhà là trang 32.",
+            "Giáo viên: Vì hơi nhiều nên chỉ làm bài số 1 của trang 32 thôi nhé.",
+            "Bài tập về nhà hôm nay là gì?"
+          ]
+        }
+      },
+      {
+        "id": "tjp-listening-01-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "[今日|きょう]の[天気|てんき]はどれですか。",
+        "options": [
+          "[雪|ゆき]",
+          "[晴|は]れ",
+          "[雨|あめ]",
+          "くもり"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[晴|は]れ",
+        "vietnamese": "Hỏi thời tiết hôm nay như thế nào; đáp án đúng là trời nắng.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Người nói kể rằng hôm qua tuyết rơi, ngày mai có vẻ sẽ mưa, còn hôm nay trời nắng và ấm áp: 「昨日、雪が降りましたが、今日は晴れていました」. Vì vậy đáp án đúng là 2 (晴れ).",
+        "audio": {
+          "src": "https://thejapanesepage.com/wp-content/uploads/2021/07/mondai-3.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "[三番|さんばん]。[話|はなし]を[聞|き]いてください。[今日|きょう]の[天気|てんき]はどれですか。",
+            "[昨日|きのう]、[雪|ゆき]が[降|ふ]りましたが、[今日|きょう]は[晴|は]れていました。",
+            "[暖|あたた]かかったです。",
+            "[明日|あした]は[雨|あめ]が[降|ふ]りそうです。",
+            "また[晴|は]れてほしいです。",
+            "[今日|きょう]の[天気|てんき]はどれですか。"
+          ],
+          "vietnameseTranscript": [
+            "Câu 3. Hãy lắng nghe đoạn nói chuyện. Thời tiết hôm nay là cái nào?",
+            "Hôm qua tuyết đã rơi, nhưng hôm nay trời nắng.",
+            "Trời đã rất ấm áp.",
+            "Ngày mai có vẻ sẽ mưa.",
+            "Tôi mong trời sẽ lại nắng.",
+            "Thời tiết hôm nay là cái nào?"
+          ]
+        }
+      },
+      {
+        "id": "tjp-listening-01-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "[二人|ふたり]は[何時|なんじ]に[会|あ]いますか。",
+        "options": [
+          "[三時|さんじ]",
+          "[三時十五分|さんじじゅうごふん]",
+          "[三時半|さんじはん]",
+          "[四時|よじ]"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[三時十五分|さんじじゅうごふん]",
+        "vietnamese": "Hỏi hai người sẽ gặp nhau lúc mấy giờ; đáp án đúng là 3 giờ 15 phút.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Phim chiếu lúc 3 giờ 30, người đàn ông đề nghị gặp lúc 3 giờ nhưng người phụ nữ thấy hơi sớm và đề nghị 3 giờ 15 (「三時はちょっと早いです。三時十五分はどうですか」), rồi người đàn ông đồng ý (「はい、いいですよ」). Do đó đáp án đúng là 2.",
+        "audio": {
+          "src": "https://thejapanesepage.com/wp-content/uploads/tjp-widgets/listening/n5-listening-4.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "[男|おとこ]の[人|ひと]と[女|おんな]の[人|ひと]が[話|はな]しています。[二人|ふたり]は[何時|なんじ]に[会|あ]いますか。",
+            "[女|おんな]：[明日|あした]、[映画|えいが]を[見|み]に[行|い]きませんか。",
+            "[男|おとこ]：いいですね。[何時|なんじ]の[映画|えいが]ですか。",
+            "[女|おんな]：[三時半|さんじはん]からです。",
+            "[男|おとこ]：じゃあ、[三時|さんじ]に[駅|えき]の[前|まえ]で[会|あ]いましょう。",
+            "[女|おんな]：[三時|さんじ]はちょっと[早|はや]いです。[三時十五分|さんじじゅうごふん]はどうですか。",
+            "[男|おとこ]：はい、いいですよ。",
+            "[二人|ふたり]は[何時|なんじ]に[会|あ]いますか。"
+          ],
+          "vietnameseTranscript": [
+            "Một người đàn ông và một người phụ nữ đang nói chuyện. Hai người sẽ gặp nhau lúc mấy giờ?",
+            "Nữ: Ngày mai anh có muốn đi xem phim không?",
+            "Nam: Hay đấy. Suất chiếu lúc mấy giờ vậy?",
+            "Nữ: Bắt đầu từ 3 giờ 30.",
+            "Nam: Vậy chúng ta gặp nhau trước nhà ga lúc 3 giờ nhé.",
+            "Nữ: 3 giờ thì hơi sớm. 3 giờ 15 thì sao?",
+            "Nam: Ừ, được đấy.",
+            "Hai người sẽ gặp nhau lúc mấy giờ?"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "tjp-listening-02",
+    "skill": "listening",
+    "sourceId": "thejapanesepage",
+    "exerciseNumber": 2,
+    "title": "Bộ 02",
+    "sourceTitle": "The Japanese Page — Nghe hiểu #5–#8",
+    "sourceUrl": "https://thejapanesepage.com/jlpt-n5-listening/",
+    "vocabulary": [
+      {
+        "word": "いくら",
+        "reading": "いくら",
+        "meaning": "bao nhiêu tiền"
+      },
+      {
+        "word": "[一|ひと]つ",
+        "reading": "ひとつ",
+        "meaning": "một cái"
+      },
+      {
+        "word": "[三|みっ]つ",
+        "reading": "みっつ",
+        "meaning": "ba cái"
+      },
+      {
+        "word": "[全部|ぜんぶ]で",
+        "reading": "ぜんぶで",
+        "meaning": "tổng cộng"
+      },
+      {
+        "word": "[払|はら]う",
+        "reading": "はらう",
+        "meaning": "trả tiền, thanh toán"
+      },
+      {
+        "word": "[来週|らいしゅう]",
+        "reading": "らいしゅう",
+        "meaning": "tuần sau"
+      },
+      {
+        "word": "[漢字|かんじ]",
+        "reading": "かんじ",
+        "meaning": "chữ Hán (Kanji)"
+      },
+      {
+        "word": "〜と[言|い]いました",
+        "reading": "といいました",
+        "meaning": "đã nói rằng ..."
+      },
+      {
+        "word": "[作文|さくぶん]",
+        "reading": "さくぶん",
+        "meaning": "bài tập làm văn"
+      },
+      {
+        "word": "[宿題|しゅくだい]",
+        "reading": "しゅくだい",
+        "meaning": "bài tập về nhà"
+      },
+      {
+        "word": "[週末|しゅうまつ]",
+        "reading": "しゅうまつ",
+        "meaning": "cuối tuần"
+      },
+      {
+        "word": "[海|うみ]",
+        "reading": "うみ",
+        "meaning": "biển, bãi biển"
+      },
+      {
+        "word": "[雨|あめ]でしたから",
+        "reading": "あめでしたから",
+        "meaning": "vì trời mưa nên"
+      },
+      {
+        "word": "[図書館|としょかん]",
+        "reading": "としょかん",
+        "meaning": "thư viện"
+      },
+      {
+        "word": "[山|やま]に[登|のぼ]る",
+        "reading": "やまにのぼる",
+        "meaning": "leo núi"
+      },
+      {
+        "word": "[妹|いもうと]さん",
+        "reading": "いもうとさん",
+        "meaning": "em gái (của người khác)"
+      },
+      {
+        "word": "[弟|おとうと]",
+        "reading": "おとうと",
+        "meaning": "em trai (của mình)"
+      },
+      {
+        "word": "[一緒|いっしょ]に",
+        "reading": "いっしょに",
+        "meaning": "cùng nhau"
+      },
+      {
+        "word": "もちろん",
+        "reading": "もちろん",
+        "meaning": "tất nhiên, dĩ nhiên"
+      }
+    ],
+    "questions": [
+      {
+        "id": "tjp-listening-02-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "[女|おんな]の[人|ひと]は[全部|ぜんぶ]でいくら[払|はら]いますか。",
+        "options": [
+          "[三百円|さんびゃくえん]",
+          "[四百円|よんひゃくえん]",
+          "[五百円|ごひゃくえん]",
+          "[六百円|ろっぴゃくえん]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[五百円|ごひゃくえん]",
+        "vietnamese": "Hỏi người phụ nữ phải trả tổng cộng bao nhiêu tiền; đáp án đúng là 500 yên.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Táo giá 100 yên/quả (「一つ百円です」) và người phụ nữ mua 3 quả (「三つください」) hết 300 yên, cộng thêm 1 chiếc bánh mì giá 200 yên (「パンは二百円です」). Tổng cộng là 500 yên (đáp án 3).",
+        "audio": {
+          "src": "https://thejapanesepage.com/wp-content/uploads/tjp-widgets/listening/n5-listening-5.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "[女|おんな]の[人|ひと]が[店|みせ]の[人|ひと]と[話|はな]しています。[女|おんな]の[人|ひと]は[全部|ぜんぶ]でいくら[払|はら]いますか。",
+            "[女|おんな]：すみません、このりんごはいくらですか。",
+            "[男|おとこ]：[一|ひと]つ[百円|ひゃくえん]です。",
+            "[女|おんな]：じゃあ、[三|みっ]つください。それから、このパンも[一|ひと]つください。",
+            "[男|おとこ]：パンは[二百円|にひゃくえん]です。",
+            "[女|おんな]：はい、お[願|ねが]いします。",
+            "[女|おんな]の[人|ひと]は[全部|ぜんぶ]でいくら[払|はら]いますか。"
+          ],
+          "vietnameseTranscript": [
+            "Một người phụ nữ đang nói chuyện với nhân viên cửa hàng. Người phụ nữ sẽ trả tổng cộng bao nhiêu tiền?",
+            "Nữ: Xin lỗi, táo này bao nhiêu tiền vậy ạ?",
+            "Nam: 100 yên một quả ạ.",
+            "Nữ: Vậy cho tôi 3 quả. Ngoài ra, cho tôi thêm 1 cái bánh mì này nữa.",
+            "Nam: Bánh mì thì 200 yên ạ.",
+            "Nữ: Vâng, nhờ anh nhé.",
+            "Người phụ nữ sẽ trả tổng cộng bao nhiêu tiền?"
+          ]
+        }
+      },
+      {
+        "id": "tjp-listening-02-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "テストは[何曜日|なんようび]ですか。",
+        "options": [
+          "[水曜日|すいようび]",
+          "[月曜日|げつようび]",
+          "[木曜日|もくようび]",
+          "[金曜日|きんようび]"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[水曜日|すいようび]",
+        "vietnamese": "Hỏi bài kiểm tra diễn ra vào thứ mấy; đáp án đúng là thứ Tư.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Nam sinh tưởng bài kiểm tra Kanji vào thứ Hai, nhưng nữ sinh đính chính rằng giáo viên nói vào thứ Tư: 「いいえ、月曜日じゃありませんよ。先生は水曜日と言いました」 (còn thứ Năm là hạn bài tập làm văn). Vì vậy đáp án đúng là 1.",
+        "audio": {
+          "src": "https://thejapanesepage.com/wp-content/uploads/tjp-widgets/listening/n5-listening-6.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "[男|おとこ]の[学生|がくせい]と[女|おんな]の[学生|がくせい]が[話|はな]しています。テストは[何曜日|なんようび]ですか。",
+            "[男|おとこ]：[来週|らいしゅう]の[月曜日|げつようび]に、[漢字|かんじ]のテストがありますね。",
+            "[女|おんな]：いいえ、[月曜日|げつようび]じゃありませんよ。[先生|せんせい]は[水曜日|すいようび]と[言|い]いました。",
+            "[男|おとこ]：えっ、そうですか。",
+            "[女|おんな]：はい。[木曜日|もくようび]は[作文|さくぶん]の[宿題|しゅくだい]です。",
+            "テストは[何曜日|なんようび]ですか。"
+          ],
+          "vietnameseTranscript": [
+            "Một nam sinh và một nữ sinh đang nói chuyện. Bài kiểm tra vào thứ mấy?",
+            "Nam: Thứ Hai tuần sau có bài kiểm tra Kanji nhỉ.",
+            "Nữ: Không, không phải thứ Hai đâu. Thầy giáo đã nói là thứ Tư.",
+            "Nam: Ơ, thật vậy à?",
+            "Nữ: Đúng rồi. Còn thứ Năm là bài tập làm văn.",
+            "Bài kiểm tra vào thứ mấy?"
+          ]
+        }
+      },
+      {
+        "id": "tjp-listening-02-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "[男|おとこ]の[人|ひと]は[日曜日|にちようび]にどこへ[行|い]きましたか。",
+        "options": [
+          "[海|うみ]",
+          "[公園|こうえん]",
+          "[山|やま]",
+          "[図書館|としょかん]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[図書館|としょかん]",
+        "vietnamese": "Hỏi người đàn ông đã đi đâu vào Chủ nhật; đáp án đúng là thư viện.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Thứ Bảy người đàn ông đi biển với bạn, còn Chủ nhật vì trời mưa nên anh ấy đến thư viện đọc sách: 「日曜日は雨でしたから、図書館で本を読みました」. Do đó đáp án đúng là 4.",
+        "audio": {
+          "src": "https://thejapanesepage.com/wp-content/uploads/tjp-widgets/listening/n5-listening-7.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "[女|おんな]の[人|ひと]と[男|おとこ]の[人|ひと]が[話|はな]しています。[男|おとこ]の[人|ひと]は[日曜日|にちようび]にどこへ[行|い]きましたか。",
+            "[女|おんな]：[週末|しゅうまつ]は[何|なに]をしましたか。",
+            "[男|おとこ]：[土曜日|どようび]は[友|とも]だちと[海|うみ]へ[行|い]きました。",
+            "[女|おんな]：いいですね。[日曜日|にちようび]は?",
+            "[男|おとこ]：[日曜日|にちようび]は[雨|あめ]でしたから、[図書館|としょかん]で[本|ほん]を[読|よ]みました。",
+            "[男|おとこ]の[人|ひと]は[日曜日|にちようび]にどこへ[行|い]きましたか。"
+          ],
+          "vietnameseTranscript": [
+            "Một người phụ nữ và một người đàn ông đang nói chuyện. Người đàn ông đã đi đâu vào Chủ nhật?",
+            "Nữ: Cuối tuần anh đã làm gì vậy?",
+            "Nam: Thứ Bảy tôi đã đi biển với bạn.",
+            "Nữ: Thích nhỉ. Thế còn Chủ nhật?",
+            "Nam: Chủ nhật vì trời mưa nên tôi đã đọc sách ở thư viện.",
+            "Người đàn ông đã đi đâu vào Chủ nhật?"
+          ]
+        }
+      },
+      {
+        "id": "tjp-listening-02-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "[何人|なんにん]で[山|やま]に[登|のぼ]りますか。",
+        "options": [
+          "[六人|ろくにん]",
+          "[五人|ごにん]",
+          "[四人|よにん]",
+          "[三人|さんにん]"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[五人|ごにん]",
+        "vietnamese": "Hỏi có mấy người cùng đi leo núi; đáp án đúng là 5 người.",
+        "grammarPoint": "Nghe hiểu JLPT N5",
+        "explanation": "Những người đi leo núi gồm: người đàn ông, người phụ nữ, anh Tanaka và em gái anh Tanaka (「田中さんと田中さんの妹さんも行きます」), cộng thêm em trai của người phụ nữ (「私の弟も一緒にいいですか」 — 「もちろんです」). Tổng cộng là 5 người (đáp án 2).",
+        "audio": {
+          "src": "https://thejapanesepage.com/wp-content/uploads/tjp-widgets/listening/n5-listening-8.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "[男|おとこ]の[人|ひと]と[女|おんな]の[人|ひと]が[話|はな]しています。[何人|なんにん]で[山|やま]に[登|のぼ]りますか。",
+            "[男|おとこ]：[土曜日|どようび]、[山|やま]に[登|のぼ]りませんか。",
+            "[女|おんな]：いいですね。[田中|たなか]さんも[行|い]きますか。",
+            "[男|おとこ]：はい、[田中|たなか]さんと[田中|たなか]さんの[妹|いもうと]さんも[行|い]きます。",
+            "[女|おんな]：じゃあ、[私|わたし]の[弟|おとうと]も[一緒|いっしょ]にいいですか。",
+            "[男|おとこ]：もちろんです。",
+            "[何人|なんにん]で[山|やま]に[登|のぼ]りますか。"
+          ],
+          "vietnameseTranscript": [
+            "Một người đàn ông và một người phụ nữ đang nói chuyện. Có mấy người cùng đi leo núi?",
+            "Nam: Thứ Bảy cô có muốn đi leo núi không?",
+            "Nữ: Hay đấy. Anh Tanaka cũng đi chứ?",
+            "Nam: Vâng, anh Tanaka và em gái của anh Tanaka cũng đi.",
+            "Nữ: Vậy em trai tôi đi cùng có được không?",
+            "Nam: Tất nhiên rồi.",
+            "Có mấy người cùng đi leo núi?"
+          ]
+        }
+      }
+    ]
+  }
+]

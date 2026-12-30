@@ -14,6 +14,8 @@ import { JLPTPT_VOCABULARY_LESSONS } from './jlptpt/vocabulary';
 import { KANJI_LESSONS } from './kanji';
 import { LISTENING_LESSONS } from './listening';
 import { READING_LESSONS } from './reading';
+import { TJP_LISTENING_LESSONS } from './tjp/listening';
+import { TJP_READING_LESSONS } from './tjp/reading';
 import { VOCABULARY_LESSONS } from './vocabulary';
 
 export const SOURCES: SourceDefinition[] = [
@@ -28,6 +30,12 @@ export const SOURCES: SourceDefinition[] = [
     label: 'JLPT Practice Test',
     shortLabel: 'JLPT PT',
     url: 'https://www.jlptpracticetest.com/n5',
+  },
+  {
+    id: 'thejapanesepage',
+    label: 'The Japanese Page',
+    shortLabel: 'TJP',
+    url: 'https://thejapanesepage.com/jlpt-n5-reading/',
   },
 ];
 
@@ -92,8 +100,8 @@ export const SKILL_MAP: Record<SkillId, SkillDefinition> = SKILLS.reduce(
 
 export const LESSONS_BY_SKILL: Record<SkillId, Lesson[]> = {
   grammar: [...GRAMMAR_LESSONS, ...JLPTPT_GRAMMAR_LESSONS],
-  listening: [...LISTENING_LESSONS],
-  reading: [...READING_LESSONS, ...JLPTPT_READING_LESSONS],
+  listening: [...LISTENING_LESSONS, ...TJP_LISTENING_LESSONS],
+  reading: [...READING_LESSONS, ...JLPTPT_READING_LESSONS, ...TJP_READING_LESSONS],
   vocabulary: [...VOCABULARY_LESSONS, ...JLPTPT_VOCABULARY_LESSONS],
   kanji: [...KANJI_LESSONS, ...JLPTPT_KANJI_LESSONS],
 };

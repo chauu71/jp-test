@@ -1,0 +1,551 @@
+[
+  {
+    "id": "tjp-reading-03",
+    "skill": "reading",
+    "sourceId": "thejapanesepage",
+    "exerciseNumber": 3,
+    "title": "Bộ 03",
+    "sourceTitle": "The Japanese Page — Đoạn văn vừa (#10–#15)",
+    "sourceUrl": "https://thejapanesepage.com/jlpt-n5-reading/",
+    "passages": [
+      {
+        "questionNumbers": [1, 2],
+        "title": "Bài 10: Uống thuốc (Medicine)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "けさ、あたまが いたかったので くすりを のみました。[食|た]べものと いっしょに のんだ ほうが いいので おひるごはんの あとに のみました。",
+          "ちょっと よく なりましたが、[三時間後|さんじかんご] また あたまが いたく なりました。その くすりは [一日|いちにち]に [三|さん]かいまで のんでも いいと かいて ありました。それで もう いちど くすりを のみました。そして ひるねを しました。",
+          "３０ぷん[後|ご]に おきました。あたまは もう いたく ありませんでした。",
+          "その[後|あと] [外|そと]へ [行|い]きました。[天気|てんき]が よかったです。そらも きれいでした。",
+          "たぶん くすりだけでは よく なりませんでした。ひるねも たいせつです。"
+        ],
+        "vietnamese": [
+          "Sáng nay vì bị đau đầu nên tôi đã uống thuốc. Vì nên uống thuốc cùng với thức ăn nên tôi đã uống sau bữa trưa.",
+          "Tôi thấy đỡ hơn một chút, nhưng ba tiếng sau đầu lại bắt đầu đau. Trên thuốc có ghi là một ngày có thể uống tối đa ba lần. Vì vậy tôi lại uống thuốc thêm một lần nữa. Sau đó tôi đi ngủ trưa.",
+          "30 phút sau tôi thức dậy. Đầu đã không còn đau nữa.",
+          "Sau đó tôi đi ra ngoài. Thời tiết rất đẹp. Bầu trời cũng trong xanh nữa.",
+          "Có lẽ chỉ riêng thuốc thì không khỏi được. Giấc ngủ trưa cũng rất quan trọng."
+        ]
+      },
+      {
+        "questionNumbers": [3, 4],
+        "title": "Bài 11: Chú chó của tôi (My Dog)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "わたしの いぬの [名前|なまえ]は ポチです。あまり [大|おお]きく ありません。ねこぐらいの [大|おお]きさで、とても かわいいです。",
+          "きのう、ポチと さんぽに [行|い]きました。とちゅうで [大|おお]きな ねこが いました。ポチより おおきかったです。でも、ポチは その ねこまで はしりました。ねこが にげたので、ポチは ずっと とおくまで はしりました。その ねこは [木|き]に のぼりました。それから ポチは その[木|き]の[下|した]で わんわんと なきました。"
+        ],
+        "vietnamese": [
+          "Chú chó của tôi tên là Pochi. Nó không lớn lắm. Nó chỉ to cỡ một con mèo và rất dễ thương.",
+          "Hôm qua tôi đi dạo cùng Pochi. Trên đường đi có một con mèo to. Nó to hơn cả Pochi. Thế nhưng Pochi vẫn chạy tới chỗ con mèo đó. Vì con mèo bỏ chạy nên Pochi chạy đuổi theo rất xa. Con mèo đó trèo lên cây. Sau đó Pochi đứng dưới gốc cây sủa gâu gâu."
+        ]
+      },
+      {
+        "questionNumbers": [5, 6],
+        "title": "Bài 12: Chuyến du lịch Nhật Bản (Trip to Japan)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "[去年|きょねん]、わたしの かぞくは [日本|にほん]へ りょこうに [行|い]きました。わたしの かぞくは [４人|よにん]です。[父|ちち]、[母|はは]、いもうと、と わたしです。りょこうの [前|まえ]に、[毎日|まいにち] [日本語|にほんご]を べんきょうしました。だから、すこし [日本語|にほんご]が できます。",
+          "ひこうきに のっている [時間|じかん]が とても [長|なが]かったですが、たのしかったです。[日本|にほん]に [行|い]くので、わくわくしました。",
+          "[日本|にほん]では ふじ[山|さん]に のぼりました。[東京|とうきょう]の はらじゅくと しぶやに [行|い]きました。ぎんざで いもうとが かい[物|もの]を しました。"
+        ],
+        "vietnamese": [
+          "Năm ngoái, gia đình tôi đã đi du lịch Nhật Bản. Gia đình tôi có 4 người: bố, mẹ, em gái và tôi. Trước chuyến đi, ngày nào tôi cũng học tiếng Nhật. Vì vậy, tôi có thể nói được một chút tiếng Nhật.",
+          "Thời gian ngồi trên máy bay rất dài nhưng rất vui. Vì sắp được đến Nhật Bản nên tôi thấy vô cùng hào hứng.",
+          "Ở Nhật Bản, chúng tôi đã leo núi Phú Sĩ. Chúng tôi cũng đến Harajuku và Shibuya ở Tokyo. Ở Ginza, em gái tôi đã đi mua sắm."
+        ]
+      },
+      {
+        "questionNumbers": [7, 8],
+        "title": "Bài 13: Leo núi (Mountain)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "あしたは、[友|とも]だちと いっしょに [山|やま]に のぼります。あさ ８[時|じ]に ちかくの えきで [友|とも]だちに あいます。[電車|でんしゃ]で ３０[分|ぷん]の ところに [山|やま]の のぼり[口|ぐち]が あります。[山|やま]の [上|うえ]まで、１[時間|じかん]ほど かかるそうです。",
+          "[友|とも]だちと [電話|でんわ]で [話|はな]して、おべんとうを もって いく ことに しました。わたしは、コンビニで サンドイッチを かって もって いく ことに します。[友|とも]だちは、じぶんで おにぎりを つくります。[山|やま]の [上|うえ]は、すこし さむいので、うわぎを もって いきます。ぼうしも かぶった ほうが いいと [友|とも]だちが [言|い]いました。おちゃか、[水|みず]を もって [行|い]きます。[山|やま]の [上|うえ]は とても きれいだそうです。じぶんの [国|くに]では、[山|やま]に のぼった ことが ないので、とても たのしみに しています。"
+        ],
+        "vietnamese": [
+          "Ngày mai tôi sẽ đi leo núi cùng với bạn. 8 giờ sáng tôi sẽ gặp bạn ở nhà ga gần nhà. Lối lên núi nằm ở nơi cách đó 30 phút đi tàu điện. Nghe nói leo lên đến đỉnh núi mất khoảng 1 tiếng.",
+          "Sau khi nói chuyện điện thoại với bạn, chúng tôi quyết định sẽ mang theo cơm hộp. Tôi quyết định mua bánh mì sandwich ở cửa hàng tiện lợi mang đi. Còn bạn tôi sẽ tự làm cơm nắm. Vì trên đỉnh núi hơi lạnh nên tôi sẽ mang theo áo khoác. Bạn tôi nói rằng cũng nên đội thêm mũ. Tôi sẽ mang theo trà hoặc nước. Nghe nói trên đỉnh núi rất đẹp. Ở đất nước mình tôi chưa từng leo núi bao giờ nên đang rất háo hức."
+        ]
+      },
+      {
+        "questionNumbers": [9, 10, 11],
+        "title": "Bài 14: Làm bánh cupcake (Cupcakes)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "[今日|きょう]は、[友|とも]だちと カップケーキを つくります。[学校|がっこう]の クラスの みんなに あげるので、たくさん つくります。クラスには、１２[人|にん]の [友|とも]だちが います。",
+          "クラスの ８[人|にん]は チョコレートカップケーキが ほしいと [言|い]いました。あとは バニラカップケーキが [食|た]べたいそうです。",
+          "わたしは、たまごと ベーキングパウダーを かいます。[友|とも]だちが バターと こむぎこを かいます。",
+          "３[時|じ]に [友|とも]だちが くるので、[今|いま]から かいに [行|い]きます。ちかくの スーパーで ちょうど セールを しているので、たくさん かいます。",
+          "おいしい カップケーキを つくりたいです。"
+        ],
+        "vietnamese": [
+          "Hôm nay tôi sẽ làm bánh cupcake cùng với bạn. Vì sẽ tặng cho mọi người trong lớp ở trường nên chúng tôi sẽ làm rất nhiều. Trong lớp có 12 người bạn.",
+          "8 người trong lớp nói rằng muốn ăn bánh cupcake sô-cô-la. Những người còn lại nghe nói muốn ăn bánh cupcake vani.",
+          "Tôi sẽ mua trứng và bột nở. Bạn tôi sẽ mua bơ và bột mì.",
+          "Vì 3 giờ bạn tôi sẽ tới nên bây giờ tôi sẽ đi mua nguyên liệu. Siêu thị gần nhà đúng lúc đang giảm giá nên tôi sẽ mua nhiều.",
+          "Tôi muốn làm ra những chiếc bánh cupcake thật ngon."
+        ]
+      },
+      {
+        "questionNumbers": [12, 13],
+        "title": "Bài 15: Căn hộ của tôi (My Apartment)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "わたしの アパートは とても べんりな ところに あります。まちの [中|なか]ですが しずかです。となりに [小|ちい]さい こうえんが あります。みちの むこうには パンやさんが あります。ちかくに ぎんこうと スーパーが あります。",
+          "[毎|まい]あさ、アパートから [大学|だいがく]に [行|い]きます。[車|くるま]で 5[分|ふん] かかります。[今日|きょう]は、[学校|がっこう]から かえったら パンやさんに [行|い]きたいです。その パンやさんは いつも おいしい アンパンを つくっています。[食|しょく]パンも とても おいしいです。",
+          "ゆうがた、こうえんで [友|とも]だちと あいます。いっしょに パンやさんに [行|い]って、アンパンを 2つ かいます。"
+        ],
+        "vietnamese": [
+          "Căn hộ của tôi nằm ở một nơi rất tiện lợi. Tuy ở trong thành phố nhưng rất yên tĩnh. Bên cạnh có một công viên nhỏ. Phía bên kia đường có tiệm bánh mì. Gần đó có ngân hàng và siêu thị.",
+          "Mỗi sáng tôi đi từ căn hộ đến trường đại học. Đi bằng ô tô mất 5 phút. Hôm nay sau khi đi học về, tôi muốn ghé tiệm bánh mì. Tiệm bánh mì đó lúc nào cũng làm bánh mì nhân đậu đỏ (anpan) rất ngon. Bánh mì gối cũng rất ngon nữa.",
+          "Buổi chiều tối, tôi sẽ gặp bạn ở công viên. Chúng tôi sẽ cùng đến tiệm bánh mì và mua 2 chiếc bánh mì nhân đậu đỏ."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "tjp-reading-03-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "けさ、どこが いたかったですか？",
+        "options": [
+          "おなか",
+          "あたま",
+          "め",
+          "あし"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あたま",
+        "vietnamese": "Sáng nay bạn bị đau ở đâu? — Đau đầu.",
+        "grammarPoint": "Đọc hiểu đoạn văn vừa — chi tiết mở đầu",
+        "explanation": "Ngay câu đầu tiên đoạn văn nêu rõ 「けさ、あたまが いたかったので くすりを のみました」 (Sáng nay vì bị đau đầu nên tôi đã uống thuốc)."
+      },
+      {
+        "id": "tjp-reading-03-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "くすりは、[一日|いちにち]で [何|なん]かい のんでも いいですか？",
+        "options": [
+          "いっかい だけ",
+          "[二|に]かい",
+          "[三|さん]かい",
+          "[五|ご]かい"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[三|さん]かい",
+        "vietnamese": "Thuốc này một ngày có thể uống mấy lần? — Ba lần.",
+        "grammarPoint": "Cấu trúc 〜てもいい (được phép làm gì)",
+        "explanation": "Đoạn 2 viết 「その くすりは 一日に 三かいまで のんでも いいと かいて ありました」 (Trên thuốc ghi một ngày có thể uống tối đa 3 lần)."
+      },
+      {
+        "id": "tjp-reading-03-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "いぬは、どの くらいの [大|おお]きさですか？",
+        "options": [
+          "ねこより [大|おお]きい",
+          "ねこくらいの [大|おお]きさ",
+          "とても [大|おお]きい",
+          "とても [小|ちい]さい"
+        ],
+        "correctOption": 2,
+        "fullSentence": "ねこくらいの [大|おお]きさ",
+        "vietnamese": "Chú chó to cỡ nào? — To cỡ một con mèo.",
+        "grammarPoint": "Trợ từ ぐらい／くらい (khoảng, cỡ)",
+        "explanation": "Đoạn 1 nêu rõ 「ねこぐらいの 大きさで、とても かわいいです」 (To cỡ một con mèo và rất dễ thương)."
+      },
+      {
+        "id": "tjp-reading-03-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "ポチは、ねこが すきですか？",
+        "options": [
+          "すこし すき。",
+          "わからない",
+          "あまり すきでは ありません",
+          "[大|だい]すき"
+        ],
+        "correctOption": 3,
+        "fullSentence": "あまり すきでは ありません",
+        "vietnamese": "Pochi có thích mèo không? — Không thích lắm.",
+        "grammarPoint": "Suy luận từ hành động trong bài đọc",
+        "explanation": "Trong bài, Pochi đã chạy đuổi theo con mèo rất xa khiến mèo phải trèo lên cây rồi đứng dưới gốc cây sủa gâu gâu, cho thấy Pochi không thích mèo."
+      },
+      {
+        "id": "tjp-reading-03-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "なん[人|にん] [日本|にほん]に [行|い]きましたか？",
+        "options": [
+          "ひとりだけ",
+          "わたしと りょうしん",
+          "かぞく ぜんいん",
+          "５[人|にん]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "かぞく ぜんいん",
+        "vietnamese": "Có bao nhiêu người đã đi Nhật Bản? — Toàn bộ gia đình.",
+        "grammarPoint": "Đọc hiểu thông tin số lượng",
+        "explanation": "Đoạn 1 viết 「わたしの かぞくは 日本へ りょこうに 行きました。わたしの かぞくは ４人です」 — cả gia đình 4 người (かぞく ぜんいん) đều đã đi Nhật Bản."
+      },
+      {
+        "id": "tjp-reading-03-q06",
+        "number": 6,
+        "type": "reading",
+        "prompt": "ぎんざで いもうとは なにを しましたか？",
+        "options": [
+          "ひこうきに のりました。",
+          "[日本語|にほんご]の べんきょうを しました。",
+          "わくわくしました。",
+          "かい[物|もの]を しました。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "かい[物|もの]を しました。",
+        "vietnamese": "Ở Ginza em gái đã làm gì? — Đã đi mua sắm.",
+        "grammarPoint": "Đọc hiểu chi tiết địa điểm và hành động",
+        "explanation": "Câu cuối của bài viết rõ 「ぎんざで いもうとが かい物を しました」 (Ở Ginza, em gái đã đi mua sắm)."
+      },
+      {
+        "id": "tjp-reading-03-q07",
+        "number": 7,
+        "type": "reading",
+        "prompt": "あしたは、[何|なに]を もって いきますか？",
+        "options": [
+          "べんとう",
+          "サンドイッチと [水|みず]か おちゃ",
+          "うわぎと ぼうし",
+          "A から C まで ぜんぶ"
+        ],
+        "correctOption": 4,
+        "fullSentence": "A から C まで ぜんぶ",
+        "vietnamese": "Ngày mai tác giả sẽ mang theo những gì? — Tất cả từ A đến C.",
+        "grammarPoint": "Tổng hợp nhiều chi tiết trong đoạn văn",
+        "explanation": "Đoạn 2 liệt kê đầy đủ: cơm hộp/sandwich (おべんとう・サンドイッチ), trà hoặc nước (おちゃか、水), áo khoác (うわぎ) và mũ (ぼうし). Vì vậy đáp án đúng là tất cả các phương án trên."
+      },
+      {
+        "id": "tjp-reading-03-q08",
+        "number": 8,
+        "type": "reading",
+        "prompt": "[山|やま]の [上|うえ]は…",
+        "options": [
+          "すこし さむい",
+          "すこし あつい",
+          "[高|たか]い",
+          "ちかい"
+        ],
+        "correctOption": 1,
+        "fullSentence": "すこし さむい",
+        "vietnamese": "Trên đỉnh núi thì... — Hơi lạnh.",
+        "grammarPoint": "Đọc hiểu tính từ miêu tả",
+        "explanation": "Đoạn 2 nêu rõ 「山の 上は、すこし さむいので、うわぎを もって いきます」 (Vì trên đỉnh núi hơi lạnh nên tôi sẽ mang áo khoác)."
+      },
+      {
+        "id": "tjp-reading-03-q09",
+        "number": 9,
+        "type": "reading",
+        "prompt": "[今日|きょう]は、[今|いま]から [何|なに]を しますか？",
+        "options": [
+          "カップケーキを つくる",
+          "[友達|ともだち]と あそぶ",
+          "プレゼントを つくる",
+          "たまごを わる"
+        ],
+        "correctOption": 1,
+        "fullSentence": "カップケーキを つくる",
+        "vietnamese": "Hôm nay, từ bây giờ tác giả sẽ làm gì? — Làm bánh cupcake.",
+        "grammarPoint": "Ý chính đoạn văn",
+        "explanation": "Ngay câu mở đầu bài đọc viết 「今日は、友だちと カップケーキを つくります」 (Hôm nay tôi sẽ làm bánh cupcake cùng bạn)."
+      },
+      {
+        "id": "tjp-reading-03-q10",
+        "number": 10,
+        "type": "reading",
+        "prompt": "[友|とも]だちは [何|なに]を かいますか？",
+        "options": [
+          "バター",
+          "こむぎこ",
+          "バターと こむぎこ",
+          "チョコレート"
+        ],
+        "correctOption": 3,
+        "fullSentence": "バターと こむぎこ",
+        "vietnamese": "Người bạn sẽ mua gì? — Bơ và bột mì.",
+        "grammarPoint": "Phân biệt chủ thể hành động",
+        "explanation": "Đoạn 3 phân chia rõ: tác giả mua trứng và bột nở, còn 「友だちが バターと こむぎこを かいます」 (Bạn tôi mua bơ và bột mì)."
+      },
+      {
+        "id": "tjp-reading-03-q11",
+        "number": 11,
+        "type": "reading",
+        "prompt": "バニラが ほしいのは [何人|なんにん]ですか？",
+        "options": [
+          "１２[人|にん]",
+          "８[人|にん]",
+          "[４人|よにん]",
+          "[１人|ひとり]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[４人|よにん]",
+        "vietnamese": "Có bao nhiêu người muốn ăn vị vani? — 4 người.",
+        "grammarPoint": "Đọc hiểu tính toán đơn giản",
+        "explanation": "Lớp có 12 người bạn (１２人の 友だち), trong đó 8 người muốn bánh sô-cô-la (８人は チョコレートカップケーキ), số còn lại muốn vị vani là 12 − 8 = 4 người (４人)."
+      },
+      {
+        "id": "tjp-reading-03-q12",
+        "number": 12,
+        "type": "reading",
+        "prompt": "アパートから ちかいのは、[何|なん]でしょう？",
+        "options": [
+          "こうえん",
+          "ぎんこう",
+          "パンや",
+          "A, B, C ぜんぶ"
+        ],
+        "correctOption": 4,
+        "fullSentence": "A, B, C ぜんぶ",
+        "vietnamese": "Gần căn hộ có những nơi nào? — Tất cả A, B, C.",
+        "grammarPoint": "Tổng hợp thông tin vị trí",
+        "explanation": "Đoạn 1 cho biết cạnh căn hộ có công viên (こうえん), bên kia đường có tiệm bánh mì (パンやさん), gần đó có ngân hàng (ぎんこう) và siêu thị. Cả ba địa điểm đều gần căn hộ."
+      },
+      {
+        "id": "tjp-reading-03-q13",
+        "number": 13,
+        "type": "reading",
+        "prompt": "[今日|きょう]は [何|なに]を かいますか？",
+        "options": [
+          "アンパン",
+          "[食|しょく]パン",
+          "さかな",
+          "たこやき"
+        ],
+        "correctOption": 1,
+        "fullSentence": "アンパン",
+        "vietnamese": "Hôm nay tác giả sẽ mua gì? — Bánh mì nhân đậu đỏ (anpan).",
+        "grammarPoint": "Đọc hiểu chi tiết kế hoạch",
+        "explanation": "Câu cuối bài viết 「いっしょに パンやさんに 行って、アンパンを 2つ かいます」 (Sẽ cùng đến tiệm bánh mì và mua 2 chiếc bánh anpan)."
+      }
+    ]
+  },
+  {
+    "id": "tjp-reading-04",
+    "skill": "reading",
+    "sourceId": "thejapanesepage",
+    "exerciseNumber": 4,
+    "title": "Bộ 04",
+    "sourceTitle": "The Japanese Page — Tìm kiếm thông tin (#16–#19)",
+    "sourceUrl": "https://thejapanesepage.com/jlpt-n5-reading/",
+    "passages": [
+      {
+        "questionNumbers": [1, 2],
+        "title": "Bài 16: Công thức bánh cupcake (Cupcake)",
+        "instruction": "Xem công thức dưới đây và trả lời các câu hỏi:",
+        "paragraphs": [
+          "カップケーキの レシピ（５[人|にん]ぶん）"
+        ],
+        "vietnamese": [
+          "Công thức làm bánh cupcake (phần cho 5 người — xem bảng nguyên liệu trong hình)."
+        ],
+        "imageUrls": [
+          "https://media.thejapanesepage.com/wp-content/uploads/2021/07/cupcake.png"
+        ]
+      },
+      {
+        "questionNumbers": [3, 4],
+        "title": "Bài 17: Khuyến mãi tuần này 2 (This Week's Sale 2)",
+        "instruction": "Xem tờ rơi khuyến mãi dưới đây và trả lời các câu hỏi:",
+        "paragraphs": [
+          "こんしゅうの セール（This Week's Sale）"
+        ],
+        "vietnamese": [
+          "Chương trình khuyến mãi tuần này (xem chi tiết giá bán theo từng ngày trong hình)."
+        ],
+        "imageUrls": [
+          "https://media.thejapanesepage.com/wp-content/uploads/2021/07/sale.png"
+        ]
+      },
+      {
+        "questionNumbers": [5, 6],
+        "title": "Bài 18: Chuyến dã ngoại của trường (School Outing)",
+        "instruction": "Đọc thông báo và xem hình dưới đây rồi trả lời các câu hỏi:",
+        "paragraphs": [
+          "[今月|こんげつ]は、３０[日|にち]（[火|か]よう[日|び]）に [学校|がっこう]の りょこうが あります。クラスの みんなで [海|うみ]に [行|い]きます。きて ください。",
+          "おべんとうを わすれないで ください。",
+          "１５[日|にち]までに [先生|せんせい]に おしえて ください。",
+          "お[金|かね]を もって きても いいですが、なくさないで ください。",
+          "たのしい [一日|いちにち]に しましょう。"
+        ],
+        "vietnamese": [
+          "Tháng này, vào ngày 30 (thứ Ba) trường sẽ có chuyến đi dã ngoại. Cả lớp sẽ cùng nhau đi biển. Các em hãy tham gia nhé.",
+          "Đừng quên mang theo hộp cơm trưa.",
+          "Hãy báo cho giáo viên biết chậm nhất vào ngày 15.",
+          "Các em có thể mang theo tiền, nhưng đừng làm mất nhé.",
+          "Hãy cùng nhau có một ngày thật vui vẻ."
+        ],
+        "imageUrls": [
+          "https://media.thejapanesepage.com/wp-content/uploads/2021/07/outing.png"
+        ]
+      },
+      {
+        "questionNumbers": [7, 8],
+        "title": "Bài 19: Dự báo thời tiết (Weather Forecast)",
+        "instruction": "Đọc bản tin dự báo thời tiết và xem hình dưới đây rồi trả lời các câu hỏi:",
+        "paragraphs": [
+          "[天気|てんき]よほう",
+          "おはよう ございます。[今日|きょう]の [天気|てんき]です。",
+          "[今日|きょう]は、あさは はれるでしょう。",
+          "ゆうがたは、くもりでしょう。",
+          "[今日|きょう]は、２０どまで あがるでしょう。よるは、９[時|じ]から [雨|あめ]が ふり はじめるので、よる おそく かえる [人|ひと]は、かさを もって [出|で]かけて ください。"
+        ],
+        "vietnamese": [
+          "Dự báo thời tiết",
+          "Chào buổi sáng. Sau đây là thời tiết hôm nay.",
+          "Hôm nay buổi sáng trời sẽ nắng.",
+          "Buổi chiều tối trời sẽ nhiều mây.",
+          "Hôm nay nhiệt độ sẽ tăng lên đến 20 độ. Buổi tối từ 9 giờ trời sẽ bắt đầu mưa, nên những ai về nhà muộn vào buổi tối hãy mang theo ô khi ra ngoài."
+        ],
+        "imageUrls": [
+          "https://media.thejapanesepage.com/wp-content/uploads/2021/07/weather.png"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "tjp-reading-04-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "こむぎこと バターは、あわせて [何|なん]グラムに なりますか？",
+        "options": [
+          "１００グラム",
+          "５０グラム",
+          "１５０グラム",
+          "１０００グラム"
+        ],
+        "correctOption": 3,
+        "fullSentence": "１５０グラム",
+        "vietnamese": "Bột mì và bơ cộng lại thành bao nhiêu gam? — 150 gam.",
+        "grammarPoint": "Tìm kiếm thông tin — cộng khối lượng nguyên liệu",
+        "explanation": "Theo hình công thức bánh cupcake: bột mì (こむぎこ) là 100g và bơ (バター) là 50g. Tổng cộng là 100 + 50 = 150 gam (１５０グラム)."
+      },
+      {
+        "id": "tjp-reading-04-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "２０[人|にん]ぶんの カップケーキを つくるとき、たまごは、いくつに なりますか？",
+        "options": [
+          "4",
+          "3",
+          "2",
+          "1"
+        ],
+        "correctOption": 1,
+        "fullSentence": "4",
+        "vietnamese": "Khi làm bánh cupcake cho 20 người thì cần bao nhiêu quả trứng? — 4 quả.",
+        "grammarPoint": "Tìm kiếm thông tin — quy đổi tỉ lệ",
+        "explanation": "Công thức cho 5 người (５人ぶん) cần 1 quả trứng (たまご １こ). Để làm cho 20 người (gấp 4 lần), cần 1 × 4 = 4 quả trứng."
+      },
+      {
+        "id": "tjp-reading-04-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "チョコレートを かうなら、[何|なん]よう[日|び]が いいですか？",
+        "options": [
+          "[月曜日|げつようび]",
+          "[火曜日|かようび]",
+          "[水曜日|すいようび]",
+          "[日曜日|にちようび]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[水曜日|すいようび]",
+        "vietnamese": "Nếu mua sô-cô-la thì nên đi vào thứ mấy? — Thứ Tư.",
+        "grammarPoint": "Tìm kiếm thông tin — lịch khuyến mãi",
+        "explanation": "Theo bảng khuyến mãi trong hình, sô-cô-la (チョコレート) có chương trình ưu đãi vào thứ Tư (水曜日)."
+      },
+      {
+        "id": "tjp-reading-04-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "[月|げつ]よう[日|び]に、ミカン １０こは いくらに なりますか？",
+        "options": [
+          "７３０[円|えん]",
+          "１００[円|えん]",
+          "２７０[円|えん]",
+          "７２０[円|えん]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "２７０[円|えん]",
+        "vietnamese": "Vào thứ Hai, mua 10 quả quýt hết bao nhiêu tiền? — 270 yên.",
+        "grammarPoint": "Tìm kiếm thông tin — giá ưu đãi theo số lượng",
+        "explanation": "Theo tờ rơi khuyến mãi ngày thứ Hai (月よう日), quýt (ミカン) mua lẻ 1 quả giá 30 yên nhưng mua 10 quả được giảm giá chỉ còn 270 yên (２７０円)."
+      },
+      {
+        "id": "tjp-reading-04-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "お[金|かね]を もって きても いいですか？",
+        "options": [
+          "だめです。",
+          "もって きても いいです。",
+          "たくさん もって きて ください。",
+          "１００[円|えん]だけ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "もって きても いいです。",
+        "vietnamese": "Có được mang theo tiền không? — Có thể mang theo.",
+        "grammarPoint": "Cấu trúc 〜てもいいです (được phép làm gì)",
+        "explanation": "Thông báo ghi rõ 「お金を もって きても いいですが、なくさないで ください」 (Có thể mang tiền theo nhưng đừng làm mất)."
+      },
+      {
+        "id": "tjp-reading-04-q06",
+        "number": 6,
+        "type": "reading",
+        "prompt": "どこへ [行|い]きますか？",
+        "options": [
+          "[学校|がっこう]",
+          "[海|うみ]",
+          "[先生|せんせい]の [家|いえ]",
+          "[山|やま]"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[海|うみ]",
+        "vietnamese": "Chuyến đi sẽ đến đâu? — Biển.",
+        "grammarPoint": "Tìm kiếm thông tin địa điểm",
+        "explanation": "Thông báo nêu rõ 「クラスの みんなで 海に 行きます」 (Cả lớp sẽ cùng nhau đi biển)."
+      },
+      {
+        "id": "tjp-reading-04-q07",
+        "number": 7,
+        "type": "reading",
+        "prompt": "[今日|きょう]の [天気|てんき]は、どうですか？",
+        "options": [
+          "ゆき",
+          "はれ そして [雨|あめ]",
+          "くもり",
+          "くもり そして ゆき"
+        ],
+        "correctOption": 2,
+        "fullSentence": "はれ そして [雨|あめ]",
+        "vietnamese": "Thời tiết hôm nay như thế nào? — Nắng và sau đó có mưa.",
+        "grammarPoint": "Đọc hiểu diễn biến thời tiết",
+        "explanation": "Bản tin cho biết buổi sáng trời nắng (あさは はれるでしょう), chiều tối nhiều mây và tối từ 9 giờ bắt đầu mưa (９時から 雨が ふり はじめる)."
+      },
+      {
+        "id": "tjp-reading-04-q08",
+        "number": 8,
+        "type": "reading",
+        "prompt": "よる おそく なる [人|ひと]は、なにを もって いった ほうが いいですか？",
+        "options": [
+          "カバン",
+          "[長|なが]ぐつ",
+          "かさ",
+          "けいたいでんわ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "かさ",
+        "vietnamese": "Người về nhà muộn buổi tối nên mang theo thứ gì? — Ô (dù).",
+        "grammarPoint": "Cấu trúc 〜ので (vì... nên...) & 〜たほうがいい (nên làm gì)",
+        "explanation": "Bản tin khuyên 「よる おそく かえる 人は、かさを もって 出かけて ください」 (Vì tối có mưa nên người về muộn hãy mang theo ô)."
+      }
+    ]
+  }
+]
