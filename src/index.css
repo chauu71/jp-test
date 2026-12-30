@@ -383,18 +383,29 @@ button:focus-visible {
 }
 
 .source-group-header {
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 6px;
-  padding: 6px 10px;
+  padding: 7px 10px;
   margin-bottom: 6px;
   border-radius: var(--radius-sm);
   background: rgba(14, 116, 201, 0.08);
   border: 1px solid var(--border-light);
-  font-size: 0.75rem;
+  font-size: 0.76rem;
   font-weight: 700;
   color: var(--accent);
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.source-group-header:hover {
+  background: rgba(14, 116, 201, 0.14);
+  border-color: var(--accent-border);
+}
+
+.source-group-header.is-collapsed {
+  margin-bottom: 0;
 }
 
 .source-group-title {

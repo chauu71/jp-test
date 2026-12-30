@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Bookmark, Globe, X } from 'lucide-react';
+import { Bookmark, ChevronDown, ChevronRight, Globe, X } from 'lucide-react';
 import { ALL_LESSONS, LESSONS_BY_SKILL, SKILLS, SKILL_MAP, SOURCES } from '../../data/registry';
 import type { Lesson, SkillId, SourceDefinition, SourceId } from '../../types';
 import { SkillIcon } from '../shared/SkillIcon';
@@ -35,10 +35,15 @@ export const Sidebar: React.FC<SidebarProps> = ({
   onClose,
 }) => {
   const [sourceFilter, setSourceFilter] = useState<SourceId | 'all'>('all');
+  const [collapsedSources, setCollapsedSources] = useState<Partial<Record<SourceId, boolean>>>({});
 
   useEffect(() => {
     setSourceFilter('all');
   }, [activeSkill]);
+
+  const toggleSourceGroup = (sourceId: SourceId) => {
+    setCollapsedSources((prev) => ({ ...prev, [sourceId]: !prev[sourceId] }));
+  };
 
   const skillMeta = SKILL_MAP[activeSkill];
   const skillLessons = LESSONS_BY_SKILL[activeSkill];
@@ -194,60 +199,74 @@ export const Sidebar: React.FC<SidebarProps> = ({
             </div>
           ) : (
             <div className="source-groups">
-              {visibleGroups.map(({ source, lessons }) => (
-                <div key={source.id} className="source-group">
-                  <div className="source-group-header">
-                    <span className="source-group-title">
-                      <Globe size={12} />
-                      <span>{source.label}</span>
-                    </span>
-                    <span className="source-group-count">{lessons.length} bộ</span>
+              {visibleGroups.map(({ source, lessons }) => {
+                const isCollapsed = Boolean(collapsedSources[source.id]);
+                return (
+                  <div key={source.id} className="source-group">
+                    <button
+                      id={`source-group-toggle-${source.id}`}
+                      type="button"
+                      className={`source-group-header ${isCollapsed ? 'is-collapsed' : ''}`}
+                      onClick={() => toggleSourceGroup(source.id)}
+                      aria-expanded={!isCollapsed}
+                    >
+                      <span className="source-group-title">
+                        {isCollapsed ? <ChevronRight size={14} /> : <ChevronDown size={14} />}
+                        <Globe size={12} />
+                        <span>{source.label}</span>
+                      </span>
+                      <span className="source-group-count">{lessons.length} bộ</span>
+                    </button>
+
+                    {!isCollapsed && (
+                      <div className="lesson-list">
+                        {lessons.map((lesson) => {
+                          const answeredCount = lesson.questions.filter(
+                            (q) => typeof answers[q.id] === 'number'
+                          ).length;
+                          const correctCount = lesson.questions.filter(
+                            (q) => answers[q.id] === q.correctOption
+                          ).length;
+
+                          const isAllDone = answeredCount === lesson.questions.length;
+                          const isPerfect = isAllDone && correctCount === lesson.questions.length;
+                          const isActive = !isReviewOpen && activeLessonId === lesson.id;
+
+                          return (
+                            <button
+                              key={lesson.id}
+                              id={`nav-${lesson.id}`}
+                              type="button"
+                              className={`lesson-item ${isActive ? 'is-active' : ''}`}
+                              onClick={() => {
+                                onSelectLesson(lesson.id);
+                                onClose();
+                              }}
+                            >
+                              <span className="lesson-item-left">
+                                <span
+                                  className={`lesson-dot ${
+                                    isAllDone ? 'is-done' : answeredCount > 0 ? 'is-partial' : ''
+                                  }`}
+                                />
+                                <span>{lesson.title}</span>
+                              </span>
+
+                              {answeredCount > 0 && (
+                                <span
+                                  className={`lesson-score-pill ${isPerfect ? 'is-perfect' : ''}`}
+                                >
+                                  {correctCount}/{lesson.questions.length}
+                                </span>
+                              )}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )}
                   </div>
-
-                  <div className="lesson-list">
-                    {lessons.map((lesson) => {
-                      const answeredCount = lesson.questions.filter(
-                        (q) => typeof answers[q.id] === 'number'
-                      ).length;
-                      const correctCount = lesson.questions.filter(
-                        (q) => answers[q.id] === q.correctOption
-                      ).length;
-
-                      const isAllDone = answeredCount === lesson.questions.length;
-                      const isPerfect = isAllDone && correctCount === lesson.questions.length;
-                      const isActive = !isReviewOpen && activeLessonId === lesson.id;
-
-                      return (
-                        <button
-                          key={lesson.id}
-                          id={`nav-${lesson.id}`}
-                          type="button"
-                          className={`lesson-item ${isActive ? 'is-active' : ''}`}
-                          onClick={() => {
-                            onSelectLesson(lesson.id);
-                            onClose();
-                          }}
-                        >
-                          <span className="lesson-item-left">
-                            <span
-                              className={`lesson-dot ${
-                                isAllDone ? 'is-done' : answeredCount > 0 ? 'is-partial' : ''
-                              }`}
-                            />
-                            <span>{lesson.title}</span>
-                          </span>
-
-                          {answeredCount > 0 && (
-                            <span className={`lesson-score-pill ${isPerfect ? 'is-perfect' : ''}`}>
-                              {correctCount}/{lesson.questions.length}
-                            </span>
-                          )}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           )}
         </nav>
