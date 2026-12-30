@@ -1,8 +1,9 @@
 import React, { useMemo, useState } from 'react';
-import { Bookmark, CheckCircle2, Eye, EyeOff, ListOrdered, Shuffle } from 'lucide-react';
+import { Bookmark, CheckCircle2, Eye, EyeOff, Focus, ListOrdered, Shuffle } from 'lucide-react';
 import { LESSONS_BY_SKILL, QUESTION_LOOKUP, SKILLS, SKILL_MAP, SOURCE_MAP } from '../../data/registry';
 import type { Lesson, ReadingPassage, SkillId } from '../../types';
 import { shuffleArray } from '../../utils/shuffle';
+import { FocusNavigator, type FocusDotItem } from '../shared/FocusNavigator';
 import { QuestionCard } from '../shared/QuestionCard';
 
 type ReviewStatusFilter = 'all' | 'wrong' | 'bookmarked';
@@ -12,10 +13,12 @@ interface ReviewViewProps {
   bookmarkedIds: string[];
   answers: Record<string, number>;
   showFurigana: boolean;
+  focusMode: boolean;
   openAnswers: Record<string, boolean>;
   onSelectOption: (questionId: string, optionNumber: number) => void;
   onToggleAnswer: (questionId: string) => void;
   onToggleAllVisibleAnswers: (visibleIds: string[]) => void;
+  onToggleFocusMode: () => void;
   onToggleBookmark: (questionId: string) => void;
   onMarkMastered: (questionId: string) => void;
 }
@@ -35,16 +38,19 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
   bookmarkedIds,
   answers,
   showFurigana,
+  focusMode,
   openAnswers,
   onSelectOption,
   onToggleAnswer,
   onToggleAllVisibleAnswers,
+  onToggleFocusMode,
   onToggleBookmark,
   onMarkMastered,
 }) => {
   const [statusFilter, setStatusFilter] = useState<ReviewStatusFilter>('all');
   const [skillFilter, setSkillFilter] = useState<SkillId | 'all'>('all');
   const [shuffledOrder, setShuffledOrder] = useState<string[] | null>(null);
+  const [focusIndex, setFocusIndex] = useState(0);
 
   const wrongSet = useMemo(() => new Set(wrongIds), [wrongIds]);
   const bookmarkedSet = useMemo(() => new Set(bookmarkedIds), [bookmarkedIds]);
@@ -82,18 +88,71 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
     return [...kept, ...extras];
   }, [filteredIds, shuffledOrder]);
 
+  const safeFocusIndex = Math.min(focusIndex, Math.max(0, displayedIds.length - 1));
+
+  const focusDots = useMemo<FocusDotItem[]>(
+    () =>
+      displayedIds.map((id, idx) => {
+        const entry = QUESTION_LOOKUP[id];
+        const picked = answers[id];
+        const status =
+          !entry || typeof picked !== 'number'
+            ? 'unanswered'
+            : picked === entry.question.correctOption
+              ? 'correct'
+              : 'wrong';
+        return {
+          id,
+          label: String(idx + 1),
+          status,
+        };
+      }),
+    [displayedIds, answers]
+  );
+
   const isShuffled = shuffledOrder !== null && filteredIds.length > 1;
 
   const handleShuffle = () => {
     setShuffledOrder(shuffleArray(displayedIds));
+    setFocusIndex(0);
   };
 
   const handleRestoreOrder = () => {
     setShuffledOrder(null);
+    setFocusIndex(0);
   };
 
   const allVisibleOpen =
     displayedIds.length > 0 && displayedIds.every((id) => Boolean(openAnswers[id]));
+
+  const renderReviewCard = (id: string, idx: number) => {
+    const entry = QUESTION_LOOKUP[id];
+    if (!entry) return null;
+    const { lesson, question } = entry;
+    const skillName = SKILL_MAP[lesson.skill].shortLabel;
+    const sourceShort = SOURCE_MAP[lesson.sourceId].shortLabel;
+    const matchedPassage = findMatchingPassage(lesson, question.number);
+    const prefix = isShuffled ? `#${idx + 1} · ` : '';
+
+    return (
+      <QuestionCard
+        key={id}
+        question={question}
+        showFurigana={showFurigana}
+        selectedOption={answers[id]}
+        isBookmarked={bookmarkedSet.has(id)}
+        isWrongInPool={wrongSet.has(id)}
+        isAnswerOpen={Boolean(openAnswers[id])}
+        sourceLabel={`${prefix}${sourceShort} · ${skillName} · ${lesson.title} · Câu ${question.number}`}
+        reviewPassage={matchedPassage}
+        showMasteredButton
+        onSelectOption={onSelectOption}
+        onToggleAnswer={onToggleAnswer}
+        onToggleBookmark={onToggleBookmark}
+        onMarkMastered={onMarkMastered}
+      />
+    );
+  };
 
   return (
     <>
@@ -108,6 +167,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
               onClick={() => {
                 setStatusFilter('all');
                 setShuffledOrder(null);
+                setFocusIndex(0);
               }}
             >
               Tất cả ({allReviewIds.length})
@@ -120,6 +180,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
               onClick={() => {
                 setStatusFilter('wrong');
                 setShuffledOrder(null);
+                setFocusIndex(0);
               }}
             >
               Câu làm sai ({wrongIds.length})
@@ -132,6 +193,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
               onClick={() => {
                 setStatusFilter('bookmarked');
                 setShuffledOrder(null);
+                setFocusIndex(0);
               }}
             >
               Đã đánh dấu ({bookmarkedIds.length})
@@ -140,6 +202,22 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
 
           {displayedIds.length > 0 && (
             <div className="summary-actions">
+              <button
+                id="review-focus-mode-btn"
+                type="button"
+                className={`action-btn ${focusMode ? 'is-active-pill' : ''}`}
+                onClick={onToggleFocusMode}
+                aria-pressed={focusMode}
+                title={
+                  focusMode
+                    ? 'Đang ở chế độ tập trung (1 câu / màn hình) — bấm để xem toàn bộ danh sách'
+                    : 'Bật chế độ tập trung (hiển thị từng câu một)'
+                }
+              >
+                <Focus size={14} />
+                <span>Tập trung</span>
+              </button>
+
               {displayedIds.length > 1 && (
                 <button
                   id="review-shuffle-btn"
@@ -164,14 +242,16 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
                 </button>
               )}
 
-              <button
-                type="button"
-                className="action-btn is-primary"
-                onClick={() => onToggleAllVisibleAnswers(displayedIds)}
-              >
-                {allVisibleOpen ? <EyeOff size={15} /> : <Eye size={15} />}
-                <span>{allVisibleOpen ? 'Ẩn tất cả đáp án' : 'Hiện tất cả đáp án'}</span>
-              </button>
+              {!focusMode && (
+                <button
+                  type="button"
+                  className="action-btn is-primary"
+                  onClick={() => onToggleAllVisibleAnswers(displayedIds)}
+                >
+                  {allVisibleOpen ? <EyeOff size={15} /> : <Eye size={15} />}
+                  <span>{allVisibleOpen ? 'Ẩn tất cả đáp án' : 'Hiện tất cả đáp án'}</span>
+                </button>
+              )}
             </div>
           )}
         </div>
@@ -186,6 +266,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
               onClick={() => {
                 setSkillFilter('all');
                 setShuffledOrder(null);
+                setFocusIndex(0);
               }}
             >
               Mọi kỹ năng
@@ -200,6 +281,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
                 onClick={() => {
                   setSkillFilter(skill.id);
                   setShuffledOrder(null);
+                  setFocusIndex(0);
                 }}
               >
                 {skill.shortLabel}
@@ -218,40 +300,24 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
           )}
           <h2>Chưa có câu nào cần ôn</h2>
           <p>
-            Khi bạn chọn nhầm câu nào trong các bài luyện tập hoặc bấm nút &ldquo;Đánh dấu&rdquo;,
+            Khi bạn chọn nhầm câu nào trong các bộ luyện tập hoặc bấm nút &ldquo;Đánh dấu&rdquo;,
             câu đó sẽ tự động xuất hiện ở đây để bạn ôn lại.
           </p>
         </div>
+      ) : focusMode ? (
+        <FocusNavigator
+          currentIndex={safeFocusIndex}
+          total={displayedIds.length}
+          dots={focusDots}
+          onSelectIndex={setFocusIndex}
+          onPrev={() => setFocusIndex((i) => Math.max(0, i - 1))}
+          onNext={() => setFocusIndex((i) => Math.min(displayedIds.length - 1, i + 1))}
+        >
+          {renderReviewCard(displayedIds[safeFocusIndex], safeFocusIndex)}
+        </FocusNavigator>
       ) : (
         <div className="question-list">
-          {displayedIds.map((id, idx) => {
-            const entry = QUESTION_LOOKUP[id];
-            if (!entry) return null;
-            const { lesson, question } = entry;
-            const skillName = SKILL_MAP[lesson.skill].shortLabel;
-            const sourceShort = SOURCE_MAP[lesson.sourceId].shortLabel;
-            const matchedPassage = findMatchingPassage(lesson, question.number);
-            const prefix = isShuffled ? `#${idx + 1} · ` : '';
-
-            return (
-              <QuestionCard
-                key={id}
-                question={question}
-                showFurigana={showFurigana}
-                selectedOption={answers[id]}
-                isBookmarked={bookmarkedSet.has(id)}
-                isWrongInPool={wrongSet.has(id)}
-                isAnswerOpen={Boolean(openAnswers[id])}
-                sourceLabel={`${prefix}${sourceShort} · ${skillName} · ${lesson.title} · Câu ${question.number}`}
-                reviewPassage={matchedPassage}
-                showMasteredButton
-                onSelectOption={onSelectOption}
-                onToggleAnswer={onToggleAnswer}
-                onToggleBookmark={onToggleBookmark}
-                onMarkMastered={onMarkMastered}
-              />
-            );
-          })}
+          {displayedIds.map((id, idx) => renderReviewCard(id, idx))}
         </div>
       )}
     </>

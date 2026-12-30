@@ -82,6 +82,10 @@ export function App() {
     setProgress((prev) => ({ ...prev, showFurigana: !prev.showFurigana }));
   };
 
+  const handleToggleFocusMode = () => {
+    setProgress((prev) => ({ ...prev, focusMode: !prev.focusMode }));
+  };
+
   const handleSelectOption = (questionId: string, optionNumber: number) => {
     const lookup = QUESTION_LOOKUP[questionId];
     if (!lookup) return;
@@ -207,10 +211,12 @@ export function App() {
               bookmarkedIds={progress.bookmarkedIds}
               answers={progress.answers}
               showFurigana={progress.showFurigana}
+              focusMode={progress.focusMode}
               openAnswers={openAnswers}
               onSelectOption={handleSelectOption}
               onToggleAnswer={handleToggleAnswer}
               onToggleAllVisibleAnswers={handleToggleAllVisibleReviewAnswers}
+              onToggleFocusMode={handleToggleFocusMode}
               onToggleBookmark={handleToggleBookmark}
               onMarkMastered={handleMarkMastered}
             />
@@ -220,6 +226,7 @@ export function App() {
               lessonIndex={activeLessonIndex}
               totalLessons={activeSkillLessons.length}
               showFurigana={progress.showFurigana}
+              focusMode={progress.focusMode}
               answers={progress.answers}
               bookmarkedSet={bookmarkedSet}
               wrongSet={wrongSet}
@@ -227,6 +234,7 @@ export function App() {
               onSelectOption={handleSelectOption}
               onToggleAnswer={handleToggleAnswer}
               onToggleAllAnswers={handleToggleAllLessonAnswers}
+              onToggleFocusMode={handleToggleFocusMode}
               onToggleBookmark={handleToggleBookmark}
               onResetLesson={handleResetLesson}
               onPrevLesson={handlePrevLesson}

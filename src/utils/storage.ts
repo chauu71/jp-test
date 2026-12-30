@@ -15,6 +15,7 @@ export const DEFAULT_PROGRESS: StudyProgress = {
     grammar: FIRST_GRAMMAR_ID,
   },
   isReviewOpen: false,
+  focusMode: false,
 };
 
 interface LegacyProgressShape {
@@ -26,6 +27,7 @@ interface LegacyProgressShape {
   activeSkill?: SkillId;
   lastLessonBySkill?: Partial<Record<SkillId, string>>;
   isReviewOpen?: boolean;
+  focusMode?: boolean;
 }
 
 export function loadProgress(): StudyProgress {
@@ -65,6 +67,7 @@ export function loadProgress(): StudyProgress {
       activeSkill: validSkill,
       lastLessonBySkill,
       isReviewOpen,
+      focusMode: typeof parsed.focusMode === 'boolean' ? parsed.focusMode : false,
     };
   } catch {
     return DEFAULT_PROGRESS;

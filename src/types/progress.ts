@@ -20,4 +20,6 @@ export interface StudyProgress {
   lastLessonBySkill: Partial<Record<SkillId, string>>;
   /** Whether the user is currently viewing the Review pool */
   isReviewOpen: boolean;
+  /** Whether Focus Mode (1 question per screen) is enabled */
+  focusMode: boolean;
 }
