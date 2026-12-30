@@ -1,7 +1,7 @@
-import React from 'react';
-import { Bookmark, X } from 'lucide-react';
-import { LESSONS_BY_SKILL, SKILLS, SKILL_MAP } from '../../data/registry';
-import type { SkillId } from '../../types';
+import React, { useEffect, useMemo, useState } from 'react';
+import { Bookmark, Globe, X } from 'lucide-react';
+import { ALL_LESSONS, LESSONS_BY_SKILL, SKILLS, SKILL_MAP, SOURCES } from '../../data/registry';
+import type { Lesson, SkillId, SourceDefinition, SourceId } from '../../types';
 import { SkillIcon } from '../shared/SkillIcon';
 
 interface SidebarProps {
@@ -17,6 +17,11 @@ interface SidebarProps {
   onClose: () => void;
 }
 
+interface SourceGroup {
+  source: SourceDefinition;
+  lessons: Lesson[];
+}
+
 export const Sidebar: React.FC<SidebarProps> = ({
   activeSkill,
   activeLessonId,
@@ -29,8 +34,26 @@ export const Sidebar: React.FC<SidebarProps> = ({
   onOpenReview,
   onClose,
 }) => {
+  const [sourceFilter, setSourceFilter] = useState<SourceId | 'all'>('all');
+
+  useEffect(() => {
+    setSourceFilter('all');
+  }, [activeSkill]);
+
   const skillMeta = SKILL_MAP[activeSkill];
   const skillLessons = LESSONS_BY_SKILL[activeSkill];
+
+  const sourceGroups: SourceGroup[] = useMemo(() => {
+    return SOURCES.map((source) => ({
+      source,
+      lessons: skillLessons.filter((l) => l.sourceId === source.id),
+    })).filter((g) => g.lessons.length > 0);
+  }, [skillLessons]);
+
+  const visibleGroups = useMemo(() => {
+    if (sourceFilter === 'all') return sourceGroups;
+    return sourceGroups.filter((g) => g.source.id === sourceFilter);
+  }, [sourceGroups, sourceFilter]);
 
   const totalQuestions = skillLessons.reduce((sum, lesson) => sum + lesson.questions.length, 0);
   const totalAnswered = skillLessons.reduce(
@@ -56,7 +79,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
               </div>
               <div>
                 <div className="brand-name">JLPT N5 Practice</div>
-                <div className="brand-sub">5 kỹ năng · 126 bài luyện thi</div>
+                <div className="brand-sub">5 kỹ năng · {ALL_LESSONS.length} bài luyện thi</div>
               </div>
             </div>
             <button
@@ -137,52 +160,94 @@ export const Sidebar: React.FC<SidebarProps> = ({
             <span className="nav-section-jp">{skillMeta.japaneseLabel}</span>
           </div>
 
+          {sourceGroups.length > 1 && (
+            <div className="source-filter-bar" role="tablist" aria-label="Lọc theo nguồn">
+              <button
+                id="source-filter-all"
+                type="button"
+                role="tab"
+                aria-selected={sourceFilter === 'all'}
+                className={`source-filter-pill ${sourceFilter === 'all' ? 'is-active' : ''}`}
+                onClick={() => setSourceFilter('all')}
+              >
+                Tất cả
+              </button>
+              {sourceGroups.map(({ source, lessons }) => (
+                <button
+                  key={source.id}
+                  id={`source-filter-${source.id}`}
+                  type="button"
+                  role="tab"
+                  aria-selected={sourceFilter === source.id}
+                  className={`source-filter-pill ${sourceFilter === source.id ? 'is-active' : ''}`}
+                  onClick={() => setSourceFilter(source.id)}
+                >
+                  {source.shortLabel} ({lessons.length})
+                </button>
+              ))}
+            </div>
+          )}
+
           {skillLessons.length === 0 ? (
             <div className="sidebar-empty-hint">
               Chưa có bài {skillMeta.label.toLowerCase()}. Khung giao diện đã sẵn sàng để nạp bài mới bất cứ lúc nào.
             </div>
           ) : (
-            <div className="lesson-list">
-              {skillLessons.map((lesson) => {
-                const answeredCount = lesson.questions.filter(
-                  (q) => typeof answers[q.id] === 'number'
-                ).length;
-                const correctCount = lesson.questions.filter(
-                  (q) => answers[q.id] === q.correctOption
-                ).length;
-
-                const isAllDone = answeredCount === lesson.questions.length;
-                const isPerfect = isAllDone && correctCount === lesson.questions.length;
-                const isActive = !isReviewOpen && activeLessonId === lesson.id;
-
-                return (
-                  <button
-                    key={lesson.id}
-                    id={`nav-${lesson.id}`}
-                    type="button"
-                    className={`lesson-item ${isActive ? 'is-active' : ''}`}
-                    onClick={() => {
-                      onSelectLesson(lesson.id);
-                      onClose();
-                    }}
-                  >
-                    <span className="lesson-item-left">
-                      <span
-                        className={`lesson-dot ${
-                          isAllDone ? 'is-done' : answeredCount > 0 ? 'is-partial' : ''
-                        }`}
-                      />
-                      <span>{lesson.title}</span>
+            <div className="source-groups">
+              {visibleGroups.map(({ source, lessons }) => (
+                <div key={source.id} className="source-group">
+                  <div className="source-group-header">
+                    <span className="source-group-title">
+                      <Globe size={12} />
+                      <span>{source.label}</span>
                     </span>
+                    <span className="source-group-count">{lessons.length} bài</span>
+                  </div>
 
-                    {answeredCount > 0 && (
-                      <span className={`lesson-score-pill ${isPerfect ? 'is-perfect' : ''}`}>
-                        {correctCount}/{lesson.questions.length}
-                      </span>
-                    )}
-                  </button>
-                );
-              })}
+                  <div className="lesson-list">
+                    {lessons.map((lesson) => {
+                      const answeredCount = lesson.questions.filter(
+                        (q) => typeof answers[q.id] === 'number'
+                      ).length;
+                      const correctCount = lesson.questions.filter(
+                        (q) => answers[q.id] === q.correctOption
+                      ).length;
+
+                      const isAllDone = answeredCount === lesson.questions.length;
+                      const isPerfect = isAllDone && correctCount === lesson.questions.length;
+                      const isActive = !isReviewOpen && activeLessonId === lesson.id;
+
+                      return (
+                        <button
+                          key={lesson.id}
+                          id={`nav-${lesson.id}`}
+                          type="button"
+                          className={`lesson-item ${isActive ? 'is-active' : ''}`}
+                          onClick={() => {
+                            onSelectLesson(lesson.id);
+                            onClose();
+                          }}
+                        >
+                          <span className="lesson-item-left">
+                            <span
+                              className={`lesson-dot ${
+                                isAllDone ? 'is-done' : answeredCount > 0 ? 'is-partial' : ''
+                              }`}
+                            />
+                            <span>{lesson.title}</span>
+                          </span>
+
+                          {answeredCount > 0 && (
+                            <span className={`lesson-score-pill ${isPerfect ? 'is-perfect' : ''}`}>
+                              {correctCount}/{lesson.questions.length}
+                            </span>
+                          )}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              ))}
             </div>
           )}
         </nav>

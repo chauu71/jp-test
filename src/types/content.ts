@@ -1,4 +1,4 @@
-import type { SkillId } from './skills';
+import type { SkillId, SourceId } from './skills';
 
 export type QuestionType =
   | 'standard'
@@ -56,6 +56,7 @@ export interface Question {
 export interface Lesson {
   id: string;
   skill: SkillId;
+  sourceId: SourceId;
   exerciseNumber: number;
   title: string;
   sourceTitle: string;

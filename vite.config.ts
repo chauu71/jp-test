@@ -5,4 +5,18 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   base: './',
   plugins: [react()],
+  build: {
+    chunkSizeWarningLimit: 900,
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            { name: 'data-jt4y-listening', test: /src\/data\/listening\// },
+            { name: 'data-jt4y-core', test: /src\/data\/(grammar|reading|vocabulary|kanji)\// },
+            { name: 'data-jlptpt', test: /src\/data\/jlptpt\// },
+          ],
+        },
+      },
+    },
+  },
 })

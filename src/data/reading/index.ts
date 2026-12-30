@@ -3,6 +3,8 @@ import batch1 from './batch1.json';
 import batch2 from './batch2.json';
 
 export const READING_LESSONS: Lesson[] = [
-  ...(batch1 as unknown as Lesson[]),
-  ...(batch2 as unknown as Lesson[]),
-].sort((a, b) => a.exerciseNumber - b.exerciseNumber);
+  ...(batch1 as unknown as Omit<Lesson, 'sourceId'>[]),
+  ...(batch2 as unknown as Omit<Lesson, 'sourceId'>[]),
+]
+  .sort((a, b) => a.exerciseNumber - b.exerciseNumber)
+  .map((lesson) => ({ ...lesson, sourceId: 'japanesetest4you' as const }));

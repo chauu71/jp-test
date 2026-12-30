@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "jlptpt-vocab-06",
+    "skill": "vocabulary",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 6,
+    "title": "Bộ 06",
+    "sourceTitle": "JLPT N5 Practice Test – Vocabulary Set 06",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/6/vocabulary",
+    "questions": [
+      {
+        "id": "jlptpt-vocab-06-q01",
+        "number": 1,
+        "type": "vocabulary",
+        "prompt": "[毎朝|まいあさ] _______ を [食|た]べます。",
+        "options": [
+          "ペン",
+          "いす",
+          "パン",
+          "ねこ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[毎朝|まいあさ] <u>パン</u> を [食|た]べます。",
+        "vietnamese": "Mỗi sáng tôi ăn bánh mì.",
+        "grammarPoint": "パン (bánh mì)",
+        "explanation": "Động từ 「食べます」 (ăn) đi với đồ ăn nên chọn 「パン」 (bánh mì). Các từ 「ペン」 (bút), 「いす」 (ghế) và 「ねこ」 (con mèo) không phải thức ăn."
+      },
+      {
+        "id": "jlptpt-vocab-06-q02",
+        "number": 2,
+        "type": "vocabulary",
+        "prompt": "きのう はやしさんは えいがを _______ 。",
+        "options": [
+          "かいました",
+          "たべました",
+          "ききました",
+          "みました"
+        ],
+        "correctOption": 4,
+        "fullSentence": "きのう はやしさんは えいがを <u>みました</u>。",
+        "vietnamese": "Hôm qua anh/chị Hayashi đã xem phim.",
+        "grammarPoint": "えいがをみます (xem phim)",
+        "explanation": "Cụm tự nhiên để nói xem phim là 「えいがをみました」. Các động từ 「かいました」 (đã mua), 「たべました」 (đã ăn) và 「ききました」 (đã nghe) không phù hợp với 「えいが」."
+      },
+      {
+        "id": "jlptpt-vocab-06-q03",
+        "number": 3,
+        "type": "vocabulary",
+        "prompt": "あしたの あさ ごはんを _______ 。",
+        "options": [
+          "たべます",
+          "ねます",
+          "はなします",
+          "よみます"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あしたの あさ ごはんを <u>たべます</u>。",
+        "vietnamese": "Sáng mai tôi sẽ ăn cơm.",
+        "grammarPoint": "ごはんをたべます (ăn cơm)",
+        "explanation": "Đi với 「ごはんを」 (cơm/bữa ăn) là động từ 「たべます」 (ăn). Các động từ 「ねます」 (ngủ), 「はなします」 (nói chuyện) và 「よみます」 (đọc) không đi với 「ごはんを」."
+      },
+      {
+        "id": "jlptpt-vocab-06-q04",
+        "number": 4,
+        "type": "vocabulary",
+        "prompt": "かれは まいにち あさごはんに たまごを _______ 。",
+        "options": [
+          "のみます",
+          "たべます",
+          "ききます",
+          "みます"
+        ],
+        "correctOption": 2,
+        "fullSentence": "かれは まいにち あさごはんに たまごを <u>たべます</u>。",
+        "vietnamese": "Anh ấy ăn trứng vào bữa sáng mỗi ngày.",
+        "grammarPoint": "たまごをたべます (ăn trứng)",
+        "explanation": "Trứng (「たまご」) là thức ăn nên dùng 「たべます」 (ăn). Các từ 「のみます」 (uống), 「ききます」 (nghe) và 「みます」 (xem/nhìn) không phù hợp."
+      },
+      {
+        "id": "jlptpt-vocab-06-q05",
+        "number": 5,
+        "type": "vocabulary",
+        "prompt": "わたしは あした としょかんに _______ 。",
+        "options": [
+          "たべます",
+          "のみます",
+          "いきます",
+          "みます"
+        ],
+        "correctOption": 3,
+        "fullSentence": "わたしは あした としょかんに <u>いきます</u>。",
+        "vietnamese": "Ngày mai tôi sẽ đi đến thư viện.",
+        "grammarPoint": "～にいきます (đi đến ~)",
+        "explanation": "Trợ từ 「に」 sau địa điểm 「としょかん」 (thư viện) chỉ đích đến nên dùng động từ di chuyển 「いきます」 (đi). Các động từ 「たべます」 (ăn), 「のみます」 (uống) và 「みます」 (xem) đều đi với 「を」, không đi với đích đến 「に」."
+      },
+      {
+        "id": "jlptpt-vocab-06-q06",
+        "number": 6,
+        "type": "vocabulary",
+        "prompt": "きのう、えいがを _______ 。",
+        "options": [
+          "たべました",
+          "のみました",
+          "かいました",
+          "みました"
+        ],
+        "correctOption": 4,
+        "fullSentence": "きのう、えいがを <u>みました</u>。",
+        "vietnamese": "Hôm qua tôi đã xem phim.",
+        "grammarPoint": "えいがをみました (đã xem phim)",
+        "explanation": "Phim (「えいが」) đi với động từ 「みました」 (đã xem). Các đáp án 「たべました」 (đã ăn), 「のみました」 (đã uống) và 「かいました」 (đã mua) không tự nhiên trong ngữ cảnh này."
+      },
+      {
+        "id": "jlptpt-vocab-06-q07",
+        "number": 7,
+        "type": "vocabulary",
+        "prompt": "あしたは たんじょうびですから、ケーキを _______ 。",
+        "options": [
+          "つくります",
+          "はしります",
+          "およぎます",
+          "ねます"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あしたは たんじょうびですから、ケーキを <u>つくります</u>。",
+        "vietnamese": "Vì ngày mai là sinh nhật nên tôi sẽ làm bánh kem.",
+        "grammarPoint": "ケーキをつくります (làm bánh kem)",
+        "explanation": "Với 「ケーキを」 (bánh kem) cần ngoại động từ 「つくります」 (làm/chế biến). Các động từ 「はしります」 (chạy), 「およぎます」 (bơi) và 「ねます」 (ngủ) không đi với tân ngữ 「ケーキを」."
+      },
+      {
+        "id": "jlptpt-vocab-06-q08",
+        "number": 8,
+        "type": "vocabulary",
+        "prompt": "おちゃを _______ ますか。",
+        "options": [
+          "たべ",
+          "のみ",
+          "み",
+          "きき"
+        ],
+        "correctOption": 2,
+        "fullSentence": "おちゃを <u>のみ</u>ますか。",
+        "vietnamese": "Bạn có uống trà không?",
+        "grammarPoint": "おちゃをのみます (uống trà)",
+        "explanation": "Trà (「おちゃ」) là đồ uống nên ghép thành 「のみますか」 (uống không). Các gốc động từ 「たべ」 (ăn), 「み」 (nhìn) và 「きき」 (nghe) không phù hợp."
+      },
+      {
+        "id": "jlptpt-vocab-06-q09",
+        "number": 9,
+        "type": "vocabulary",
+        "prompt": "きょうしつに がくせいが _______ います。",
+        "options": [
+          "さんびき",
+          "さんぼん",
+          "さんにん",
+          "さんばい"
+        ],
+        "correctOption": 3,
+        "fullSentence": "きょうしつに がくせいが <u>さんにん</u> います。",
+        "vietnamese": "Trong lớp học có ba học sinh.",
+        "grammarPoint": "さんにん (ba người)",
+        "explanation": "「がくせい」 (học sinh) là người nên dùng lượng từ 「～にん」 → 「さんにん」 (3 người). Trong khi đó 「～ひき」 đếm động vật nhỏ, 「～ほん」 đếm vật thon dài và 「～はい」 đếm cốc/chén."
+      },
+      {
+        "id": "jlptpt-vocab-06-q10",
+        "number": 10,
+        "type": "vocabulary",
+        "prompt": "ねこは いすの _______ に います。",
+        "options": [
+          "みず",
+          "いろ",
+          "なまえ",
+          "した"
+        ],
+        "correctOption": 4,
+        "fullSentence": "ねこは いすの <u>した</u> に います。",
+        "vietnamese": "Con mèo đang ở dưới cái ghế.",
+        "grammarPoint": "いすのした (dưới ghế)",
+        "explanation": "Cần từ chỉ vị trí đứng sau 「いすの」 để nói con mèo ở đâu, nên chọn 「した」 (bên dưới). Các từ 「みず」 (nước), 「いろ」 (màu sắc) và 「なまえ」 (tên) không phải danh từ chỉ vị trí."
+      },
+      {
+        "id": "jlptpt-vocab-06-q11",
+        "number": 11,
+        "type": "vocabulary",
+        "prompt": "いもうとは<u>まいにちこうえんにいきます</u>。",
+        "options": [
+          "いもうとはときどきこうえんにいきます。",
+          "いもうとはいつもこうえんにいきます。",
+          "いもうとはあまりこうえんにいきません。",
+          "いもうとはぜんぜんこうえんにいきません。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "いもうとはまいにちこうえんにいきます。=> <u>いもうとはいつもこうえんにいきます。</u>",
+        "vietnamese": "Em gái tôi ngày nào cũng đi công viên. → Em gái tôi luôn luôn đi công viên.",
+        "grammarPoint": "まいにち ≈ いつも (mỗi ngày / luôn luôn)",
+        "explanation": "「まいにち」 (mỗi ngày) gần nghĩa nhất với 「いつも」 (luôn luôn) ở đáp án 2. Các đáp án khác sai mức độ tần suất: 「ときどき」 (thỉnh thoảng), 「あまり～ません」 (không thường lắm), 「ぜんぜん～ません」 (hoàn toàn không)."
+      },
+      {
+        "id": "jlptpt-vocab-06-q12",
+        "number": 12,
+        "type": "vocabulary",
+        "prompt": "<u>きのう ともだちと えいがを みました</u>。",
+        "options": [
+          "きのう ともだちと ほんを よんだ。",
+          "きのう ともだちに でんわを かけた。",
+          "きのう ともだちと えいがを みた。",
+          "きのう ともだちと ごはんを たべた。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "きのう ともだちと えいがを みました。=> <u>きのう ともだちと えいがを みた。</u>",
+        "vietnamese": "Hôm qua tôi đã xem phim cùng bạn. → Hôm qua tôi đã xem phim cùng bạn (thể thông thường).",
+        "grammarPoint": "みました ≈ みた (đã xem - thể lịch sự / thể thông thường)",
+        "explanation": "「みた」 là thể quá khứ thông thường của 「みました」, giữ nguyên nghĩa xem phim cùng bạn. Các đáp án khác đổi hành động sang đọc sách (「ほんをよんだ」), gọi điện (「でんわをかけた」) và ăn cơm (「ごはんをたべた」)."
+      },
+      {
+        "id": "jlptpt-vocab-06-q13",
+        "number": 13,
+        "type": "vocabulary",
+        "prompt": "<u>あしたは やすみです</u>。",
+        "options": [
+          "あしたはべんきょうします。",
+          "あしたはかいしゃにいきます。",
+          "あしたはともだちにあいます。",
+          "あしたははたらきません。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "あしたは やすみです。=> <u>あしたははたらきません。</u>",
+        "vietnamese": "Ngày mai là ngày nghỉ. → Ngày mai tôi không làm việc.",
+        "grammarPoint": "やすみです ≈ はたらきません (ngày nghỉ / không làm việc)",
+        "explanation": "「やすみ」 (ngày nghỉ) tương đương với 「はたらきません」 (không làm việc) ở đáp án 4. Các đáp án khác không đồng nghĩa: 1. học bài, 2. đi làm ở công ty, 3. gặp bạn bè."
+      },
+      {
+        "id": "jlptpt-vocab-06-q14",
+        "number": 14,
+        "type": "vocabulary",
+        "prompt": "あした <u>あめが ふる</u> とおもいます。",
+        "options": [
+          "あしたは てんきが わるい かも しれません。",
+          "あしたは いい てんき です。",
+          "あしたは すずしい です。",
+          "あしたは かぜが つよい です。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あした あめが ふる とおもいます。=> <u>あしたは てんきが わるい かも しれません。</u>",
+        "vietnamese": "Tôi nghĩ ngày mai trời sẽ mưa. → Có lẽ ngày mai thời tiết sẽ xấu.",
+        "grammarPoint": "あめがふる ≈ てんきがわるい (trời mưa / thời tiết xấu)",
+        "explanation": "Dự đoán trời mưa (「あめがふるとおもいます」) gần nghĩa nhất với 「てんきがわるいかもしれません」 (có lẽ thời tiết xấu). Các câu khác nói trời đẹp (「いいてんき」), mát mẻ (「すずしい」) hoặc gió mạnh (「かぜがつよい」) đều không khớp."
+      },
+      {
+        "id": "jlptpt-vocab-06-q15",
+        "number": 15,
+        "type": "vocabulary",
+        "prompt": "わたしは <u>まいあさ ごはんを たべます</u>。",
+        "options": [
+          "わたしは まいしゅう ごはんを たべます。",
+          "わたしは まいにち ごはんを たべます。",
+          "わたしは まいばん ごはんを たべます。",
+          "わたしは まいつき ごはんを たべます。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "わたしは まいあさ ごはんを たべます。=> <u>わたしは まいにち ごはんを たべます。</u>",
+        "vietnamese": "Tôi ăn cơm mỗi sáng. → Tôi ăn cơm mỗi ngày.",
+        "grammarPoint": "まいあさ ≈ まいにち (mỗi sáng / mỗi ngày)",
+        "explanation": "Ăn cơm mỗi sáng (「まいあさ」) đồng nghĩa với việc ăn mỗi ngày (「まいにち」). Các từ 「まいしゅう」 (mỗi tuần), 「まいばん」 (mỗi tối) và 「まいつき」 (mỗi tháng) không khớp."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-vocab-07",
+    "skill": "vocabulary",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 7,
+    "title": "Bộ 07",
+    "sourceTitle": "JLPT N5 Practice Test – Vocabulary Set 07",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/7/vocabulary",
+    "questions": [
+      {
+        "id": "jlptpt-vocab-07-q01",
+        "number": 1,
+        "type": "vocabulary",
+        "prompt": "ともだちは あした _______ きます。",
+        "options": [
+          "うちを",
+          "うちで",
+          "うちが",
+          "うちに"
+        ],
+        "correctOption": 4,
+        "fullSentence": "ともだちは あした <u>うちに</u> きます。",
+        "vietnamese": "Ngày mai bạn tôi sẽ đến nhà tôi.",
+        "grammarPoint": "うちにきます (đến nhà)",
+        "explanation": "Với động từ di chuyển 「きます」 (đến), địa điểm đích đi với trợ từ 「に」 nên chọn 「うちに」. Các trợ từ 「を」, 「で」 và 「が」 không dùng để chỉ điểm đến của 「きます」."
+      },
+      {
+        "id": "jlptpt-vocab-07-q02",
+        "number": 2,
+        "type": "vocabulary",
+        "prompt": "あした ともだちと なんじに _______ か。",
+        "options": [
+          "なります",
+          "あいます",
+          "おわります",
+          "あります"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あした ともだちと なんじに <u>あいます</u> か。",
+        "vietnamese": "Ngày mai mấy giờ bạn sẽ gặp bạn của mình?",
+        "grammarPoint": "～とあいます (gặp ~)",
+        "explanation": "Cụm 「ともだちと」 (với bạn) đi với động từ 「あいます」 (gặp) để hỏi giờ hẹn gặp. Các từ 「なります」 (trở thành), 「おわります」 (kết thúc) và 「あります」 (có - đồ vật) không phù hợp."
+      },
+      {
+        "id": "jlptpt-vocab-07-q03",
+        "number": 3,
+        "type": "vocabulary",
+        "prompt": "あしたの てんきは _______ ですか。",
+        "options": [
+          "なに",
+          "どう",
+          "だれ",
+          "どこ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あしたの てんきは <u>どう</u> ですか。",
+        "vietnamese": "Thời tiết ngày mai thế nào?",
+        "grammarPoint": "どうですか (thế nào)",
+        "explanation": "Để hỏi tình trạng thời tiết, dùng nghi vấn từ 「どう」 trong mẫu 「てんきはどうですか」 (thời tiết thế nào). Các từ 「なに」 (cái gì), 「だれ」 (ai) và 「どこ」 (ở đâu) không phù hợp."
+      },
+      {
+        "id": "jlptpt-vocab-07-q04",
+        "number": 4,
+        "type": "vocabulary",
+        "prompt": "あした こうえんで ともだちと _______ 。",
+        "options": [
+          "なります",
+          "よみます",
+          "あそびます",
+          "ききます"
+        ],
+        "correctOption": 3,
+        "fullSentence": "あした こうえんで ともだちと <u>あそびます</u>。",
+        "vietnamese": "Ngày mai tôi sẽ chơi với bạn ở công viên.",
+        "grammarPoint": "あそびます (chơi)",
+        "explanation": "Ở công viên cùng bạn bè (「こうえんで ともだちと」) phù hợp với động từ 「あそびます」 (chơi). 「なります」 (trở thành) không hợp nghĩa, còn 「よみます」 (đọc) và 「ききます」 (nghe) cần có tân ngữ đi kèm."
+      },
+      {
+        "id": "jlptpt-vocab-07-q05",
+        "number": 5,
+        "type": "vocabulary",
+        "prompt": "あした はは と いっしょに _______ に いきます。",
+        "options": [
+          "おいしい",
+          "あたらしい",
+          "かぜ",
+          "こうえん"
+        ],
+        "correctOption": 4,
+        "fullSentence": "あした はは と いっしょに <u>こうえん</u> に いきます。",
+        "vietnamese": "Ngày mai tôi sẽ đi công viên cùng mẹ.",
+        "grammarPoint": "こうえん (công viên)",
+        "explanation": "Trước 「に いきます」 (đi đến ~) cần danh từ chỉ địa điểm nên chọn 「こうえん」 (công viên). 「おいしい」 (ngon) và 「あたらしい」 (mới) là tính từ, còn 「かぜ」 (gió/cảm cúm) không phải địa điểm."
+      },
+      {
+        "id": "jlptpt-vocab-07-q06",
+        "number": 6,
+        "type": "vocabulary",
+        "prompt": "あした うちで パーティーが あります。たなかさんも _______ か。",
+        "options": [
+          "きます",
+          "しにます",
+          "かいます",
+          "つくります"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あした うちで パーティーが あります。たなかさんも <u>きます</u> か。",
+        "vietnamese": "Ngày mai nhà tôi có tiệc. Anh/chị Tanaka cũng sẽ đến chứ?",
+        "grammarPoint": "きます (đến)",
+        "explanation": "Tiệc tổ chức ở nhà người nói nên hỏi 「たなかさんもきますか」 (Tanaka cũng đến chứ?). 「しにます」 (chết) sai nghĩa, còn 「かいます」 (mua) và 「つくります」 (làm) thiếu tân ngữ."
+      },
+      {
+        "id": "jlptpt-vocab-07-q07",
+        "number": 7,
+        "type": "vocabulary",
+        "prompt": "あした たんじょうびですから、ケーキを _______ ください。",
+        "options": [
+          "のんで",
+          "つくって",
+          "よんで",
+          "おどって"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あした たんじょうびですから、ケーキを <u>つくって</u> ください。",
+        "vietnamese": "Vì ngày mai là sinh nhật nên hãy làm bánh kem nhé.",
+        "grammarPoint": "つくってください (hãy làm)",
+        "explanation": "Với 「ケーキを」 (bánh kem) chọn 「つくって」 (làm) để thành 「ケーキをつくってください」. Các động từ 「のんで」 (uống), 「よんで」 (đọc/gọi) và 「おどって」 (nhảy múa) không đi với bánh kem."
+      },
+      {
+        "id": "jlptpt-vocab-07-q08",
+        "number": 8,
+        "type": "vocabulary",
+        "prompt": "ねこは _______ の [上|うえ]に います。",
+        "options": [
+          "そら",
+          "あめ",
+          "つくえ",
+          "いろ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "ねこは <u>つくえ</u> の [上|うえ]に います。",
+        "vietnamese": "Con mèo đang ở trên bàn.",
+        "grammarPoint": "つくえ (cái bàn)",
+        "explanation": "Cần đồ vật để con mèo có thể ở phía trên (「～の上にいます」), nên chọn 「つくえ」 (cái bàn). Các từ 「そら」 (bầu trời), 「あめ」 (mưa) và 「いろ」 (màu sắc) không phù hợp."
+      },
+      {
+        "id": "jlptpt-vocab-07-q09",
+        "number": 9,
+        "type": "vocabulary",
+        "prompt": "わたしは まいにち こうえんで _______ 。",
+        "options": [
+          "のみます",
+          "ききます",
+          "よみます",
+          "はしります"
+        ],
+        "correctOption": 4,
+        "fullSentence": "わたしは まいにち こうえんで <u>はしります</u>。",
+        "vietnamese": "Mỗi ngày tôi chạy bộ ở công viên.",
+        "grammarPoint": "はしります (chạy)",
+        "explanation": "Câu không có tân ngữ và diễn ra ở công viên (「こうえんで」) nên chọn tự động từ 「はしります」 (chạy). Các động từ 「のみます」 (uống), 「ききます」 (nghe) và 「よみます」 (đọc) đều cần tân ngữ."
+      },
+      {
+        "id": "jlptpt-vocab-07-q10",
+        "number": 10,
+        "type": "vocabulary",
+        "prompt": "あした わたしは がっこう _______ いきます。",
+        "options": [
+          "へ",
+          "で",
+          "が",
+          "を"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あした わたしは がっこう <u>へ</u> いきます。",
+        "vietnamese": "Ngày mai tôi sẽ đi đến trường.",
+        "grammarPoint": "～へいきます (đi về phía / đến ~)",
+        "explanation": "Trợ từ 「へ」 chỉ phương hướng/đích đến của động từ di chuyển 「いきます」 (đi). Các trợ từ 「で」 (nơi diễn ra hành động), 「が」 (chủ ngữ) và 「を」 (tân ngữ) không dùng ở đây."
+      },
+      {
+        "id": "jlptpt-vocab-07-q11",
+        "number": 11,
+        "type": "vocabulary",
+        "prompt": "ともだちと<u>えいがをみました</u>。",
+        "options": [
+          "ともだちとえいがをみます。",
+          "ともだちとえいがをみた。",
+          "ともだちとえいがをみている。",
+          "ともだちとえいがをみません。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "ともだちとえいがをみました。=> <u>ともだちとえいがをみた。</u>",
+        "vietnamese": "Tôi đã xem phim cùng bạn. → Tôi đã xem phim cùng bạn (thể thông thường).",
+        "grammarPoint": "みました ≈ みた (đã xem)",
+        "explanation": "「みた」 là thể quá khứ thông thường của 「みました」, có nghĩa giống hệt nhau. Các đáp án khác sai thì/thể: 1. 「みます」 (hiện tại/tương lai), 3. 「みている」 (đang xem), 4. 「みません」 (phủ định)."
+      },
+      {
+        "id": "jlptpt-vocab-07-q12",
+        "number": 12,
+        "type": "vocabulary",
+        "prompt": "あした<u>ともだちと えいがを みます</u>。",
+        "options": [
+          "あしたともだちとほんをよみます。",
+          "あしたともだちとおんがくをききます。",
+          "あしたともだちとえいがかんにいきます。",
+          "あしたともだちとテニスをします。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "あしたともだちと えいがを みます。=> <u>あしたともだちとえいがかんにいきます。</u>",
+        "vietnamese": "Ngày mai tôi sẽ xem phim cùng bạn. → Ngày mai tôi sẽ đi rạp chiếu phim cùng bạn.",
+        "grammarPoint": "えいがをみます ≈ えいがかんにいきます (xem phim / đi rạp chiếu phim)",
+        "explanation": "Xem phim cùng bạn (「えいがをみます」) tương ứng gần nhất với đi rạp chiếu phim cùng bạn (「えいがかんにいきます」). Các câu khác nói đọc sách, nghe nhạc và chơi tennis đều sai hoạt động."
+      },
+      {
+        "id": "jlptpt-vocab-07-q13",
+        "number": 13,
+        "type": "vocabulary",
+        "prompt": "たなかさんは<u>しんせつです</u>。",
+        "options": [
+          "たなかさんはきびしいです。",
+          "たなかさんはおこっています。",
+          "たなかさんはかなしいです。",
+          "たなかさんはやさしいです。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "たなかさんはしんせつです。=> <u>たなかさんはやさしいです。</u>",
+        "vietnamese": "Anh/chị Tanaka rất tốt bụng. → Anh/chị Tanaka rất hiền lành/tử tế.",
+        "grammarPoint": "しんせつ ≈ やさしい (tốt bụng / hiền lành, tử tế)",
+        "explanation": "「しんせつ」 (tốt bụng, thân thiện) gần nghĩa nhất với 「やさしい」 (hiền lành, tử tế). Các từ còn lại khác nghĩa: 「きびしい」 (nghiêm khắc), 「おこっています」 (đang tức giận), 「かなしい」 (buồn)."
+      },
+      {
+        "id": "jlptpt-vocab-07-q14",
+        "number": 14,
+        "type": "vocabulary",
+        "prompt": "わたしは<u>ねこがだいすきです</u>。",
+        "options": [
+          "わたしはねこがすきです。",
+          "わたしは[犬|いぬ]がすきです。",
+          "わたしはさかながすきです。",
+          "わたしはねこがきらいです。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "わたしはねこがだいすきです。=> <u>わたしはねこがすきです。</u>",
+        "vietnamese": "Tôi rất thích mèo. → Tôi thích mèo.",
+        "grammarPoint": "だいすき ≈ すき (rất thích / thích)",
+        "explanation": "「だいすき」 (rất thích) gần nghĩa nhất với 「すき」 (thích) cùng đối tượng là 「ねこ」 (mèo). Đáp án 2 đổi thành 「犬」 (chó), đáp án 3 đổi thành 「さかな」 (cá), còn đáp án 4 là 「きらい」 (ghét - trái nghĩa)."
+      },
+      {
+        "id": "jlptpt-vocab-07-q15",
+        "number": 15,
+        "type": "vocabulary",
+        "prompt": "あした<u>ともだちとえいがをみます</u>。",
+        "options": [
+          "きのうともだちとえいがをみました。",
+          "ともだちとあしたえいがをみます。",
+          "いまともだちとえいがをみています。",
+          "ともだちとえいがをみません。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あしたともだちとえいがをみます。=> <u>ともだちとあしたえいがをみます。</u>",
+        "vietnamese": "Ngày mai tôi sẽ xem phim cùng bạn. → Tôi sẽ cùng bạn xem phim vào ngày mai.",
+        "grammarPoint": "Đảo trật tự từ giữ nguyên nghĩa",
+        "explanation": "Đáp án 2 chỉ thay đổi vị trí của 「あした」 (ngày mai), giữ nguyên hoàn toàn nghĩa câu gốc. Đáp án 1 là quá khứ (「きのう～みました」), đáp án 3 là hiện tại tiếp diễn (「いま～みています」), đáp án 4 là phủ định (「みません」)."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-vocab-08",
+    "skill": "vocabulary",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 8,
+    "title": "Bộ 08",
+    "sourceTitle": "JLPT N5 Practice Test – Vocabulary Set 08",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/8/vocabulary",
+    "questions": [
+      {
+        "id": "jlptpt-vocab-08-q01",
+        "number": 1,
+        "type": "vocabulary",
+        "prompt": "あした　ともだちと　えいがを　_______　つもりです。",
+        "options": [
+          "みる",
+          "いく",
+          "くる",
+          "する"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あした　ともだちと　えいがを　<u>みる</u>　つもりです。",
+        "vietnamese": "Ngày mai tôi dự định sẽ xem phim cùng bạn.",
+        "grammarPoint": "えいがをみる (xem phim)",
+        "explanation": "Cụm 「えいがをみる」 (xem phim) kết hợp với mẫu 「Vるつもりです」 (dự định làm ~). Các động từ 「いく」 (đi), 「くる」 (đến) không đi với 「えいがを」, còn 「えいがをする」 không tự nhiên."
+      },
+      {
+        "id": "jlptpt-vocab-08-q02",
+        "number": 2,
+        "type": "vocabulary",
+        "prompt": "にほんごの ほんを _______ 。とても たのしい。",
+        "options": [
+          "みます",
+          "よみます",
+          "ききます",
+          "のみます"
+        ],
+        "correctOption": 2,
+        "fullSentence": "にほんごの ほんを <u>よみます</u>。とても たのしい。",
+        "vietnamese": "Tôi đọc sách tiếng Nhật. Rất vui.",
+        "grammarPoint": "ほんをよみます (đọc sách)",
+        "explanation": "Sách (「ほん」) đi với động từ 「よみます」 (đọc). Các động từ 「みます」 (nhìn/xem), 「ききます」 (nghe) và 「のみます」 (uống) không dùng cho việc đọc sách."
+      },
+      {
+        "id": "jlptpt-vocab-08-q03",
+        "number": 3,
+        "type": "vocabulary",
+        "prompt": "あした　ともだちと　えいがを　_______　。",
+        "options": [
+          "たべます",
+          "かいます",
+          "みます",
+          "のります"
+        ],
+        "correctOption": 3,
+        "fullSentence": "あした　ともだちと　えいがを　<u>みます</u>。",
+        "vietnamese": "Ngày mai tôi sẽ xem phim cùng bạn.",
+        "grammarPoint": "えいがをみます (xem phim)",
+        "explanation": "Cụm chuẩn để nói xem phim là 「えいがをみます」. Các động từ 「たべます」 (ăn), 「かいます」 (mua) và 「のります」 (lên xe - đi với 「に」) đều không phù hợp."
+      },
+      {
+        "id": "jlptpt-vocab-08-q04",
+        "number": 4,
+        "type": "vocabulary",
+        "prompt": "あのみせで　ケーキを　_______　ましょう。",
+        "options": [
+          "み",
+          "の",
+          "は",
+          "かい"
+        ],
+        "correctOption": 4,
+        "fullSentence": "あのみせで　ケーキを　<u>かい</u>ましょう。",
+        "vietnamese": "Chúng ta hãy mua bánh kem ở cửa hàng kia nhé.",
+        "grammarPoint": "かいましょう (hãy mua)",
+        "explanation": "Ở cửa hàng mua bánh kem dùng 「かいましょう」 (từ động từ 「かいます」 - mua). 「みましょう」 (hãy nhìn) không tự nhiên trong ngữ cảnh này, còn 「のましょう」 và 「はましょう」 đều sai dạng động từ."
+      },
+      {
+        "id": "jlptpt-vocab-08-q05",
+        "number": 5,
+        "type": "vocabulary",
+        "prompt": "あした、わたしは ともだちと えいがを _______ みます。",
+        "options": [
+          "いっしょに",
+          "ひとりで",
+          "おおきい",
+          "たのしい"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あした、わたしは ともだちと えいがを <u>いっしょに</u> みます。",
+        "vietnamese": "Ngày mai tôi sẽ xem phim cùng với bạn.",
+        "grammarPoint": "～といっしょに (cùng với ~)",
+        "explanation": "「ともだちと」 (với bạn) thường đi cùng phó từ 「いっしょに」 (cùng nhau). 「ひとりで」 (một mình) mâu thuẫn nghĩa, còn 「おおきい」 (to) và 「たのしい」 (vui) là tính từ đuôi い không bổ nghĩa trực tiếp cho động từ ở dạng này."
+      },
+      {
+        "id": "jlptpt-vocab-08-q06",
+        "number": 6,
+        "type": "vocabulary",
+        "prompt": "まいにち こうえんに _______ いきます。",
+        "options": [
+          "ともだちを",
+          "ともだちと",
+          "ともだちが",
+          "ともだちで"
+        ],
+        "correctOption": 2,
+        "fullSentence": "まいにち こうえんに <u>ともだちと</u> いきます。",
+        "vietnamese": "Mỗi ngày tôi đi công viên cùng bạn.",
+        "grammarPoint": "ともだちと (cùng với bạn)",
+        "explanation": "Trợ từ 「と」 dùng để chỉ người đi cùng nên chọn 「ともだちと」 (cùng bạn). 「を」 chỉ tân ngữ, 「が」 biến 「ともだち」 thành chủ ngữ (sai ý câu), còn 「で」 không chỉ người đồng hành."
+      },
+      {
+        "id": "jlptpt-vocab-08-q07",
+        "number": 7,
+        "type": "vocabulary",
+        "prompt": "あさごはんを　_______　あとで　がっこうに　いきます。",
+        "options": [
+          "みた",
+          "きいた",
+          "たべた",
+          "のんだ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "あさごはんを　<u>たべた</u>　あとで　がっこうに　いきます。",
+        "vietnamese": "Sau khi ăn sáng tôi đi đến trường.",
+        "grammarPoint": "Vたあとで (sau khi làm ~)",
+        "explanation": "Bữa sáng (「あさごはん」) đi với động từ ăn ở thể た: 「たべたあとで」 (sau khi ăn). Các từ 「みた」 (xem), 「きいた」 (nghe) và 「のんだ」 (uống) không hợp với bữa sáng."
+      },
+      {
+        "id": "jlptpt-vocab-08-q08",
+        "number": 8,
+        "type": "vocabulary",
+        "prompt": "あした はれたら、 _______ さんぽに いきましょう。",
+        "options": [
+          "けれど",
+          "そして",
+          "なぜ",
+          "いっしょに"
+        ],
+        "correctOption": 4,
+        "fullSentence": "あした はれたら、 <u>いっしょに</u> さんぽに いきましょう。",
+        "vietnamese": "Nếu ngày mai trời nắng thì chúng ta hãy cùng đi dạo nhé.",
+        "grammarPoint": "いっしょに～ましょう (hãy cùng ~ nhé)",
+        "explanation": "Câu rủ rê 「さんぽにいきましょう」 đi với phó từ 「いっしょに」 (cùng nhau). Các từ nối/nghi vấn 「けれど」 (nhưng), 「そして」 (và rồi), 「なぜ」 (tại sao) không đứng sau mệnh đề điều kiện 「はれたら」 ở vị trí này."
+      },
+      {
+        "id": "jlptpt-vocab-08-q09",
+        "number": 9,
+        "type": "vocabulary",
+        "prompt": "あした　_______　ともだちと　えいがを　みます。",
+        "options": [
+          "に",
+          "は",
+          "が",
+          "で"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あした　<u>は</u>　ともだちと　えいがを　みます。",
+        "vietnamese": "Ngày mai thì tôi sẽ xem phim cùng bạn.",
+        "grammarPoint": "あしたは (còn ngày mai thì ~)",
+        "explanation": "Trợ từ 「は」 đánh dấu chủ đề 「あした」 (về phần ngày mai thì...). Các danh từ thời gian tương đối như 「あした」 không dùng với 「に」, và 「が」 hay 「で」 đều sai ngữ pháp ở đây."
+      },
+      {
+        "id": "jlptpt-vocab-08-q10",
+        "number": 10,
+        "type": "vocabulary",
+        "prompt": "あした　ともだちと　_______　を　[見|み]に[行|い]きます。",
+        "options": [
+          "ほん",
+          "えいが",
+          "しんぶん",
+          "てがみ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あした　ともだちと　<u>えいが</u>　を　[見|み]に[行|い]きます。",
+        "vietnamese": "Ngày mai tôi sẽ đi xem phim cùng bạn.",
+        "grammarPoint": "えいがを見に行きます (đi xem phim)",
+        "explanation": "Cụm 「見に行きます」 (đi xem) phù hợp với 「えいが」 (phim). Các từ 「ほん」 (sách), 「しんぶん」 (báo) và 「てがみ」 (thư) đi với động từ đọc (「よむ」) hoặc viết, không đi với 「見に行きます」."
+      },
+      {
+        "id": "jlptpt-vocab-08-q11",
+        "number": 11,
+        "type": "vocabulary",
+        "prompt": "[田中|たなか]さんは<u>かっこいい</u>です。",
+        "options": [
+          "[田中|たなか]さんは　かわいいです。",
+          "[田中|たなか]さんは　やさしいです。",
+          "[田中|たなか]さんは　ハンサムです。",
+          "[田中|たなか]さんは　たのしいです。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[田中|たなか]さんはかっこいいです。=> <u>[田中|たなか]さんは　ハンサムです。</u>",
+        "vietnamese": "Anh Tanaka rất bảnh trai/ngầu. → Anh Tanaka rất đẹp trai.",
+        "grammarPoint": "かっこいい ≈ ハンサム (bảnh trai / đẹp trai)",
+        "explanation": "「かっこいい」 (bảnh bao, ngầu, đẹp trai) gần nghĩa nhất với 「ハンサム」 (đẹp trai). Các từ khác sai nghĩa: 「かわいい」 (dễ thương), 「やさしい」 (hiền lành/tốt bụng), 「たのしい」 (vui vẻ)."
+      },
+      {
+        "id": "jlptpt-vocab-08-q12",
+        "number": 12,
+        "type": "vocabulary",
+        "prompt": "わたしは<u>にほんごがすこしだけわかります</u>。",
+        "options": [
+          "にほんごがぜんぜんわかりません。",
+          "にほんごがたくさんわかります。",
+          "にほんごをまったくべんきょうしていません。",
+          "にほんごがあまりわかりません。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "わたしはにほんごがすこしだけわかります。=> <u>にほんごがあまりわかりません。</u>",
+        "vietnamese": "Tôi chỉ hiểu một chút tiếng Nhật. → Tôi không hiểu tiếng Nhật nhiều lắm.",
+        "grammarPoint": "すこしだけわかります ≈ あまりわかりません (chỉ hiểu một chút / không hiểu nhiều lắm)",
+        "explanation": "「すこしだけわかります」 (chỉ hiểu một chút) gần nghĩa nhất với 「あまりわかりません」 (không hiểu nhiều lắm). Đáp án 1 là 「ぜんぜんわかりません」 (hoàn toàn không hiểu), đáp án 2 là hiểu nhiều (「たくさん」), đáp án 3 là hoàn toàn không học."
+      },
+      {
+        "id": "jlptpt-vocab-08-q13",
+        "number": 13,
+        "type": "vocabulary",
+        "prompt": "[山田|やまだ]さんは<u>ねこがすきです</u>。",
+        "options": [
+          "[山田|やまだ]さんは　ねこが　だいすきです。",
+          "[山田|やまだ]さんは　いぬが　すきです。",
+          "[山田|やまだ]さんは　ねこが　きらいです。",
+          "[山田|やまだ]さんは　さかなが　すきです。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[山田|やまだ]さんはねこがすきです。=> <u>[山田|やまだ]さんは　ねこが　だいすきです。</u>",
+        "vietnamese": "Anh/chị Yamada thích mèo. → Anh/chị Yamada rất thích mèo.",
+        "grammarPoint": "すき ≈ だいすき (thích / rất thích)",
+        "explanation": "「ねこがすきです」 (thích mèo) gần nghĩa nhất với 「ねこがだいすきです」 (rất thích mèo). Các đáp án khác đổi con vật sang chó (「いぬ」), cá (「さかな」) hoặc đổi nghĩa thành ghét (「きらい」)."
+      },
+      {
+        "id": "jlptpt-vocab-08-q14",
+        "number": 14,
+        "type": "vocabulary",
+        "prompt": "あしたは<u>やすみ</u>です。",
+        "options": [
+          "[仕事|しごと]があります。",
+          "[仕事|しごと]はありません。",
+          "[仕事|しごと]がたくさんあります。",
+          "[仕事|しごと]をします。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あしたはやすみです。=> <u>[仕事|しごと]はありません。</u>",
+        "vietnamese": "Ngày mai là ngày nghỉ. → Không có công việc.",
+        "grammarPoint": "やすみ ≈ 仕事はありません (ngày nghỉ / không có việc)",
+        "explanation": "「やすみ」 (ngày nghỉ) đồng nghĩa với 「仕事はありません」 (không có việc làm). Các đáp án còn lại đều mang nghĩa trái ngược: có việc (1), có nhiều việc (3), sẽ làm việc (4)."
+      },
+      {
+        "id": "jlptpt-vocab-08-q15",
+        "number": 15,
+        "type": "vocabulary",
+        "prompt": "あした <u>ともだちと えいがを みます</u>。",
+        "options": [
+          "ともだちに えいがを もらいます。",
+          "ともだちが えいがを みました。",
+          "ともだちと えいがかんに いきます。",
+          "ともだちと ほんを よみます。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "あした ともだちと えいがを みます。=> <u>ともだちと えいがかんに いきます。</u>",
+        "vietnamese": "Ngày mai tôi sẽ xem phim cùng bạn. → Tôi sẽ đi rạp chiếu phim cùng bạn.",
+        "grammarPoint": "えいがをみます ≈ えいがかんにいきます (xem phim / đi rạp chiếu phim)",
+        "explanation": "Xem phim với bạn tương đồng với đi rạp chiếu phim với bạn (「ともだちとえいがかんにいきます」). Đáp án 1 là nhận phim từ bạn, đáp án 2 là bạn đã xem (quá khứ), đáp án 4 là đọc sách cùng bạn."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-vocab-09",
+    "skill": "vocabulary",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 9,
+    "title": "Bộ 09",
+    "sourceTitle": "JLPT N5 Practice Test – Vocabulary Set 09",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/9/vocabulary",
+    "questions": [
+      {
+        "id": "jlptpt-vocab-09-q01",
+        "number": 1,
+        "type": "vocabulary",
+        "prompt": "あさって、こうえんで サッカーを _______ 。",
+        "options": [
+          "します",
+          "ききます",
+          "よみます",
+          "かいます"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あさって、こうえんで サッカーを <u>します</u>。",
+        "vietnamese": "Ngày kia tôi sẽ chơi bóng đá ở công viên.",
+        "grammarPoint": "サッカーをします (chơi bóng đá)",
+        "explanation": "Các môn thể thao đi với động từ 「します」 → 「サッカーをします」 (chơi bóng đá). Các động từ 「ききます」 (nghe), 「よみます」 (đọc) và 「かいます」 (mua) không phù hợp."
+      },
+      {
+        "id": "jlptpt-vocab-09-q02",
+        "number": 2,
+        "type": "vocabulary",
+        "prompt": "あしたの あさ、こうえんで _______ つもりです。",
+        "options": [
+          "きく",
+          "あそぶ",
+          "いる",
+          "なく"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あしたの あさ、こうえんで <u>あそぶ</u> つもりです。",
+        "vietnamese": "Sáng mai tôi dự định sẽ chơi ở công viên.",
+        "grammarPoint": "あそぶつもりです (dự định chơi)",
+        "explanation": "Trợ từ 「で」 chỉ nơi diễn ra hành động tại công viên nên chọn 「あそぶ」 (chơi). 「きく」 (nghe) cần tân ngữ, 「いる」 (ở) đi với trợ từ 「に」 chứ không phải 「で」, còn 「なく」 (khóc) không hợp lý."
+      },
+      {
+        "id": "jlptpt-vocab-09-q03",
+        "number": 3,
+        "type": "vocabulary",
+        "prompt": "あした、こうえんで _______ をします。",
+        "options": [
+          "りんご",
+          "ほん",
+          "さんぽ",
+          "みず"
+        ],
+        "correctOption": 3,
+        "fullSentence": "あした、こうえんで <u>さんぽ</u> をします。",
+        "vietnamese": "Ngày mai tôi sẽ đi dạo ở công viên.",
+        "grammarPoint": "さんぽをします (đi dạo)",
+        "explanation": "Cụm 「さんぽをします」 nghĩa là đi dạo, rất phù hợp với địa điểm công viên. Các danh từ 「りんご」 (táo), 「ほん」 (sách) và 「みず」 (nước) không đi với 「をします」."
+      },
+      {
+        "id": "jlptpt-vocab-09-q04",
+        "number": 4,
+        "type": "vocabulary",
+        "prompt": "にほんごの ほんを _______ 。",
+        "options": [
+          "あそびます",
+          "のみます",
+          "ねます",
+          "よみます"
+        ],
+        "correctOption": 4,
+        "fullSentence": "にほんごの ほんを <u>よみます</u>。",
+        "vietnamese": "Tôi đọc sách tiếng Nhật.",
+        "grammarPoint": "ほんをよみます (đọc sách)",
+        "explanation": "Đi với 「ほんを」 (sách) là động từ 「よみます」 (đọc). Các từ 「あそびます」 (chơi), 「のみます」 (uống) và 「ねます」 (ngủ) đều không đi với sách."
+      },
+      {
+        "id": "jlptpt-vocab-09-q05",
+        "number": 5,
+        "type": "vocabulary",
+        "prompt": "きのう ともだちと えいがを _______ 。",
+        "options": [
+          "みました",
+          "ききました",
+          "よみました",
+          "かきました"
+        ],
+        "correctOption": 1,
+        "fullSentence": "きのう ともだちと えいがを <u>みました</u>。",
+        "vietnamese": "Hôm qua tôi đã xem phim cùng bạn.",
+        "grammarPoint": "えいがをみました (đã xem phim)",
+        "explanation": "Xem phim dùng 「えいがをみました」. Các động từ 「ききました」 (đã nghe), 「よみました」 (đã đọc) và 「かきました」 (đã viết) không đi với phim."
+      },
+      {
+        "id": "jlptpt-vocab-09-q06",
+        "number": 6,
+        "type": "vocabulary",
+        "prompt": "きのう、わたしは えいがを _______ 。",
+        "options": [
+          "たべました",
+          "みました",
+          "ききました",
+          "のみました"
+        ],
+        "correctOption": 2,
+        "fullSentence": "きのう、わたしは えいがを <u>みました</u>。",
+        "vietnamese": "Hôm qua tôi đã xem phim.",
+        "grammarPoint": "えいがをみました (đã xem phim)",
+        "explanation": "Động từ dùng cho 「えいが」 (phim) là 「みました」 (đã xem). Các động từ 「たべました」 (đã ăn), 「ききました」 (đã nghe) và 「のみました」 (đã uống) không phù hợp."
+      },
+      {
+        "id": "jlptpt-vocab-09-q07",
+        "number": 7,
+        "type": "vocabulary",
+        "prompt": "あついので まどを _______ 。",
+        "options": [
+          "しめます",
+          "さします",
+          "あけます",
+          "のります"
+        ],
+        "correctOption": 3,
+        "fullSentence": "あついので まどを <u>あけます</u>。",
+        "vietnamese": "Vì nóng nên tôi mở cửa sổ.",
+        "grammarPoint": "まどをあけます (mở cửa sổ)",
+        "explanation": "Vì trời nóng (「あついので」) nên hành động hợp lý là mở cửa sổ: 「まどをあけます」. 「しめます」 (đóng) trái nghĩa, 「さします」 dùng cho che ô/chỉ tay, còn 「のります」 (lên xe) đi với 「に」."
+      },
+      {
+        "id": "jlptpt-vocab-09-q08",
+        "number": 8,
+        "type": "vocabulary",
+        "prompt": "まいあさ コーヒーを _______ 。",
+        "options": [
+          "たべます",
+          "ききます",
+          "かきます",
+          "のみます"
+        ],
+        "correctOption": 4,
+        "fullSentence": "まいあさ コーヒーを <u>のみます</u>。",
+        "vietnamese": "Mỗi sáng tôi uống cà phê.",
+        "grammarPoint": "コーヒーをのみます (uống cà phê)",
+        "explanation": "Cà phê (「コーヒー」) là đồ uống nên dùng 「のみます」 (uống). Các động từ 「たべます」 (ăn), 「ききます」 (nghe) và 「かきます」 (viết) không phù hợp."
+      },
+      {
+        "id": "jlptpt-vocab-09-q09",
+        "number": 9,
+        "type": "vocabulary",
+        "prompt": "きょうは あめ _______ ふっています。 かさを もって いってください。",
+        "options": [
+          "が",
+          "を",
+          "で",
+          "に"
+        ],
+        "correctOption": 1,
+        "fullSentence": "きょうは あめ <u>が</u> ふっています。 かさを もって いってください。",
+        "vietnamese": "Hôm nay trời đang mưa. Hãy mang theo ô nhé.",
+        "grammarPoint": "あめがふっています (trời đang mưa)",
+        "explanation": "Trong cụm 「あめがふっています」 (trời đang mưa), trợ từ 「が」 đánh dấu chủ ngữ 「あめ」 cho tự động từ 「ふります」 (rơi). Các trợ từ 「を」, 「で」, 「に」 đều sai ngữ pháp."
+      },
+      {
+        "id": "jlptpt-vocab-09-q10",
+        "number": 10,
+        "type": "vocabulary",
+        "prompt": "ねこは テーブルの _______ で ねています。",
+        "options": [
+          "よる",
+          "した",
+          "なか",
+          "そと"
+        ],
+        "correctOption": 2,
+        "fullSentence": "ねこは テーブルの <u>した</u> で ねています。",
+        "vietnamese": "Con mèo đang ngủ ở dưới bàn.",
+        "grammarPoint": "テーブルのした (dưới bàn)",
+        "explanation": "Vị trí tự nhiên để con mèo ngủ gần cái bàn là bên dưới bàn: 「テーブルのした」. 「よる」 (buổi tối) chỉ thời gian, còn 「なか」 (bên trong) và 「そと」 (bên ngoài) không phù hợp với cái bàn."
+      },
+      {
+        "id": "jlptpt-vocab-09-q11",
+        "number": 11,
+        "type": "vocabulary",
+        "prompt": "わたしは<u>にほんごをべんきょうします</u>。",
+        "options": [
+          "えいごをべんきょうします。",
+          "にほんごをのみます。",
+          "にほんごをならいます。",
+          "ほんをよみます。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "わたしはにほんごをべんきょうします。=> <u>にほんごをならいます。</u>",
+        "vietnamese": "Tôi học tiếng Nhật. → Tôi học tiếng Nhật (từ người khác/lớp học).",
+        "grammarPoint": "べんきょうします ≈ ならいます (học / theo học)",
+        "explanation": "「べんきょうします」 (học tập) gần nghĩa nhất với 「ならいます」 (học hỏi/theo học) cùng đối tượng 「にほんご」. Các đáp án khác sai: 1. học tiếng Anh (「えいご」), 2. uống tiếng Nhật (vô nghĩa), 4. đọc sách."
+      },
+      {
+        "id": "jlptpt-vocab-09-q12",
+        "number": 12,
+        "type": "vocabulary",
+        "prompt": "わたしは<u>いぬ</u>がすきです。",
+        "options": [
+          "わたしは[猫|ねこ]が[好|す]きです。",
+          "わたしは[鳥|とり]が[好|す]きです。",
+          "わたしは[魚|さかな]が[好|す]きです。",
+          "わたしは[犬|いぬ]が[好|す]きです。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "わたしはいぬがすきです。=> <u>わたしは[犬|いぬ]が[好|す]きです。</u>",
+        "vietnamese": "Tôi thích chó. → Tôi thích chó (viết bằng Kanji).",
+        "grammarPoint": "いぬ = 犬 (con chó)",
+        "explanation": "Chữ Kanji của 「いぬ」 (chó) là 「犬」, nên đáp án 4 giống hệt nghĩa câu gốc. Các chữ Hán khác là: 1. 「猫」 (ねこ - mèo), 2. 「鳥」 (とり - chim), 3. 「魚」 (さかな - cá)."
+      },
+      {
+        "id": "jlptpt-vocab-09-q13",
+        "number": 13,
+        "type": "vocabulary",
+        "prompt": "たろうくんは<u>テニスをします</u>。",
+        "options": [
+          "たろうくんはテニスをやります。",
+          "たろうくんはサッカーをします。",
+          "たろうくんはテニスをみます。",
+          "たろうくんはサッカーをみます。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "たろうくんはテニスをします。=> <u>たろうくんはテニスをやります。</u>",
+        "vietnamese": "Bạn Taro chơi quần vợt. → Bạn Taro chơi quần vợt (cách nói thân mật).",
+        "grammarPoint": "します ≈ やります (chơi / làm)",
+        "explanation": "「やります」 là cách nói thân mật tương đương 「します」, nên 「テニスをやります」 đồng nghĩa với 「テニスをします」. Các đáp án khác đổi sang bóng đá (「サッカー」) hoặc xem (「みます」)."
+      },
+      {
+        "id": "jlptpt-vocab-09-q14",
+        "number": 14,
+        "type": "vocabulary",
+        "prompt": "あした <u>ともだち</u>と あそびます。",
+        "options": [
+          "あした ひとりで あそびます。",
+          "あした ともだちと いっしょに あそびます。",
+          "きのう ともだちと あそびました。",
+          "ともだちが あした きます。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あした ともだちと あそびます。=> <u>あした ともだちと いっしょに あそびます。</u>",
+        "vietnamese": "Ngày mai tôi sẽ chơi với bạn. → Ngày mai tôi sẽ chơi cùng với bạn.",
+        "grammarPoint": "ともだちと ≈ ともだちといっしょに (với bạn / cùng với bạn)",
+        "explanation": "Thêm 「いっしょに」 (cùng nhau) vào 「ともだちとあそびます」 chỉ nhấn mạnh ý cùng nhau, giữ nguyên nghĩa câu gốc. Đáp án 1 là một mình (「ひとりで」), đáp án 3 là hôm qua (「きのう」), đáp án 4 là bạn sẽ đến."
+      },
+      {
+        "id": "jlptpt-vocab-09-q15",
+        "number": 15,
+        "type": "vocabulary",
+        "prompt": "いもうとは<u>おおきい</u>ねこをかっています。",
+        "options": [
+          "いもうとは おおきい いぬをかっています。",
+          "いもうとは ちいさい ねこをかっています。",
+          "いもうとの ねこは おおきいです。",
+          "いもうとは ちいさい いぬをかっています。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "いもうとはおおきいねこをかっています。=> <u>いもうとの ねこは おおきいです。</u>",
+        "vietnamese": "Em gái tôi nuôi một con mèo to. → Con mèo của em gái tôi rất to.",
+        "grammarPoint": "おおきいねこをかっています ≈ ねこはおおきいです (nuôi mèo to / con mèo thì to)",
+        "explanation": "Câu gốc nói em gái nuôi một con mèo to, đồng nghĩa với đáp án 3: 「いもうとのねこはおおきいです」 (con mèo của em gái thì to). Các đáp án khác sai con vật (「いぬ」 - chó) hoặc sai kích thước (「ちいさい」 - nhỏ)."
+      }
+    ]
+  }
+]

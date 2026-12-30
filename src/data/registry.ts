@@ -1,9 +1,43 @@
-import type { Lesson, QuestionLookupItem, SkillDefinition, SkillId } from '../types';
+import type {
+  Lesson,
+  QuestionLookupItem,
+  SkillDefinition,
+  SkillId,
+  SourceDefinition,
+  SourceId,
+} from '../types';
 import { GRAMMAR_LESSONS } from './grammar';
+import { JLPTPT_GRAMMAR_LESSONS } from './jlptpt/grammar';
+import { JLPTPT_KANJI_LESSONS } from './jlptpt/kanji';
+import { JLPTPT_READING_LESSONS } from './jlptpt/reading';
+import { JLPTPT_VOCABULARY_LESSONS } from './jlptpt/vocabulary';
 import { KANJI_LESSONS } from './kanji';
 import { LISTENING_LESSONS } from './listening';
 import { READING_LESSONS } from './reading';
 import { VOCABULARY_LESSONS } from './vocabulary';
+
+export const SOURCES: SourceDefinition[] = [
+  {
+    id: 'japanesetest4you',
+    label: 'JapaneseTest4You',
+    shortLabel: 'JT4Y',
+    url: 'https://japanesetest4you.com/',
+  },
+  {
+    id: 'jlptpracticetest',
+    label: 'JLPT Practice Test',
+    shortLabel: 'JLPT PT',
+    url: 'https://www.jlptpracticetest.com/n5',
+  },
+];
+
+export const SOURCE_MAP: Record<SourceId, SourceDefinition> = SOURCES.reduce(
+  (acc, source) => {
+    acc[source.id] = source;
+    return acc;
+  },
+  {} as Record<SourceId, SourceDefinition>
+);
 
 export const SKILLS: SkillDefinition[] = [
   {
@@ -11,7 +45,7 @@ export const SKILLS: SkillDefinition[] = [
     label: 'Ngữ pháp',
     shortLabel: 'Ngữ pháp',
     japaneseLabel: '文法',
-    description: '26 bài ngữ pháp JLPT N5 kèm Furigana, dịch tiếng Việt và giải thích ngắn gọn.',
+    description: 'Luyện ngữ pháp JLPT N5 kèm Furigana, dịch tiếng Việt và giải thích ngắn gọn.',
     level: 'N5',
   },
   {
@@ -19,7 +53,7 @@ export const SKILLS: SkillDefinition[] = [
     label: 'Nghe hiểu',
     shortLabel: 'Nghe',
     japaneseLabel: '聴解',
-    description: '43 bài nghe JLPT N5 kèm file MP3, chỉnh tốc độ, hình minh họa, từ mới và Script PDF.',
+    description: 'Luyện nghe JLPT N5 kèm file MP3, chỉnh tốc độ, hình minh họa và Script song ngữ.',
     level: 'N5',
   },
   {
@@ -27,7 +61,7 @@ export const SKILLS: SkillDefinition[] = [
     label: 'Đọc hiểu',
     shortLabel: 'Đọc',
     japaneseLabel: '読解',
-    description: '14 bài đọc hiểu JLPT N5 kèm Furigana, bản dịch từng đoạn và giải thích dẫn chứng.',
+    description: 'Luyện đọc hiểu JLPT N5 kèm Furigana, bản dịch từng đoạn và giải thích dẫn chứng.',
     level: 'N5',
   },
   {
@@ -35,7 +69,7 @@ export const SKILLS: SkillDefinition[] = [
     label: 'Từ vựng',
     shortLabel: 'Từ vựng',
     japaneseLabel: '語彙',
-    description: '24 bài từ vựng JLPT N5 (điền từ & câu đồng nghĩa) kèm Furigana và giải thích nghĩa.',
+    description: 'Luyện từ vựng JLPT N5 (điền từ & câu đồng nghĩa) kèm Furigana và giải thích nghĩa.',
     level: 'N5',
   },
   {
@@ -43,7 +77,7 @@ export const SKILLS: SkillDefinition[] = [
     label: 'Kanji',
     shortLabel: 'Kanji',
     japaneseLabel: '漢字',
-    description: '19 bài chữ Hán JLPT N5 (cách đọc & viết Kanji) kèm Hán-Việt và mẹo nhớ nhanh.',
+    description: 'Luyện chữ Hán JLPT N5 (cách đọc & viết Kanji) kèm Hán-Việt và mẹo nhớ nhanh.',
     level: 'N5',
   },
 ];
@@ -57,11 +91,11 @@ export const SKILL_MAP: Record<SkillId, SkillDefinition> = SKILLS.reduce(
 );
 
 export const LESSONS_BY_SKILL: Record<SkillId, Lesson[]> = {
-  grammar: GRAMMAR_LESSONS,
-  listening: LISTENING_LESSONS,
-  reading: READING_LESSONS,
-  vocabulary: VOCABULARY_LESSONS,
-  kanji: KANJI_LESSONS,
+  grammar: [...GRAMMAR_LESSONS, ...JLPTPT_GRAMMAR_LESSONS],
+  listening: [...LISTENING_LESSONS],
+  reading: [...READING_LESSONS, ...JLPTPT_READING_LESSONS],
+  vocabulary: [...VOCABULARY_LESSONS, ...JLPTPT_VOCABULARY_LESSONS],
+  kanji: [...KANJI_LESSONS, ...JLPTPT_KANJI_LESSONS],
 };
 
 export const ALL_LESSONS: Lesson[] = SKILLS.flatMap((skill) => LESSONS_BY_SKILL[skill.id]);

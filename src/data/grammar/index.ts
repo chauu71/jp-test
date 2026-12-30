@@ -27,6 +27,7 @@ export const GRAMMAR_LESSONS: Lesson[] = rawBatches
   .map((ex) => ({
     id: `grammar-${String(ex.exerciseNumber).padStart(2, '0')}`,
     skill: 'grammar' as const,
+    sourceId: 'japanesetest4you' as const,
     exerciseNumber: ex.exerciseNumber,
     title: ex.title,
     sourceTitle: ex.sourceTitle,

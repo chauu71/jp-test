@@ -1,0 +1,1858 @@
+[
+  {
+    "id": "jlptpt-grammar-01",
+    "skill": "grammar",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 1,
+    "title": "Bộ 01",
+    "sourceTitle": "JLPT N5 Practice Test 1 — Grammar",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/1/grammar",
+    "passage": {
+      "questionNumbers": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": "Đoạn văn điền từ (Câu 22 – Câu 26)",
+      "instruction": "Chọn đáp án đúng nhất điền vào chỗ trống （22）～（26） trong đoạn văn sau:",
+      "paragraphs": [
+        "[日本|にほん]で べんきょうしている [学生|がくせい]が「すきな もの」の ぶんしょうを [書|か]いて、クラスのみんなの[前|まえ]で [読|よ]みました。",
+        "(1) ケンさんのぶんしょう\nわたしは すしが すきです。[日本|にほん]には たくさん すし[屋|や]が ありますね。わたしの [国|くに]には すし[屋|や]がありませんから、[今|いま] とても うれしいです。[日本|にほん]に（22）、いろいろな[店|みせ]で[食|た]べました。[学校|がっこう]の[前|まえ]の[店|みせ]は、[安|やす]くておいしいです。すしが すきな[人|ひと]は、いっしょに（23）。",
+        "(2) ミンジさんの ぶんしょう\nわたしは えきの ちかくの[本屋|ほんや]が すきです。えきの ちかくの [本屋|ほんや]（24）[大|おお]きい お[店|みせ]です。[外国|がいこく]の[本|ほん]も[売|う]っています。わたしの[国|くに]のも（25）。そして、わたしが すきな りょうりの [本|ほん]も [多|おお]いです。（26）、[本|ほん]は いつも えきの ちかくの[本屋|ほんや]で[買|か]います。みなさんは すきな [本屋|ほんや]がありますか。"
+      ],
+      "vietnamese": [
+        "Các học sinh đang học tập tại Nhật Bản đã viết bài văn về chủ đề \"Thứ tôi thích\" và đọc trước cả lớp.",
+        "(1) Bài văn của Ken\nTôi thích sushi. Ở Nhật Bản có rất nhiều quán sushi nhỉ. Ở đất nước của tôi không có quán sushi nên bây giờ tôi rất vui. （22） đến Nhật, tôi đã ăn ở nhiều quán khác nhau. Quán trước trường học vừa rẻ vừa ngon. Những bạn thích sushi, cùng （23）.",
+        "(2) Bài văn của Minji\nTôi thích hiệu sách gần nhà ga. Hiệu sách gần nhà ga （24） một cửa hàng lớn. Ở đó có bán cả sách nước ngoài. Sách của nước tôi cũng （25）. Hơn nữa, sách nấu ăn mà tôi thích cũng có nhiều. （26）, tôi luôn mua sách ở hiệu sách gần nhà ga. Mọi người có hiệu sách yêu thích nào không?"
+      ]
+    },
+    "questions": [
+      {
+        "id": "jlptpt-grammar-01-q01",
+        "number": 1,
+        "type": "standard",
+        "prompt": "[日本|にほん] （ ） ラーメンは おいしいです。",
+        "options": [
+          "に",
+          "の",
+          "を",
+          "へ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[日本|にほん]の ラーメンは おいしいです。",
+        "vietnamese": "Mì ramen của Nhật Bản rất ngon.",
+        "grammarPoint": "N1 の N2 (Sở hữu / Thuộc về)",
+        "explanation": "Trợ từ 「の」 nối hai danh từ với nhau: 「日本のラーメン」 nghĩa là \"mì ramen của Nhật Bản\"."
+      },
+      {
+        "id": "jlptpt-grammar-01-q02",
+        "number": 2,
+        "type": "standard",
+        "prompt": "わたしには きょうだいが [二人|ふたり]います。おとうと（ ）いもうとです。",
+        "options": [
+          "は",
+          "も",
+          "と",
+          "か"
+        ],
+        "correctOption": 3,
+        "fullSentence": "わたしには きょうだいが [二人|ふたり]います。おとうとといもうとです。",
+        "vietnamese": "Tôi có hai người em. Đó là một em trai và một em gái.",
+        "grammarPoint": "N1 と N2 (Liệt kê đầy đủ: và)",
+        "explanation": "Trợ từ 「と」 dùng để nối hai danh từ khi liệt kê đầy đủ: có hai anh chị em, gồm em trai 「と」 (và) em gái."
+      },
+      {
+        "id": "jlptpt-grammar-01-q03",
+        "number": 3,
+        "type": "standard",
+        "prompt": "「[田中|たなか]さん （ ） きのう どこかに[出|で]かけましたか。」 [田中|たなか]「いいえ、いえに いました。」",
+        "options": [
+          "で",
+          "は",
+          "を",
+          "に"
+        ],
+        "correctOption": 2,
+        "fullSentence": "「[田中|たなか]さんは きのう どこかに[出|で]かけましたか。」 [田中|たなか]「いいえ、いえに いました。」",
+        "vietnamese": "\"Anh/Chị Tanaka hôm qua có đi đâu chơi không?\" — Tanaka: \"Không, tôi ở nhà.\"",
+        "grammarPoint": "Trợ từ chủ đề は",
+        "explanation": "Trợ từ 「は」 đánh dấu chủ đề của câu hỏi (người được hỏi đến): \"Anh/Chị Tanaka hôm qua có đi đâu không?\"."
+      },
+      {
+        "id": "jlptpt-grammar-01-q04",
+        "number": 4,
+        "type": "standard",
+        "prompt": "(タクシーで) A「つぎの かどを [右|みぎ] （ ） まがってください。」 B「わかりました。」",
+        "options": [
+          "が",
+          "や",
+          "か",
+          "に"
+        ],
+        "correctOption": 4,
+        "fullSentence": "(タクシーで) A「つぎの かどを [右|みぎ]に まがってください。」 B「わかりました。」",
+        "vietnamese": "(Trên taxi) A: \"Hãy rẽ phải ở góc tiếp theo.\" — B: \"Tôi hiểu rồi.\"",
+        "grammarPoint": "Phương hướng + に + まがる",
+        "explanation": "Phương hướng khi rẽ đi với trợ từ 「に」: 「右にまがってください」 nghĩa là \"xin hãy rẽ phải\"."
+      },
+      {
+        "id": "jlptpt-grammar-01-q05",
+        "number": 5,
+        "type": "standard",
+        "prompt": "きのう、わたしは ひとり（ ） えいがを [見|み]に[行|い]きました。",
+        "options": [
+          "が",
+          "を",
+          "で",
+          "は"
+        ],
+        "correctOption": 3,
+        "fullSentence": "きのう、わたしは ひとりで えいがを [見|み]に[行|い]きました。",
+        "vietnamese": "Hôm qua tôi đã đi xem phim một mình.",
+        "grammarPoint": "Số lượng người + で (Một mình / Cùng bao nhiêu người)",
+        "explanation": "「ひとりで」 nghĩa là \"một mình\": trợ từ 「で」 chỉ số lượng người thực hiện hành động."
+      },
+      {
+        "id": "jlptpt-grammar-01-q06",
+        "number": 6,
+        "type": "standard",
+        "prompt": "[山下|やました]「[今日|きょう] パーティーがありますから、[田中|たなか]さん（ ）[来|き]てください。」 [田中|たなか]「ありがとうございます。」",
+        "options": [
+          "に",
+          "も",
+          "や",
+          "で"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[山下|やました]「[今日|きょう] パーティーがありますから、[田中|たなか]さんも[来|き]てください。」 [田中|たなか]「ありがとうございます。」",
+        "vietnamese": "Yamashita: \"Hôm nay có tiệc nên anh/chị Tanaka cũng hãy đến nhé.\" — Tanaka: \"Cảm ơn bạn.\"",
+        "grammarPoint": "Trợ từ も (Cũng)",
+        "explanation": "「田中さんも」 nghĩa là \"anh/chị Tanaka cũng\", dùng để mời Tanaka đến dự tiệc cùng những người khác."
+      },
+      {
+        "id": "jlptpt-grammar-01-q07",
+        "number": 7,
+        "type": "standard",
+        "prompt": "[田中|たなか]「このぼうしは [山田|やまだ]さん（ ）ですか。」 [山田|やまだ]「はい。」",
+        "options": [
+          "や",
+          "は",
+          "の",
+          "か"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[田中|たなか]「このぼうしは [山田|やまだ]さんのですか。」 [山田|やまだ]「はい。」",
+        "vietnamese": "Tanaka: \"Chiếc mũ này là của anh/chị Yamada phải không?\" — Yamada: \"Vâng.\"",
+        "grammarPoint": "N の (Của ai đó - lược bỏ danh từ)",
+        "explanation": "「山田さんの」 nghĩa là \"của Yamada\", danh từ 「ぼうし」 (chiếc mũ) được lược bỏ sau 「の」 để tránh lặp."
+      },
+      {
+        "id": "jlptpt-grammar-01-q08",
+        "number": 8,
+        "type": "standard",
+        "prompt": "[駅|えき]までタクシーで 1000[円|えん] （ ） です。",
+        "options": [
+          "ぐらい",
+          "など",
+          "ごろ",
+          "も"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[駅|えき]までタクシーで 1000[円|えん]ぐらいです。",
+        "vietnamese": "Đi taxi đến nhà ga hết khoảng 1000 yên.",
+        "grammarPoint": "Số lượng + ぐらい (Khoảng chừng)",
+        "explanation": "「ぐらい」 đi sau số lượng/số tiền để chỉ mức ước lượng (khoảng): \"khoảng 1000 yên\". (「ごろ」 chỉ dùng cho mốc thời gian)."
+      },
+      {
+        "id": "jlptpt-grammar-01-q09",
+        "number": 9,
+        "type": "standard",
+        "prompt": "A「さようなら。」 B「さようなら。また（ ）。」",
+        "options": [
+          "おととい",
+          "[今日|きょう]",
+          "[来週|らいしゅう]",
+          "[今月|こんげつ]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "A「さようなら。」 B「さようなら。また[来週|らいしゅう]。」",
+        "vietnamese": "A: \"Tạm biệt.\" — B: \"Tạm biệt. Hẹn gặp lại tuần sau nhé.\"",
+        "grammarPoint": "また + Thời điểm tương lai (Hẹn gặp lại...)",
+        "explanation": "「また来週」 nghĩa là \"hẹn gặp lại tuần sau\". Sau 「また」 (lại/hẹn gặp lại) cần một mốc thời gian trong tương lai."
+      },
+      {
+        "id": "jlptpt-grammar-01-q10",
+        "number": 10,
+        "type": "standard",
+        "prompt": "わたしの[母|はは]は 50さいです。[父|ちち]は 55さいです。[母|はは]は[父|ちち]（ ） 5さい わかいです。",
+        "options": [
+          "から",
+          "まで",
+          "より",
+          "のほうが"
+        ],
+        "correctOption": 3,
+        "fullSentence": "わたしの[母|はは]は 50さいです。[父|ちち]は 55さいです。[母|はは]は[父|ちち]より 5さい わかいです。",
+        "vietnamese": "Mẹ tôi 50 tuổi. Bố tôi 55 tuổi. Mẹ tôi trẻ hơn bố tôi 5 tuổi.",
+        "grammarPoint": "A は B より 〜 (So sánh hơn)",
+        "explanation": "Mẫu câu 「AはBより〜」 dùng để so sánh A hơn B: 「母は父より5さいわかいです」 (Mẹ trẻ hơn bố 5 tuổi)."
+      },
+      {
+        "id": "jlptpt-grammar-01-q11",
+        "number": 11,
+        "type": "standard",
+        "prompt": "[子|こ]ども「いただきます。」 [母|はは]「あ、[食|た]べる（ ） [手|て]を あらいましょう。」",
+        "options": [
+          "まえに",
+          "のまえに",
+          "あとに",
+          "のあとに"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[子|こ]ども「いただきます。」 [母|はは]「あ、[食|た]べるまえに [手|て]を あらいましょう。」",
+        "vietnamese": "Con: \"Con xin phép ăn ạ.\" — Mẹ: \"À, trước khi ăn hãy rửa tay nào.\"",
+        "grammarPoint": "Vる + まえに (Trước khi làm gì)",
+        "explanation": "Động từ ở thể từ điển kết hợp trực tiếp với 「まえに」 (không có 「の」): 「食べるまえに」 nghĩa là \"trước khi ăn\"."
+      },
+      {
+        "id": "jlptpt-grammar-01-q12",
+        "number": 12,
+        "type": "standard",
+        "prompt": "A「[東京|とうきょう]でも[雪|ゆき]がふりますか。」 B「ええ、ふりますよ。でも、きょねんは あまり（ ） 。」",
+        "options": [
+          "ふりませんでした",
+          "ふりません",
+          "ふりました",
+          "ふります"
+        ],
+        "correctOption": 1,
+        "fullSentence": "A「[東京|とうきょう]でも[雪|ゆき]がふりますか。」 B「ええ、ふりますよ。でも、きょねんは あまりふりませんでした。」",
+        "vietnamese": "A: \"Ở Tokyo cũng có tuyết rơi à?\" — B: \"Ừ, có rơi đấy. Nhưng năm ngoái không rơi nhiều lắm.\"",
+        "grammarPoint": "あまり + Phủ định (Không ... lắm)",
+        "explanation": "Phó từ 「あまり」 luôn đi với động từ phủ định, và vì có 「きょねん」 (năm ngoái) nên phải chia quá khứ phủ định 「ふりませんでした」."
+      },
+      {
+        "id": "jlptpt-grammar-01-q13",
+        "number": 13,
+        "type": "standard",
+        "prompt": "([川|かわ]で) A「[見|み]てください。[小|ちい]さな[魚|さかな]がたくさん （ ） よ。」 B「ほんとうですね。30びきくらいいますね。」",
+        "options": [
+          "およぎます",
+          "およぎません",
+          "およぎました",
+          "およいでいます"
+        ],
+        "correctOption": 4,
+        "fullSentence": "([川|かわ]で) A「[見|み]てください。[小|ちい]さな[魚|さかな]がたくさんおよいでいますよ。」 B「ほんとうですね。30びきくらいいますね。」",
+        "vietnamese": "(Ở bờ sông) A: \"Hãy nhìn kìa. Có rất nhiều cá nhỏ đang bơi đấy.\" — B: \"Thật nhỉ. Có khoảng 30 con đấy.\"",
+        "grammarPoint": "Vています (Hành động đang diễn ra)",
+        "explanation": "Đàn cá đang bơi ngay lúc nói (có 「見てください」 - hãy nhìn kìa), nên dùng thể tiếp diễn 「およいでいます」 (đang bơi)."
+      },
+      {
+        "id": "jlptpt-grammar-01-q14",
+        "number": 14,
+        "type": "standard",
+        "prompt": "[中川|なかがわ]「[山田|やまだ]さんの その カメラは いいですね。どこでかいましたか。」 [山田|やまだ]「いえ、これは [兄|あに]に（ ）。」",
+        "options": [
+          "あげました",
+          "もらいました",
+          "うりました",
+          "かいました"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[中川|なかがわ]「[山田|やまだ]さんの その カメラは いいですね。どこでかいましたか。」 [山田|やまだ]「いえ、これは [兄|あに]にもらいました。」",
+        "vietnamese": "Nakagawa: \"Chiếc máy ảnh đó của anh Yamada đẹp quá. Anh mua ở đâu vậy?\" — Yamada: \"Không, cái này tôi được anh trai tặng.\"",
+        "grammarPoint": "Người に もらいます (Nhận từ ai)",
+        "explanation": "Yamada trả lời 「いえ」 (không phải mua), nên dùng 「兄にもらいました」 (tôi nhận/được tặng từ anh trai)."
+      },
+      {
+        "id": "jlptpt-grammar-01-q15",
+        "number": 15,
+        "type": "standard",
+        "prompt": "たまごりょうりの じょうずな [作|つく]りかたを（ ） [読|よ]みました。",
+        "options": [
+          "[何|なに]に",
+          "[何|なに]も",
+          "[何|なに]かへ",
+          "[何|なに]かで"
+        ],
+        "correctOption": 4,
+        "fullSentence": "たまごりょうりの じょうずな [作|つく]りかたを[何|なに]かで [読|よ]みました。",
+        "vietnamese": "Tôi đã đọc cách nấu món trứng ngon ở đâu đó (trong một cuốn sách hay trang web nào đó).",
+        "grammarPoint": "何かで (Bằng/Ở phương tiện nào đó)",
+        "explanation": "「何かで」 dùng để chỉ phương tiện/nguồn thông tin không rõ cụ thể (sách, báo, mạng...): \"đã đọc trong cái gì đó\"."
+      },
+      {
+        "id": "jlptpt-grammar-01-q16",
+        "number": 16,
+        "type": "standard",
+        "prompt": "([電話|でんわ]で) [本田|ほんだ]「はい、[本田|ほんだ]です。」 [北山|きたやま]「あ、[北山|きたやま][花子|はなこ]です。すみません、（ ）。」 [本田|ほんだ]「はい。ちょっとまってくださいね。」",
+        "options": [
+          "ひろこさんをおねがいします",
+          "ひろこさんをください",
+          "ひろこさんと[話|はな]しますか",
+          "ひろこさんと[話|はな]しませんか"
+        ],
+        "correctOption": 1,
+        "fullSentence": "([電話|でんわ]で) [本田|ほんだ]「はい、[本田|ほんだ]です。」 [北山|きたやま]「あ、[北山|きたやま][花子|はなこ]です。すみません、ひろこさんをおねがいします。」 [本田|ほんだ]「はい。ちょっとまってくださいね。」",
+        "vietnamese": "(Qua điện thoại) Honda: \"Alo, nhà Honda xin nghe.\" — Kitayama: \"À, tôi là Hanako Kitayama. Xin lỗi, cho tôi gặp chị Hiroko ạ.\" — Honda: \"Vâng, xin chờ một chút nhé.\"",
+        "grammarPoint": "〜をお願いします (Cách nói khi gọi điện thoại)",
+        "explanation": "Khi gọi điện thoại muốn gặp ai đó, ta dùng cách nói lịch sự 「〜をおねがいします」 (xin cho tôi gặp ~)."
+      },
+      {
+        "id": "jlptpt-grammar-01-q17",
+        "number": 17,
+        "type": "star",
+        "prompt": "([店|みせ]で) [田中|たなか]「すみません。くだもの _______ _______ …★… _______ か。」 [店|みせ]の[人|ひと]「こちらです。」",
+        "options": [
+          "どこ",
+          "あります",
+          "は",
+          "に"
+        ],
+        "correctOption": 4,
+        "fullSentence": "([店|みせ]で) [田中|たなか]「すみません。くだものはどこにありますか。」 [店|みせ]の[人|ひと]「こちらです。」",
+        "vietnamese": "(Ở cửa hàng) Tanaka: \"Xin lỗi. Trái cây ở đâu vậy ạ?\" — Nhân viên: \"Ở đằng này ạ.\"",
+        "grammarPoint": "N は どこに ありますか",
+        "explanation": "Thứ tự đúng: 3 → 1 → ★4 → 2 (くだものは どこ に あります か). Vị trí tồn tại đi với trợ từ 「に」 trước 「ありますか」, nên vị trí ★ là 「に」."
+      },
+      {
+        "id": "jlptpt-grammar-01-q18",
+        "number": 18,
+        "type": "star",
+        "prompt": "A「[山下|やました]さんは?」 B「となりの へやで _______ _______ …★… _______ して います。」",
+        "options": [
+          "れんしゅう",
+          "の",
+          "ギター",
+          "を"
+        ],
+        "correctOption": 1,
+        "fullSentence": "A「[山下|やました]さんは?」 B「となりの へやで ギターのれんしゅうをしています。」",
+        "vietnamese": "A: \"Anh/Chị Yamashita đâu rồi?\" — B: \"Đang luyện tập đàn guitar ở phòng bên cạnh.\"",
+        "grammarPoint": "N1 の N2 を しています",
+        "explanation": "Thứ tự đúng: 3 → 2 → ★1 → 4 (ギター の れんしゅう を しています). Danh từ 「ギターのれんしゅう」 làm tân ngữ cho 「をしています」, nên vị trí ★ là 「れんしゅう」."
+      },
+      {
+        "id": "jlptpt-grammar-01-q19",
+        "number": 19,
+        "type": "star",
+        "prompt": "A「[会社|かいしゃ] _______ _______ …★… _______ [行|い]っていますか。」 B「わたしは あるいて [行|い]っています。」",
+        "options": [
+          "で",
+          "は",
+          "へ",
+          "[何|なん]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "A「[会社|かいしゃ]へは[何|なん]で[行|い]っていますか。」 B「わたしは あるいて [行|い]っています。」",
+        "vietnamese": "A: \"Bạn đi đến công ty bằng gì vậy?\" — B: \"Tôi đi bộ đến công ty.\"",
+        "grammarPoint": "Địa điểm へは 何で 行きますか",
+        "explanation": "Thứ tự đúng: 3 → 2 → ★4 → 1 (会社 へ は 何 で 行っていますか). Trợ từ 「へは」 nhấn mạnh đích đến, tiếp theo là 「何で」 hỏi phương tiện đi lại, nên vị trí ★ là 「何」."
+      },
+      {
+        "id": "jlptpt-grammar-01-q20",
+        "number": 20,
+        "type": "star",
+        "prompt": "[山田|やまだ]「ジョンさん、しゅくだいは ぜんぶ おわりましたか。」 ジョン「いいえ、まだです。ここ _______ _______ …★… _______ 、さいごの もんだいが むずかしいです。」",
+        "options": [
+          "は",
+          "かんたんでした",
+          "が",
+          "まで"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[山田|やまだ]「ジョンさん、しゅくだいは ぜんぶ おわりましたか。」 ジョン「いいえ、まだです。ここまではかんたんでしたが、さいごの もんだいが むずかしいです。」",
+        "vietnamese": "Yamada: \"John ơi, cậu làm xong hết bài tập chưa?\" — John: \"Chưa, vẫn chưa xong. Đến đây thì dễ nhưng câu cuối cùng khó quá.\"",
+        "grammarPoint": "〜までは〜でしたが、〜 (Tương phản)",
+        "explanation": "Thứ tự đúng: 4 → 1 → ★2 → 3 (ここ まで は かんたんでした が). 「ここまでは」 nghĩa là \"cho đến đây thì\", nối với mệnh đề tương phản bằng 「が」, nên vị trí ★ là 「かんたんでした」."
+      },
+      {
+        "id": "jlptpt-grammar-01-q21",
+        "number": 21,
+        "type": "star",
+        "prompt": "([本屋|ほんや]で) ヤン「わたしは この[本|ほん]を[買|か]います。アンナさんは どんな [本|ほん]がいいですか。」 アンナ「わたしは もう[少|すこ]し _______ _______ …★… _______ が いいです。」",
+        "options": [
+          "[本|ほん]",
+          "かんたんな",
+          "が",
+          "[日本語|にほんご]"
+        ],
+        "correctOption": 2,
+        "fullSentence": "([本屋|ほんや]で) ヤン「わたしは この[本|ほん]を[買|か]います。アンナさんは どんな [本|ほん]がいいですか。」 アンナ「わたしは もう[少|すこ]し[日本語|にほんご]がかんたんな[本|ほん]が いいです。」",
+        "vietnamese": "(Ở hiệu sách) Yan: \"Tôi sẽ mua cuốn sách này. Anna thích cuốn sách thế nào?\" — Anna: \"Tôi muốn cuốn sách có tiếng Nhật đơn giản hơn một chút.\"",
+        "grammarPoint": "Mệnh đề định ngữ (N が Aな N)",
+        "explanation": "Thứ tự đúng: 4 → 3 → ★2 → 1 (日本語 が かんたんな 本 がいいです). Mệnh đề 「日本語がかんたんな」 bổ nghĩa cho danh từ 「本」, nên vị trí ★ là 「かんたんな」."
+      },
+      {
+        "id": "jlptpt-grammar-01-q22",
+        "number": 22,
+        "type": "cloze",
+        "prompt": "（22）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "[行|い]くから",
+          "[行|い]ってから",
+          "[来|く]るから",
+          "[来|き]てから"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[日本|にほん]に[来|き]てから、いろいろな[店|みせ]で[食|た]べました。",
+        "vietnamese": "Sau khi đến Nhật Bản, tôi đã ăn ở nhiều quán khác nhau.",
+        "grammarPoint": "Vてから (Sau khi làm gì)",
+        "explanation": "Ken hiện đang ở Nhật nên dùng động từ 「来る」 (đến) thay vì 「行く」. 「来てから」 nghĩa là \"sau khi/kể từ khi đến Nhật\"."
+      },
+      {
+        "id": "jlptpt-grammar-01-q23",
+        "number": 23,
+        "type": "cloze",
+        "prompt": "（23）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "[行|い]きましたか",
+          "[行|い]きませんか",
+          "[行|い]っていましたか",
+          "[行|い]っていませんか"
+        ],
+        "correctOption": 2,
+        "fullSentence": "すしが すきな[人|ひと]は、いっしょに[行|い]きませんか。",
+        "vietnamese": "Những bạn thích sushi, cùng đi với mình nhé?",
+        "grammarPoint": "いっしょに Vませんか (Lời mời rủ)",
+        "explanation": "Ken mời các bạn cùng thích sushi đi ăn cùng: 「いっしょに行きませんか」 (cùng đi nhé / đi cùng không?)."
+      },
+      {
+        "id": "jlptpt-grammar-01-q24",
+        "number": 24,
+        "type": "cloze",
+        "prompt": "（24）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "か",
+          "と",
+          "の",
+          "は"
+        ],
+        "correctOption": 4,
+        "fullSentence": "えきの ちかくの [本屋|ほんや]は [大|おお]きい お[店|みせ]です。",
+        "vietnamese": "Hiệu sách gần nhà ga là một cửa hàng lớn.",
+        "grammarPoint": "Trợ từ chủ đề は",
+        "explanation": "Trợ từ 「は」 đánh dấu chủ ngữ/chủ đề của câu: 「本屋は大きいお店です」 (Hiệu sách là một cửa hàng lớn)."
+      },
+      {
+        "id": "jlptpt-grammar-01-q25",
+        "number": 25,
+        "type": "cloze",
+        "prompt": "（25）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "います",
+          "[読|よ]みます",
+          "あります",
+          "します"
+        ],
+        "correctOption": 3,
+        "fullSentence": "わたしの[国|くに]のもあります。",
+        "vietnamese": "Sách của nước tôi cũng có.",
+        "grammarPoint": "N も あります (Tồn tại đồ vật)",
+        "explanation": "Cửa hàng bán sách nước ngoài và sách của nước Minji cũng có: dùng 「あります」 cho sự tồn tại của đồ vật (sách)."
+      },
+      {
+        "id": "jlptpt-grammar-01-q26",
+        "number": 26,
+        "type": "cloze",
+        "prompt": "（26）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "だから",
+          "では",
+          "それから",
+          "でも"
+        ],
+        "correctOption": 1,
+        "fullSentence": "だから、[本|ほん]は いつも えきの ちかくの[本屋|ほんや]で[買|か]います。",
+        "vietnamese": "Vì vậy, tôi luôn mua sách ở hiệu sách gần nhà ga.",
+        "grammarPoint": "Liên từ だから (Vì vậy / Do đó)",
+        "explanation": "Sau khi liệt kê các lý do thích hiệu sách (lớn, có sách nước ngoài, có nhiều sách nấu ăn), Minji đưa ra kết quả nên dùng 「だから」 (vì vậy)."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-grammar-02",
+    "skill": "grammar",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 2,
+    "title": "Bộ 02",
+    "sourceTitle": "JLPT N5 Practice Test 2 — Grammar",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/2/grammar",
+    "passage": {
+      "questionNumbers": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "title": "Đoạn văn điền từ (Câu 20 – Câu 24)",
+      "instruction": "Chọn đáp án đúng nhất điền vào chỗ trống （20）～（24） trong đoạn văn sau:",
+      "paragraphs": [
+        "[学校|がっこう]の[近|ちか]くに（20）スーパーができました。[日曜日|にちようび]、わたしは[木村|きむら]さんといっしょに そこ（21）[買|か]い[物|もの]に [行|い]きました。とても [広|ひろ]いスーパーです。わたしは ノートを [二冊|にさつ]と ボールペンを 10[本|ほん] [買|か]いました。[木村|きむら]さんも ボールペンを 5[本|ほん][買|か]いました。ノートは[買|か]いませんでした。",
+        "それから、（22）。わたしは [小説|しょうせつ]を 2[冊|さつ][買|か]いました。みんな ベストセラーです。（23）。わたしは [高校|こうこう]のときは よく [小説|しょうせつ]を [読|よ]みました。[週|しゅう]に [五冊|ごさつ]（24）でした。[今|いま]は あまり [時間|じかん]が ありません。[一|いっ]ヶ[月|げつ]に 2[冊|さつ]ぐらい [読|よ]みます。[今日|きょう]は [買|か]い[物|もの]を たくさん しました。"
+      ],
+      "vietnamese": [
+        "Gần trường học mới có một siêu thị （20）. Chủ nhật, tôi đã cùng anh/chị Kimura đi mua sắm （21） đó. Đó là một siêu thị rất rộng. Tôi đã mua 2 quyển vở và 10 cây bút bi. Anh/Chị Kimura cũng mua 5 cây bút bi, nhưng không mua vở.",
+        "Sau đó, （22）. Tôi đã mua 2 cuốn tiểu thuyết. Tất cả đều là sách bán chạy. （23）. Hồi cấp 3 tôi rất hay đọc tiểu thuyết, khoảng （24） 5 cuốn một tuần. Bây giờ tôi không có nhiều thời gian lắm, nên chỉ đọc khoảng 2 cuốn một tháng. Hôm nay tôi đã mua sắm rất nhiều."
+      ]
+    },
+    "questions": [
+      {
+        "id": "jlptpt-grammar-02-q01",
+        "number": 1,
+        "type": "standard",
+        "prompt": "りんご _______ [三|みっ]つ かいました。",
+        "options": [
+          "の",
+          "に",
+          "が",
+          "を"
+        ],
+        "correctOption": 4,
+        "fullSentence": "りんごを[三|みっ]つかいました。",
+        "vietnamese": "Tôi đã mua 3 quả táo.",
+        "grammarPoint": "N を + Lượng từ + V",
+        "explanation": "Danh từ 「りんご」 là tân ngữ trực tiếp của động từ 「かいました」 nên dùng trợ từ 「を」; lượng từ 「三つ」 đứng ngay trước động từ."
+      },
+      {
+        "id": "jlptpt-grammar-02-q02",
+        "number": 2,
+        "type": "standard",
+        "prompt": "ひこうきと しんかんせんと、 _______ が [速|はや]いですか。",
+        "options": [
+          "どれ",
+          "どの",
+          "どこ",
+          "どちら"
+        ],
+        "correctOption": 4,
+        "fullSentence": "ひこうきと しんかんせんと、どちらが [速|はや]いですか。",
+        "vietnamese": "Giữa máy bay và tàu Shinkansen, cái nào nhanh hơn?",
+        "grammarPoint": "A と B と、どちらが 〜 か (So sánh 2 đối tượng)",
+        "explanation": "Khi so sánh giữa hai đối tượng (máy bay và tàu Shinkansen), ta dùng từ để hỏi 「どちら」 (cái nào)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q03",
+        "number": 3,
+        "type": "standard",
+        "prompt": "おなかが いたいですから、はんぶん _______ [食|た]べました。",
+        "options": [
+          "だけ",
+          "しか",
+          "も",
+          "と"
+        ],
+        "correctOption": 1,
+        "fullSentence": "おなかが いたいですから、はんぶんだけ [食|た]べました。",
+        "vietnamese": "Vì bị đau bụng nên tôi chỉ ăn một nửa.",
+        "grammarPoint": "N だけ + Khẳng định (Chỉ)",
+        "explanation": "「はんぶんだけ食べました」 (chỉ ăn một nửa) phù hợp với câu khẳng định. (「しか」 luôn phải đi với động từ phủ định)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q04",
+        "number": 4,
+        "type": "standard",
+        "prompt": "[今日|きょう]のテストは _______ なかったです。",
+        "options": [
+          "むずかし",
+          "むずかしい",
+          "むずかしくて",
+          "むずかしく"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[今日|きょう]のテストは むずかしくなかったです。",
+        "vietnamese": "Bài kiểm tra hôm nay đã không khó.",
+        "grammarPoint": "Tính từ đuôi い (Quá khứ phủ định: 〜くなかったです)",
+        "explanation": "Tính từ đuôi い chia quá khứ phủ định bằng cách bỏ 「い」 thêm 「くなかったです」: 「むずかしくなかったです」."
+      },
+      {
+        "id": "jlptpt-grammar-02-q05",
+        "number": 5,
+        "type": "standard",
+        "prompt": "わたしの [部屋|へや]は あまり _______ 。",
+        "options": [
+          "きれくないです",
+          "きれいじゃありません",
+          "きれいありません",
+          "きれくありません"
+        ],
+        "correctOption": 2,
+        "fullSentence": "わたしの [部屋|へや]は あまり きれいじゃありません。",
+        "vietnamese": "Phòng của tôi không sạch sẽ lắm.",
+        "grammarPoint": "Tính từ đuôi な (Phủ định: 〜じゃありません)",
+        "explanation": "「きれい」 là tính từ đuôi な (không phải đuôi い), nên dạng phủ định là 「きれいじゃありません」, kết hợp với 「あまり」 (không ... lắm)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q06",
+        "number": 6,
+        "type": "standard",
+        "prompt": "ご[飯|はん]を _______ から、お[風呂|ふろ]に [入|はい]ります。",
+        "options": [
+          "たべます",
+          "たべ",
+          "たべて",
+          "たべません"
+        ],
+        "correctOption": 3,
+        "fullSentence": "ご[飯|はん]を たべてから、お[風呂|ふろ]に [入|はい]ります。",
+        "vietnamese": "Sau khi ăn cơm, tôi đi tắm.",
+        "grammarPoint": "Vてから (Sau khi làm V)",
+        "explanation": "Mẫu câu 「Vてから」 diễn tả trình tự hành động (sau khi làm V1 thì làm V2): 「たべてから」 (sau khi ăn)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q07",
+        "number": 7,
+        "type": "standard",
+        "prompt": "「あさ」という かんじの _______ を [教|おし]えてください。",
+        "options": [
+          "かきかた",
+          "かきたい",
+          "かきもの",
+          "かくかた"
+        ],
+        "correctOption": 1,
+        "fullSentence": "「あさ」という かんじの かきかたを [教|おし]えてください。",
+        "vietnamese": "Xin hãy chỉ cho tôi cách viết chữ Hán \"asa\".",
+        "grammarPoint": "Vます (bỏ ます) + かた (Cách làm gì)",
+        "explanation": "Thể ます bỏ 「ます」 cộng với 「かた」 nghĩa là \"cách làm\": 「かきかた」 (cách viết)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q08",
+        "number": 8,
+        "type": "standard",
+        "prompt": "こんど あなたと あう[日|ひ]は _______ に しますか。",
+        "options": [
+          "いくつ",
+          "いつ",
+          "どう",
+          "いかが"
+        ],
+        "correctOption": 2,
+        "fullSentence": "こんど あなたと あう[日|ひ]は いつに しますか。",
+        "vietnamese": "Ngày gặp bạn lần tới chúng ta chọn khi nào đây?",
+        "grammarPoint": "N に します (Quyết định chọn)",
+        "explanation": "「いつにしますか」 nghĩa là \"chọn khi nào / để khi nào?\". 「いつ」 (khi nào) dùng để hỏi thời điểm gặp mặt."
+      },
+      {
+        "id": "jlptpt-grammar-02-q09",
+        "number": 9,
+        "type": "standard",
+        "prompt": "[食事|しょくじ]のまえには かならず [手|て]を _______ なければなりません。",
+        "options": [
+          "[洗|あら]う",
+          "[洗|あら]い",
+          "[洗|あら]わ",
+          "[洗|あら]おう"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[食事|しょくじ]のまえには かならず [手|て]を [洗|あら]わなければなりません。",
+        "vietnamese": "Trước bữa ăn nhất định phải rửa tay.",
+        "grammarPoint": "Vない (bỏ ない) + なければなりません (Phải làm gì)",
+        "explanation": "Mẫu 「〜なければなりません」 (phải) nối với gốc thể ない: 「洗う」 chuyển sang thể ない là 「洗わない」, bỏ 「ない」 được 「洗わなければなりません」."
+      },
+      {
+        "id": "jlptpt-grammar-02-q10",
+        "number": 10,
+        "type": "standard",
+        "prompt": "わたしは いつも _______ まえに はを みがきます。",
+        "options": [
+          "ねる",
+          "ねて",
+          "ねます",
+          "ねた"
+        ],
+        "correctOption": 1,
+        "fullSentence": "わたしは いつも ねるまえに はを みがきます。",
+        "vietnamese": "Tôi luôn đánh răng trước khi ngủ.",
+        "grammarPoint": "Vる + まえに (Trước khi làm gì)",
+        "explanation": "Trước 「まえに」, động từ luôn chia ở thể từ điển (nguyên mẫu): 「ねるまえに」 (trước khi đi ngủ)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q11",
+        "number": 11,
+        "type": "standard",
+        "prompt": "ストーブを つけて へやを [暖|あたた]かく _______ 。",
+        "options": [
+          "なりました",
+          "しました",
+          "いました",
+          "ありました"
+        ],
+        "correctOption": 2,
+        "fullSentence": "ストーブを つけて へやを [暖|あたた]かくしました。",
+        "vietnamese": "Tôi bật máy sưởi làm cho căn phòng ấm lên.",
+        "grammarPoint": "N を + Aい(く) + する (Làm cho trở nên...)",
+        "explanation": "Tính từ đuôi い bỏ 「い」 thêm 「くする」 mang nghĩa chủ động \"làm cho ~\": 「へやを暖かくしました」 (làm cho căn phòng ấm lên). (「なる」 đi với trợ từ 「が」)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q12",
+        "number": 12,
+        "type": "standard",
+        "prompt": "A「[住所|じゅうしょ]は _______ いいですか。」 B「いいえ、お[願|ねが]い します。」",
+        "options": [
+          "[書|か]かなくては",
+          "[書|か]かなくても",
+          "[書|か]かない",
+          "[書|か]かないで"
+        ],
+        "correctOption": 2,
+        "fullSentence": "A「[住所|じゅうしょ]は [書|か]かなくてもいいですか。」 B「いいえ、お[願|ねが]い します。」",
+        "vietnamese": "A: \"Địa chỉ không viết cũng được chứ?\" — B: \"Không, xin hãy viết giúp ạ.\"",
+        "grammarPoint": "Vなくてもいいですか (Không làm cũng được không?)",
+        "explanation": "「書かなくてもいいですか」 dùng để hỏi \"không viết cũng được chứ?\". Người B trả lời \"Không, xin hãy viết\"."
+      },
+      {
+        "id": "jlptpt-grammar-02-q13",
+        "number": 13,
+        "type": "standard",
+        "prompt": "[危|あぶ]ないから、そんなことを _______ いけません。",
+        "options": [
+          "しては",
+          "しないで",
+          "しても",
+          "しなくては"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[危|あぶ]ないから、そんなことを してはいけません。",
+        "vietnamese": "Vì nguy hiểm nên không được làm việc như thế.",
+        "grammarPoint": "Vてはいけません (Không được phép làm gì)",
+        "explanation": "Mẫu câu cấm đoán 「Vてはいけません」 (không được làm gì): 「そんなことをしてはいけません」 (không được làm chuyện như vậy)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q14",
+        "number": 14,
+        "type": "standard",
+        "prompt": "[留学|りゅうがく] _______ [日本語|にほんご]が だんだん じょうずに なりました。",
+        "options": [
+          "して",
+          "した",
+          "になって",
+          "あって"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[留学|りゅうがく]して [日本語|にほんご]が だんだん じょうずに なりました。",
+        "vietnamese": "Nhờ đi du học mà tiếng Nhật của tôi dần trở nên giỏi hơn.",
+        "grammarPoint": "Vて (Nối nguyên nhân - kết quả)",
+        "explanation": "Động từ thể て dùng để nối hành động/nguyên nhân với kết quả: 「留学して、日本語がじょうずになりました」 (Đi du học nên tiếng Nhật đã giỏi lên)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q15",
+        "number": 15,
+        "type": "star",
+        "prompt": "[学校|がっこう]まで _______ _______ …★… _______ 。",
+        "options": [
+          "バス",
+          "かよって",
+          "います",
+          "で"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[学校|がっこう]までバスでかよっています。",
+        "vietnamese": "Tôi đi học hằng ngày đến trường bằng xe buýt.",
+        "grammarPoint": "Phương tiện で + Vています",
+        "explanation": "Thứ tự đúng: 1 → 4 → ★2 → 3 (バス で かよって います). Trợ từ 「で」 chỉ phương tiện đi lại, kết hợp với 「かよっています」 (đi lại thường xuyên), nên vị trí ★ là 「かよって」."
+      },
+      {
+        "id": "jlptpt-grammar-02-q16",
+        "number": 16,
+        "type": "star",
+        "prompt": "[日本|にほん]の カメラは _______ …★… _______ _______ おおい。",
+        "options": [
+          "もの",
+          "いい",
+          "が",
+          "[安|やす]くて"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[日本|にほん]の カメラは [安|やす]くていいものがおおい。",
+        "vietnamese": "Máy ảnh của Nhật Bản có nhiều loại vừa rẻ vừa tốt.",
+        "grammarPoint": "A1くて + A2 + N が おおい",
+        "explanation": "Thứ tự đúng: 4 → ★2 → 1 → 3 (安くて いい もの が おおい). Hai tính từ nối nhau bằng thể て 「安くていい」 để bổ nghĩa cho danh từ 「もの」, nên vị trí ★ là 「いい」."
+      },
+      {
+        "id": "jlptpt-grammar-02-q17",
+        "number": 17,
+        "type": "star",
+        "prompt": "[弟|おとうと]は いつも …★… _______ _______ _______ います。",
+        "options": [
+          "あかるい",
+          "で",
+          "[声|こえ]",
+          "[笑|わら]って"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[弟|おとうと]は いつも あかるい[声|こえ]で[笑|わら]っています。",
+        "vietnamese": "Em trai tôi lúc nào cũng cười với giọng nói vui vẻ.",
+        "grammarPoint": "Aい + N で + Vています",
+        "explanation": "Thứ tự đúng: ★1 → 3 → 2 → 4 (あかるい 声 で 笑って います). Tính từ 「あかるい」 bổ nghĩa trực tiếp cho 「声」, theo sau là 「で笑っています」, nên vị trí ★ là 「あかるい」."
+      },
+      {
+        "id": "jlptpt-grammar-02-q18",
+        "number": 18,
+        "type": "star",
+        "prompt": "ちちは _______ _______ …★… _______ しています。",
+        "options": [
+          "せんせい",
+          "の",
+          "だいがく",
+          "を"
+        ],
+        "correctOption": 1,
+        "fullSentence": "ちちは だいがくのせんせいをしています。",
+        "vietnamese": "Bố tôi đang làm giảng viên đại học.",
+        "grammarPoint": "Nghề nghiệp を しています",
+        "explanation": "Thứ tự đúng: 3 → 2 → ★1 → 4 (だいがく の せんせい を しています). Mẫu 「Nをしています」 diễn tả nghề nghiệp, nên vị trí ★ là 「せんせい」."
+      },
+      {
+        "id": "jlptpt-grammar-02-q19",
+        "number": 19,
+        "type": "star",
+        "prompt": "[自転車|じてんしゃ]に[乗|の]って …★… _______ _______ _______ [行|い]きたい。",
+        "options": [
+          "[遠|とお]い",
+          "ところ",
+          "へ",
+          "どこか"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[自転車|じてんしゃ]に[乗|の]って どこか[遠|とお]いところへ[行|い]きたい。",
+        "vietnamese": "Tôi muốn đạp xe đi đến một nơi nào đó thật xa.",
+        "grammarPoint": "どこか + Aい + ところへ (Một nơi nào đó...)",
+        "explanation": "Thứ tự đúng: ★4 → 1 → 2 → 3 (どこか 遠い ところ へ 行きたい). 「どこか」 (đâu đó) đứng trước cụm danh từ 「遠いところへ」, nên vị trí ★ là 「どこか」."
+      },
+      {
+        "id": "jlptpt-grammar-02-q20",
+        "number": 20,
+        "type": "cloze",
+        "prompt": "（20）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "[新|あたら]し",
+          "[新|あたら]しな",
+          "[新|あたら]しい",
+          "[新|あたら]しく"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[学校|がっこう]の[近|ちか]くに[新|あたら]しいスーパーができました。",
+        "vietnamese": "Gần trường học mới có một siêu thị mới mở.",
+        "grammarPoint": "Tính từ đuôi い + Danh từ",
+        "explanation": "Tính từ đuôi い giữ nguyên đuôi 「い」 khi bổ nghĩa trực tiếp cho danh từ: 「新しいスーパー」 (siêu thị mới)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q21",
+        "number": 21,
+        "type": "cloze",
+        "prompt": "（21）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "で",
+          "から",
+          "を",
+          "へ"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[日曜日|にちようび]、わたしは[木村|きむら]さんといっしょに そこへ[買|か]い[物|もの]に [行|い]きました。",
+        "vietnamese": "Chủ nhật, tôi đã cùng anh/chị Kimura đến đó để mua sắm.",
+        "grammarPoint": "Địa điểm へ 行きます (Hướng di chuyển)",
+        "explanation": "Đi với động từ di chuyển 「行きました」, địa điểm đích dùng trợ từ 「へ」: 「そこへ買い物に行きました」 (đi đến đó để mua sắm)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q22",
+        "number": 22,
+        "type": "cloze",
+        "prompt": "（22）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "わたしたちは [本屋|ほんや]へ [行|い]きます。",
+          "わたしたちは [本屋|ほんや]へ [行|い]きません。",
+          "わたしたちは [本屋|ほんや]へ [行|い]きました。",
+          "わたしたちは [本屋|ほんや]へ [行|い]きませんでした。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "それから、わたしたちは [本屋|ほんや]へ [行|い]きました。",
+        "vietnamese": "Sau đó, chúng tôi đã đi đến hiệu sách.",
+        "grammarPoint": "Thì quá khứ khẳng định (Vました)",
+        "explanation": "Cả đoạn văn đang kể lại chuyện đã xảy ra vào Chủ nhật, và câu sau nói đã mua 2 cuốn tiểu thuyết, nên phải chọn quá khứ khẳng định 「行きました」."
+      },
+      {
+        "id": "jlptpt-grammar-02-q23",
+        "number": 23,
+        "type": "cloze",
+        "prompt": "（23）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "680[円|えん]かしました。",
+          "680[円|えん]なくしました。",
+          "680[円|えん]かいました。",
+          "680[円|えん]かかりました。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "680[円|えん]かかりました。",
+        "vietnamese": "Đã tốn hết 680 yên.",
+        "grammarPoint": "Số tiền + かかります (Tốn bao nhiêu tiền)",
+        "explanation": "「680円かかりました」 nghĩa là \"đã tốn 680 yên\", dùng để nói chi phí mua 2 cuốn tiểu thuyết. (かす: cho mượn, なくす: làm mất)."
+      },
+      {
+        "id": "jlptpt-grammar-02-q24",
+        "number": 24,
+        "type": "cloze",
+        "prompt": "（24）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "ぐらい",
+          "ころ",
+          "あまり",
+          "やく"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[週|しゅう]に [五冊|ごさつ]ぐらいでした。",
+        "vietnamese": "Khoảng 5 cuốn một tuần.",
+        "grammarPoint": "Số lượng + ぐらい (Khoảng)",
+        "explanation": "「ぐらい」 đứng sau số lượng để diễn tả ước lượng: 「週に五冊ぐらい」 (khoảng 5 cuốn mỗi tuần). (「やく」 đứng trước số lượng, 「ころ」 đi với mốc thời gian)."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-grammar-03",
+    "skill": "grammar",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 3,
+    "title": "Bộ 03",
+    "sourceTitle": "JLPT N5 Practice Test 3 — Grammar",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/3/grammar",
+    "passage": {
+      "questionNumbers": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": "Đoạn văn điền từ (Câu 22 – Câu 26)",
+      "instruction": "Chọn đáp án đúng nhất điền vào chỗ trống （22）～（26） trong đoạn văn sau:",
+      "paragraphs": [
+        "[私|わたし]は[毎朝|まいあさ]、（22）を[食|た]べます。[今日|きょう]はパンと[卵|たまご]を[食|た]べました。[学校|がっこう]に[行|い]く[前|まえ]に、（23）をします。[学校|がっこう]は[家|いえ]から[近|ちか]いので、（24）で[行|い]きます。",
+        "[学校|がっこう]で[日本語|にほんご]を[勉強|べんきょう]します。[授業|じゅぎょう]が[終|お]わったら、[友達|ともだち]と[一緒|いっしょ]に（25）に[行|い]きます。[家|いえ]に[帰|かえ]った[後|あと]、（26）をして、お[風呂|ふろ]に[入|はい]ります。"
+      ],
+      "vietnamese": [
+        "Mỗi sáng tôi đều ăn （22）. Hôm nay tôi đã ăn bánh mì và trứng. Trước khi đến trường, tôi （23）. Vì trường học gần nhà nên tôi đi bằng （24）.",
+        "Ở trường tôi học tiếng Nhật. Sau khi kết thúc giờ học, tôi cùng bạn bè đi đến （25）. Sau khi về nhà, tôi làm （26） rồi đi tắm."
+      ]
+    },
+    "questions": [
+      {
+        "id": "jlptpt-grammar-03-q01",
+        "number": 1,
+        "type": "standard",
+        "prompt": "わたしは まいにち _______ がっこうに いきます。",
+        "options": [
+          "バスを",
+          "バスの",
+          "バスで",
+          "バスに"
+        ],
+        "correctOption": 3,
+        "fullSentence": "わたしは まいにち バスで がっこうに いきます。",
+        "vietnamese": "Hằng ngày tôi đi học bằng xe buýt.",
+        "grammarPoint": "Phương tiện + で + 行きます",
+        "explanation": "Trợ từ 「で」 dùng sau phương tiện giao thông: 「バスでがっこうにいきます」 (đi đến trường bằng xe buýt)."
+      },
+      {
+        "id": "jlptpt-grammar-03-q02",
+        "number": 2,
+        "type": "standard",
+        "prompt": "さむいです _______ 、コートを きます。",
+        "options": [
+          "まで",
+          "で",
+          "に",
+          "から"
+        ],
+        "correctOption": 4,
+        "fullSentence": "さむいですから、コートを きます。",
+        "vietnamese": "Vì trời lạnh nên tôi mặc áo khoác.",
+        "grammarPoint": "〜から (Nguyên nhân: vì... nên...)",
+        "explanation": "「から」 đứng sau mệnh đề nguyên nhân: 「さむいですから、コートをきます」 (Vì lạnh nên tôi mặc áo khoác)."
+      },
+      {
+        "id": "jlptpt-grammar-03-q03",
+        "number": 3,
+        "type": "standard",
+        "prompt": "「あなたは どこ _______ ほんを よみますか。」 [田中|たなか]「わたしは いえで よみます。」",
+        "options": [
+          "で",
+          "に",
+          "を",
+          "へ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "「あなたは どこで ほんを よみますか。」 [田中|たなか]「わたしは いえで よみます。」",
+        "vietnamese": "\"Bạn đọc sách ở đâu?\" — Tanaka: \"Tôi đọc ở nhà.\"",
+        "grammarPoint": "Địa điểm + で + Hành động",
+        "explanation": "Trợ từ 「で」 chỉ nơi diễn ra hành động (đọc sách). Câu trả lời là 「いえでよみます」 nên câu hỏi là 「どこでよみますか」."
+      },
+      {
+        "id": "jlptpt-grammar-03-q04",
+        "number": 4,
+        "type": "standard",
+        "prompt": "（スーパーで）A「あの たなから パンを _______ ください。」 B「わかりました。」",
+        "options": [
+          "おいて",
+          "とって",
+          "あけて",
+          "しめて"
+        ],
+        "correctOption": 2,
+        "fullSentence": "（スーパーで）A「あの たなから パンを とって ください。」 B「わかりました。」",
+        "vietnamese": "(Ở siêu thị) A: \"Hãy lấy giúp tôi bánh mì từ cái kệ kia.\" — B: \"Tôi hiểu rồi.\"",
+        "grammarPoint": "Từ vựng động từ thể て + ください",
+        "explanation": "「とる」 nghĩa là lấy/đưa cho: 「パンをとってください」 (Hãy lấy giúp tôi bánh mì). Các đáp án khác là đặt xuống, mở ra, đóng lại."
+      },
+      {
+        "id": "jlptpt-grammar-03-q05",
+        "number": 5,
+        "type": "standard",
+        "prompt": "[田中|たなか]さんは いつも _______ を [入|い]れて コーヒーを のみます。",
+        "options": [
+          "くつ",
+          "ほん",
+          "さとう",
+          "すし"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[田中|たなか]さんは いつも さとうを [入|い]れて コーヒーを のみます。",
+        "vietnamese": "Anh/Chị Tanaka luôn cho đường vào rồi uống cà phê.",
+        "grammarPoint": "N を 入れて (Cho vào rồi...)",
+        "explanation": "Ngữ cảnh uống cà phê nên từ phù hợp để cho vào là 「さとう」 (đường): 「さとうを入れてコーヒーをのみます」."
+      },
+      {
+        "id": "jlptpt-grammar-03-q06",
+        "number": 6,
+        "type": "standard",
+        "prompt": "[山田|やまだ]「[明日|あした]、[映画|えいが]を[見|み] _______ いきませんか。」 [田中|たなか]「はい、いきましょう。」",
+        "options": [
+          "に",
+          "を",
+          "で",
+          "へ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[山田|やまだ]「[明日|あした]、[映画|えいが]を[見|み]に いきませんか。」 [田中|たなか]「はい、いきましょう。」",
+        "vietnamese": "Yamada: \"Ngày mai cùng đi xem phim nhé?\" — Tanaka: \"Ừ, đi thôi.\"",
+        "grammarPoint": "Vます (bỏ ます) + に + 行く (Đi để làm gì)",
+        "explanation": "Thể ます bỏ 「ます」 + 「に」 + 「行く」 diễn tả mục đích di chuyển: 「映画を見にいきませんか」 (cùng đi xem phim nhé?)."
+      },
+      {
+        "id": "jlptpt-grammar-03-q07",
+        "number": 7,
+        "type": "standard",
+        "prompt": "[佐藤|さとう]「この かばんは あなた _______ ですか。」 あなた「いいえ、ちがいます。」",
+        "options": [
+          "の",
+          "に",
+          "を",
+          "で"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[佐藤|さとう]「この かばんは あなたのですか。」 あなた「いいえ、ちがいます。」",
+        "vietnamese": "Sato: \"Chiếc cặp này là của bạn phải không?\" — Bạn: \"Không, không phải đâu.\"",
+        "grammarPoint": "N の (Của ai đó)",
+        "explanation": "「あなたの」 nghĩa là \"của bạn\" (lược bỏ danh từ 「かばん」 phía sau): \"Chiếc cặp này là của bạn phải không?\"."
+      },
+      {
+        "id": "jlptpt-grammar-03-q08",
+        "number": 8,
+        "type": "standard",
+        "prompt": "あの[木|き]の[下|した]に ねこが _______ 。",
+        "options": [
+          "いきます",
+          "います",
+          "ありません",
+          "たべます"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あの[木|き]の[下|した]に ねこが います。",
+        "vietnamese": "Dưới gốc cây kia có một con mèo.",
+        "grammarPoint": "Địa điểm に + Sinh vật が います",
+        "explanation": "Mèo là động vật (sinh vật sống) nên dùng động từ tồn tại 「います」: 「木の下にねこがいます」."
+      },
+      {
+        "id": "jlptpt-grammar-03-q09",
+        "number": 9,
+        "type": "standard",
+        "prompt": "A「たんじょうび おめでとう。」 B「ありがとう、プレゼントを _______ 。」",
+        "options": [
+          "ききました",
+          "みました",
+          "もらいました",
+          "かいました"
+        ],
+        "correctOption": 3,
+        "fullSentence": "A「たんじょうび おめでとう。」 B「ありがとう、プレゼントを もらいました。」",
+        "vietnamese": "A: \"Chúc mừng sinh nhật.\" — B: \"Cảm ơn nhé, tôi đã nhận được quà rồi.\"",
+        "grammarPoint": "N を もらいます (Nhận được)",
+        "explanation": "Trong dịp sinh nhật, hành động phù hợp khi cảm ơn là 「プレゼントをもらいました」 (đã nhận được quà)."
+      },
+      {
+        "id": "jlptpt-grammar-03-q10",
+        "number": 10,
+        "type": "standard",
+        "prompt": "ねこは [木|き]の[上|うえ] _______ います。",
+        "options": [
+          "で",
+          "を",
+          "が",
+          "に"
+        ],
+        "correctOption": 4,
+        "fullSentence": "ねこは [木|き]の[上|うえ]に います。",
+        "vietnamese": "Con mèo đang ở trên cây.",
+        "grammarPoint": "Địa điểm に います (Vị trí tồn tại)",
+        "explanation": "Vị trí tồn tại đi với động từ 「います」 dùng trợ từ 「に」: 「木の上にいます」 (ở trên cây)."
+      },
+      {
+        "id": "jlptpt-grammar-03-q11",
+        "number": 11,
+        "type": "standard",
+        "prompt": "[先生|せんせい]「みんな、[教科書|きょうかしょ]を _______ ください。」 [学生|がくせい]「はい、[先生|せんせい]。」",
+        "options": [
+          "[開|あ]けて",
+          "[食|た]べて",
+          "[飲|の]んで",
+          "[書|か]いて"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[先生|せんせい]「みんな、[教科書|きょうかしょ]を [開|あ]けて ください。」 [学生|がくせい]「はい、[先生|せんせい]。」",
+        "vietnamese": "Giáo viên: \"Cả lớp hãy mở sách giáo khoa ra nào.\" — Học sinh: \"Vâng, thưa thầy/cô.\"",
+        "grammarPoint": "Vて ください (Yêu cầu lịch sự)",
+        "explanation": "Giáo viên yêu cầu học sinh mở sách giáo khoa: 「教科書を開けてください」 (Hãy mở sách giáo khoa ra)."
+      },
+      {
+        "id": "jlptpt-grammar-03-q12",
+        "number": 12,
+        "type": "standard",
+        "prompt": "A「[日曜日|にちようび]に[何|なに]をしましたか。」 B「[友|とも]だちと うみへ _______ 。」",
+        "options": [
+          "[行|い]きます",
+          "[行|い]きました",
+          "[行|い]きません",
+          "[行|い]きませんでした"
+        ],
+        "correctOption": 2,
+        "fullSentence": "A「[日曜日|にちようび]に[何|なに]をしましたか。」 B「[友|とも]だちと うみへ [行|い]きました。」",
+        "vietnamese": "A: \"Chủ nhật bạn đã làm gì?\" — B: \"Tôi đã đi biển cùng bạn bè.\"",
+        "grammarPoint": "Thì quá khứ (Vました)",
+        "explanation": "Câu hỏi dùng thì quá khứ 「何をしましたか」 (đã làm gì), nên câu trả lời cũng chia quá khứ 「行きました」 (đã đi)."
+      },
+      {
+        "id": "jlptpt-grammar-03-q13",
+        "number": 13,
+        "type": "standard",
+        "prompt": "([学校|がっこう]で) A「[先生|せんせい]が[教室|きょうしつ]で _______ 。」 B「そうですか、[行|い]きましょう。」",
+        "options": [
+          "たべます",
+          "ねます",
+          "まっています",
+          "あそびます"
+        ],
+        "correctOption": 3,
+        "fullSentence": "([学校|がっこう]で) A「[先生|せんせい]が[教室|きょうしつ]で まっています。」 B「そうですか、[行|い]きましょう。」",
+        "vietnamese": "(Ở trường) A: \"Thầy/Cô đang đợi ở trong lớp học đấy.\" — B: \"Vậy à, chúng ta đi thôi.\"",
+        "grammarPoint": "Vています (Đang làm gì)",
+        "explanation": "Người B đáp 「行きましょう」 (chúng ta đi thôi), nên câu trước hợp lý nhất là 「まっています」 (thầy/cô đang đợi)."
+      },
+      {
+        "id": "jlptpt-grammar-03-q14",
+        "number": 14,
+        "type": "standard",
+        "prompt": "[田中|たなか]「[明日|あした]、[一緒|いっしょ]に [映画|えいが]を [見|み]に [行|い]きませんか。」 [佐藤|さとう]「すみません、[明日|あした]は ちょっと _______ 。」",
+        "options": [
+          "ひまです",
+          "たのしいです",
+          "ねむいです",
+          "いそがしいです"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[田中|たなか]「[明日|あした]、[一緒|いっしょ]に [映画|えいが]を [見|み]に [行|い]きませんか。」 [佐藤|さとう]「すみません、[明日|あした]は ちょっと いそがしいです。」",
+        "vietnamese": "Tanaka: \"Ngày mai cùng đi xem phim nhé?\" — Sato: \"Xin lỗi, ngày mai tôi hơi bận một chút.\"",
+        "grammarPoint": "Từ chối lời mời lịch sự (ちょっと〜)",
+        "explanation": "Sato mở đầu bằng 「すみません、明日はちょっと」 để từ chối lời mời, nên lý do phù hợp là 「いそがしいです」 (bận rộn)."
+      },
+      {
+        "id": "jlptpt-grammar-03-q15",
+        "number": 15,
+        "type": "standard",
+        "prompt": "あしたの パーティーに _______ [行|い]きますか。",
+        "options": [
+          "だれと",
+          "どこで",
+          "なにを",
+          "いつも"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あしたの パーティーに だれと [行|い]きますか。",
+        "vietnamese": "Bạn sẽ đi bữa tiệc ngày mai cùng với ai?",
+        "grammarPoint": "だれと (Cùng với ai)",
+        "explanation": "「だれと行きますか」 hỏi \"đi cùng với ai?\". Trợ từ 「と」 chỉ người cùng thực hiện hành động."
+      },
+      {
+        "id": "jlptpt-grammar-03-q16",
+        "number": 16,
+        "type": "standard",
+        "prompt": "（バス[停|てい]で）[田中|たなか]「すみません、このバスは[東京駅|とうきょうえき]に _______ か。」 [運転手|うんてんしゅ]「はい、[行|い]きます。」",
+        "options": [
+          "[行|い]きません",
+          "[行|い]きます",
+          "[行|い]きました",
+          "[行|い]けます"
+        ],
+        "correctOption": 2,
+        "fullSentence": "（バス[停|てい]で）[田中|たなか]「すみません、このバスは[東京駅|とうきょうえき]に [行|い]きますか。」 [運転手|うんてんしゅ]「はい、[行|い]きます。」",
+        "vietnamese": "(Tại trạm xe buýt) Tanaka: \"Xin lỗi, xe buýt này có đi đến ga Tokyo không ạ?\" — Tài xế: \"Có, đi đến đấy.\"",
+        "grammarPoint": "Câu hỏi hiện tại/tương lai (Vますか)",
+        "explanation": "Tài xế trả lời 「はい、行きます」 (có, đi), nên câu hỏi xác nhận tuyến xe là 「東京駅に行きますか」."
+      },
+      {
+        "id": "jlptpt-grammar-03-q17",
+        "number": 17,
+        "type": "star",
+        "prompt": "([学校|がっこう]で) [山田|やまだ]「すみません、トイレ _______ _______ …★… _______ か。」 [先生|せんせい]「まっすぐ [行|い]って [左|ひだり]です。」",
+        "options": [
+          "は",
+          "どこ",
+          "に",
+          "あります"
+        ],
+        "correctOption": 3,
+        "fullSentence": "([学校|がっこう]で) [山田|やまだ]「すみません、トイレはどこにありますか。」 [先生|せんせい]「まっすぐ [行|い]って [左|ひだり]です。」",
+        "vietnamese": "(Ở trường) Yamada: \"Xin lỗi, nhà vệ sinh ở đâu ạ?\" — Giáo viên: \"Đi thẳng rồi rẽ trái.\"",
+        "grammarPoint": "N は どこに ありますか",
+        "explanation": "Thứ tự đúng: 1 → 2 → ★3 → 4 (トイレ は どこ に あります か). Vị trí tồn tại dùng trợ từ 「に」 trước 「ありますか」, nên vị trí ★ là 「に」."
+      },
+      {
+        "id": "jlptpt-grammar-03-q18",
+        "number": 18,
+        "type": "star",
+        "prompt": "A「[鈴木|すずき]さんは どこですか。」 B「[公園|こうえん]で _______ _______ …★… _______ しています。」",
+        "options": [
+          "の",
+          "[犬|いぬ]",
+          "を",
+          "さんぽ"
+        ],
+        "correctOption": 4,
+        "fullSentence": "A「[鈴木|すずき]さんは どこですか。」 B「[公園|こうえん]で [犬|いぬ]のさんぽをしています。」",
+        "vietnamese": "A: \"Anh/Chị Suzuki đâu rồi?\" — B: \"Đang dắt chó đi dạo ở công viên.\"",
+        "grammarPoint": "N1 の N2 を しています",
+        "explanation": "Thứ tự đúng: 2 → 1 → ★4 → 3 (犬 の さんぽ を しています). Cụm 「犬のさんぽ」 (dắt chó đi dạo) đi với 「をしています」, nên vị trí ★ là 「さんぽ」."
+      },
+      {
+        "id": "jlptpt-grammar-03-q19",
+        "number": 19,
+        "type": "star",
+        "prompt": "A「スーパー _______ _______ _______ …★… を しましたか。」 B「わたしが しました。」",
+        "options": [
+          "だれ",
+          "[買|か]い[物|もの]",
+          "で",
+          "が"
+        ],
+        "correctOption": 2,
+        "fullSentence": "A「スーパーでだれが[買|か]い[物|もの]を しましたか。」 B「わたしが しました。」",
+        "vietnamese": "A: \"Ai đã đi mua sắm ở siêu thị vậy?\" — B: \"Tôi đã đi.\"",
+        "grammarPoint": "Địa điểm で だれが N を しましたか",
+        "explanation": "Thứ tự đúng: 3 → 1 → 4 → ★2 (スーパー で だれ が 買い物 をしましたか). 「スーパーで」 chỉ nơi mua sắm, 「だれが」 hỏi chủ ngữ, tiếp đến tân ngữ 「買い物」, nên vị trí ★ là 「買い物」."
+      },
+      {
+        "id": "jlptpt-grammar-03-q20",
+        "number": 20,
+        "type": "star",
+        "prompt": "[田中|たなか]「きょう の パーティー は なんじ から ですか。」 [山本|やまもと]「パーティー は …★… _______ _______ _______ 、しちじ から です。」",
+        "options": [
+          "から",
+          "なくて",
+          "ろくじ",
+          "では"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[田中|たなか]「きょう の パーティー は なんじ から ですか。」 [山本|やまもと]「パーティー は ろくじからではなくて、しちじ から です。」",
+        "vietnamese": "Tanaka: \"Bữa tiệc hôm nay bắt đầu từ mấy giờ?\" — Yamamoto: \"Bữa tiệc không phải từ 6 giờ mà là từ 7 giờ.\"",
+        "grammarPoint": "〜ではなくて、〜 (Không phải A mà là B)",
+        "explanation": "Thứ tự đúng: ★3 → 1 → 4 → 2 (ろくじ から では なくて、しちじからです). 「ろくじからではなくて」 nghĩa là \"không phải từ 6 giờ\", nên vị trí ★ là 「ろくじ」."
+      },
+      {
+        "id": "jlptpt-grammar-03-q21",
+        "number": 21,
+        "type": "star",
+        "prompt": "(カフェで) ケン「このコーヒーは どうですか。」 トム「ちょっと にがいです。 _______ …★… _______ _______ が いいです。」",
+        "options": [
+          "すこし",
+          "もう",
+          "コーヒー",
+          "あまい"
+        ],
+        "correctOption": 1,
+        "fullSentence": "(カフェで) ケン「このコーヒーは どうですか。」 トム「ちょっと にがいです。もうすこしあまいコーヒーが いいです。」",
+        "vietnamese": "(Ở quán cà phê) Ken: \"Cà phê này thế nào?\" — Tom: \"Hơi đắng. Tôi thích cà phê ngọt hơn một chút.\"",
+        "grammarPoint": "もうすこし + Aい + N が いいです",
+        "explanation": "Thứ tự đúng: 2 → ★1 → 4 → 3 (もう すこし あまい コーヒー がいいです). Phó từ 「もうすこし」 (thêm một chút nữa) bổ nghĩa cho 「あまいコーヒー」, nên vị trí ★ là 「すこし」."
+      },
+      {
+        "id": "jlptpt-grammar-03-q22",
+        "number": 22,
+        "type": "cloze",
+        "prompt": "（22）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "[朝|あさ]ごはん",
+          "[勉強|べんきょう]",
+          "[本|ほん]",
+          "テレビ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[私|わたし]は[毎朝|まいあさ]、[朝|あさ]ごはんを[食|た]べます。",
+        "vietnamese": "Mỗi sáng tôi đều ăn bữa sáng.",
+        "grammarPoint": "Từ vựng theo ngữ cảnh (朝ごはん)",
+        "explanation": "Câu sau nói 「今日はパンと卵を食べました」 (Hôm nay tôi ăn bánh mì và trứng), nên thứ ăn mỗi sáng là 「朝ごはん」 (bữa sáng)."
+      },
+      {
+        "id": "jlptpt-grammar-03-q23",
+        "number": 23,
+        "type": "cloze",
+        "prompt": "（23）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "[朝|あさ]ごはん",
+          "シャワー",
+          "テレビ",
+          "[本|ほん]"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[学校|がっこう]に[行|い]く[前|まえ]に、シャワーをします。",
+        "vietnamese": "Trước khi đến trường, tôi tắm vòi hoa sen.",
+        "grammarPoint": "Cụm từ cố định (シャワーをします)",
+        "explanation": "Trong 4 lựa chọn, chỉ có 「シャワー」 kết hợp tự nhiên với 「をします」 (tắm vòi hoa sen) trước khi đi học."
+      },
+      {
+        "id": "jlptpt-grammar-03-q24",
+        "number": 24,
+        "type": "cloze",
+        "prompt": "（24）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "[電車|でんしゃ]",
+          "[車|くるま]",
+          "[自転車|じてんしゃ]",
+          "[飛行機|ひこうき]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[学校|がっこう]は[家|いえ]から[近|ちか]いので、[自転車|じてんしゃ]で[行|い]きます。",
+        "vietnamese": "Vì trường học gần nhà nên tôi đi bằng xe đạp.",
+        "grammarPoint": "Từ vựng phương tiện theo ngữ cảnh",
+        "explanation": "Vì có lý do 「学校は家から近いので」 (trường gần nhà), phương tiện phù hợp nhất để đi học là 「自転車」 (xe đạp)."
+      },
+      {
+        "id": "jlptpt-grammar-03-q25",
+        "number": 25,
+        "type": "cloze",
+        "prompt": "（25）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "[本|ほん]",
+          "テレビ",
+          "[音楽|おんがく]",
+          "[公園|こうえん]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[授業|じゅぎょう]が[終|お]わったら、[友達|ともだち]と[一緒|いっしょ]に[公園|こうえん]に[行|い]きます。",
+        "vietnamese": "Sau khi kết thúc giờ học, tôi cùng bạn bè đi đến công viên.",
+        "grammarPoint": "Địa điểm + に 行きます",
+        "explanation": "Trước 「に行きます」 cần một danh từ chỉ địa điểm; trong 4 lựa chọn chỉ có 「公園」 (công viên) là địa điểm."
+      },
+      {
+        "id": "jlptpt-grammar-03-q26",
+        "number": 26,
+        "type": "cloze",
+        "prompt": "（26）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "[宿題|しゅくだい]",
+          "[本|ほん]",
+          "[音楽|おんがく]",
+          "カレー"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[家|いえ]に[帰|かえ]った[後|あと]、[宿題|しゅくだい]をして、お[風呂|ふろ]に[入|はい]ります。",
+        "vietnamese": "Sau khi về nhà, tôi làm bài tập về nhà rồi đi tắm.",
+        "grammarPoint": "Cụm từ cố định (宿題をします)",
+        "explanation": "「宿題をして」 (làm bài tập về nhà) là danh từ duy nhất kết hợp tự nhiên với 「をして」 và phù hợp với lịch trình của học sinh sau khi về nhà."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-grammar-04",
+    "skill": "grammar",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 4,
+    "title": "Bộ 04",
+    "sourceTitle": "JLPT N5 Practice Test 4 — Grammar",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/4/grammar",
+    "passage": {
+      "questionNumbers": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": "Đoạn văn điền từ (Câu 22 – Câu 26)",
+      "instruction": "Chọn đáp án đúng nhất điền vào chỗ trống （22）～（26） trong đoạn văn sau:",
+      "paragraphs": [
+        "[私|わたし]はがくせいです。[毎朝|まいあさ]（22）6[時|じ]におきます。それから、（23）をたべます。[朝|あさ]ごはんのあと、（24）にいきます。",
+        "がっこうは（25）の[中|なか]にあります。ちかくに[店|みせ]やえきがたくさんあります。うちに[帰|かえ]ってから、（26）をします。あしたのテストのじゅんびです。"
+      ],
+      "vietnamese": [
+        "Tôi là học sinh. Mỗi sáng tôi thức dậy lúc 6 giờ （22）. Sau đó, tôi ăn （23）. Sau bữa sáng, tôi đi đến （24）.",
+        "Trường học nằm ở trong （25）. Gần đó có rất nhiều cửa hàng và nhà ga. Sau khi về nhà, tôi （26）. Đó là sự chuẩn bị cho bài kiểm tra ngày mai."
+      ]
+    },
+    "questions": [
+      {
+        "id": "jlptpt-grammar-04-q01",
+        "number": 1,
+        "type": "standard",
+        "prompt": "いぬ _______ さんぽを します。",
+        "options": [
+          "に",
+          "と",
+          "で",
+          "が"
+        ],
+        "correctOption": 2,
+        "fullSentence": "いぬと さんぽを します。",
+        "vietnamese": "Tôi đi dạo cùng với chú chó.",
+        "grammarPoint": "Trợ từ と (Cùng với)",
+        "explanation": "Trợ từ 「と」 chỉ đối tượng cùng thực hiện hành động: 「いぬとさんぽをします」 (đi dạo cùng với chó)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q02",
+        "number": 2,
+        "type": "standard",
+        "prompt": "きのう、[山田|やまだ]さん _______ いっしょに えいがを [見|み]ました。",
+        "options": [
+          "に",
+          "が",
+          "と",
+          "で"
+        ],
+        "correctOption": 3,
+        "fullSentence": "きのう、[山田|やまだ]さんと いっしょに えいがを [見|み]ました。",
+        "vietnamese": "Hôm qua tôi đã đi xem phim cùng với anh/chị Yamada.",
+        "grammarPoint": "Người と いっしょに (Cùng với ai)",
+        "explanation": "Cụm 「〜といっしょに」 nghĩa là \"cùng với ai đó\": 「山田さんといっしょに」 (cùng với Yamada)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q03",
+        "number": 3,
+        "type": "standard",
+        "prompt": "「やまださん _______ [本|ほん]を [読|よ]んでいますか。」 やまだ「はい、そうです。」",
+        "options": [
+          "で",
+          "を",
+          "に",
+          "は"
+        ],
+        "correctOption": 4,
+        "fullSentence": "「やまださんは [本|ほん]を [読|よ]んでいますか。」 やまだ「はい、そうです。」",
+        "vietnamese": "\"Anh/Chị Yamada đang đọc sách à?\" — Yamada: \"Vâng, đúng vậy.\"",
+        "grammarPoint": "Trợ từ chủ đề は",
+        "explanation": "Trợ từ 「は」 đánh dấu chủ đề của câu hỏi: 「やまださんは本を読んでいますか」 (Anh/Chị Yamada đang đọc sách phải không?)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q04",
+        "number": 4,
+        "type": "standard",
+        "prompt": "（スーパーで）A「すみません、りんごは どこ _______ ありますか。」 B「フルーツ[売|う]り[場|ば]に あります。」",
+        "options": [
+          "が",
+          "に",
+          "で",
+          "を"
+        ],
+        "correctOption": 2,
+        "fullSentence": "（スーパーで）A「すみません、りんごは どこに ありますか。」 B「フルーツ[売|う]り[場|ば]に あります。」",
+        "vietnamese": "(Ở siêu thị) A: \"Xin lỗi, táo ở đâu vậy ạ?\" — B: \"Ở quầy bán trái cây ạ.\"",
+        "grammarPoint": "どこに ありますか (Hỏi vị trí tồn tại)",
+        "explanation": "Động từ tồn tại 「あります」 đi với trợ từ 「に」 để chỉ địa điểm: 「どこにありますか」 (ở đâu?)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q05",
+        "number": 5,
+        "type": "standard",
+        "prompt": "あした、わたしは [学校|がっこう] _______ いきます。",
+        "options": [
+          "が",
+          "に",
+          "を",
+          "で"
+        ],
+        "correctOption": 2,
+        "fullSentence": "あした、わたしは [学校|がっこう]に いきます。",
+        "vietnamese": "Ngày mai tôi sẽ đi đến trường.",
+        "grammarPoint": "Địa điểm に いきます (Đích đến)",
+        "explanation": "Trợ từ 「に」 đánh dấu đích đến của động từ di chuyển 「いきます」: 「学校にいきます」 (đi đến trường)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q06",
+        "number": 6,
+        "type": "standard",
+        "prompt": "[佐藤|さとう]「[昨日|きのう]、どこで [映画|えいが] _______ [見|み]ましたか。」 [鈴木|すずき]「[新宿|しんじゅく]の [映画館|えいがかん]です。」",
+        "options": [
+          "で",
+          "に",
+          "を",
+          "と"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[佐藤|さとう]「[昨日|きのう]、どこで [映画|えいが]を [見|み]ましたか。」 [鈴木|すずき]「[新宿|しんじゅく]の [映画館|えいがかん]です。」",
+        "vietnamese": "Sato: \"Hôm qua bạn đã xem phim ở đâu vậy?\" — Suzuki: \"Ở rạp chiếu phim Shinjuku.\"",
+        "grammarPoint": "N を 見ます (Tân ngữ trực tiếp)",
+        "explanation": "「映画」 là tân ngữ trực tiếp của động từ 「見ました」 nên dùng trợ từ 「を」 (địa điểm đã có 「どこで」)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q07",
+        "number": 7,
+        "type": "standard",
+        "prompt": "[田中|たなか]「その[本|ほん]はだれ _______ ですか。」 [山田|やまだ]「[私|わたし]のです。」",
+        "options": [
+          "に",
+          "が",
+          "で",
+          "の"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[田中|たなか]「その[本|ほん]はだれのですか。」 [山田|やまだ]「[私|わたし]のです。」",
+        "vietnamese": "Tanaka: \"Cuốn sách đó là của ai vậy?\" — Yamada: \"Là của tôi.\"",
+        "grammarPoint": "だれの ですか (Của ai?)",
+        "explanation": "「だれのですか」 hỏi sự sở hữu \"là của ai?\", khớp với câu trả lời 「私のです」 (là của tôi)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q08",
+        "number": 8,
+        "type": "standard",
+        "prompt": "[机|つくえ]の[上|うえ]に[本|ほん]が _______ あります。",
+        "options": [
+          "たくさん",
+          "あまり",
+          "とても",
+          "ぜんぜん"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[机|つくえ]の[上|うえ]に[本|ほん]が たくさん あります。",
+        "vietnamese": "Trên bàn có rất nhiều sách.",
+        "grammarPoint": "Phó từ chỉ số lượng (たくさん)",
+        "explanation": "「たくさんあります」 nghĩa là \"có nhiều\", dùng với câu khẳng định. (「あまり」 và 「ぜんぜん」 đi với câu phủ định; 「とても」 bổ nghĩa cho tính từ)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q09",
+        "number": 9,
+        "type": "standard",
+        "prompt": "A「おはようございます。」 B「おはよう。 _______ [時|じ]ですか。」",
+        "options": [
+          "どこ",
+          "[何|なん]",
+          "いつ",
+          "だれ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "A「おはようございます。」 B「おはよう。[何|なん][時|じ]ですか。」",
+        "vietnamese": "A: \"Chào buổi sáng.\" — B: \"Chào buổi sáng. Mấy giờ rồi?\"",
+        "grammarPoint": "何時ですか (Hỏi giờ)",
+        "explanation": "「何時ですか」 (なんじですか) dùng để hỏi giờ: \"Mấy giờ rồi?\"."
+      },
+      {
+        "id": "jlptpt-grammar-04-q10",
+        "number": 10,
+        "type": "standard",
+        "prompt": "あしたは たんじょうびです。ともだち _______ プレゼントを もらいます。",
+        "options": [
+          "に",
+          "で",
+          "が",
+          "を"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あしたは たんじょうびです。ともだちに プレゼントを もらいます。",
+        "vietnamese": "Ngày mai là sinh nhật. Tôi sẽ nhận quà từ bạn bè.",
+        "grammarPoint": "Người に もらいます (Nhận từ ai)",
+        "explanation": "Với động từ 「もらいます」 (nhận), người tặng được đánh dấu bằng trợ từ 「に」 (hoặc 「から」): 「ともだちにもらいます」."
+      },
+      {
+        "id": "jlptpt-grammar-04-q11",
+        "number": 11,
+        "type": "standard",
+        "prompt": "[友|とも]だち「[昨日|きのう]の[映画|えいが]はどうだった？」 [私|わたし]「とてもおもしろかったから、もう[一回|いっかい] _______ です。」",
+        "options": [
+          "[見|み]る",
+          "[見|み]た",
+          "[見|み]ます",
+          "[見|み]たい"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[友|とも]だち「[昨日|きのう]の[映画|えいが]はどうだった？」 [私|わたし]「とてもおもしろかったから、もう[一回|いっかい] [見|み]たいです。」",
+        "vietnamese": "Bạn: \"Bộ phim hôm qua thế nào?\" — Tôi: \"Vì rất hay nên tôi muốn xem thêm một lần nữa.\"",
+        "grammarPoint": "Vたいです (Muốn làm gì)",
+        "explanation": "Mẫu 「Vたいです」 diễn tả mong muốn của bản thân: 「もう一回見たいです」 (tôi muốn xem thêm một lần nữa)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q12",
+        "number": 12,
+        "type": "standard",
+        "prompt": "A「このケーキはだれがつくりましたか。」 B「[私|わたし]の[母|はは]が _______ 。」",
+        "options": [
+          "つくりました",
+          "つくります",
+          "つくりません",
+          "つくって"
+        ],
+        "correctOption": 1,
+        "fullSentence": "A「このケーキはだれがつくりましたか。」 B「[私|わたし]の[母|はは]が つくりました。」",
+        "vietnamese": "A: \"Chiếc bánh kem này ai đã làm vậy?\" — B: \"Mẹ tôi đã làm.\"",
+        "grammarPoint": "Thì quá khứ (Vました)",
+        "explanation": "Câu hỏi dùng thì quá khứ 「つくりましたか」 (ai đã làm), nên câu trả lời cũng chia thì quá khứ 「つくりました」."
+      },
+      {
+        "id": "jlptpt-grammar-04-q13",
+        "number": 13,
+        "type": "standard",
+        "prompt": "([学校|がっこう]で) A「[田中|たなか]さんは[毎日|まいにち][自転車|じてんしゃ]で _______ よ。」 B「そうですか。[元気|げんき]ですね。」",
+        "options": [
+          "[来|き]ません",
+          "[通|かよ]っています",
+          "[行|い]きませんでした",
+          "[行|い]っていません"
+        ],
+        "correctOption": 2,
+        "fullSentence": "([学校|がっこう]で) A「[田中|たなか]さんは[毎日|まいにち][自転車|じてんしゃ]で [通|かよ]っていますよ。」 B「そうですか。[元気|げんき]ですね。」",
+        "vietnamese": "(Ở trường) A: \"Anh/Chị Tanaka ngày nào cũng đi học bằng xe đạp đấy.\" — B: \"Vậy à. Khỏe thật đấy nhỉ.\"",
+        "grammarPoint": "Vています (Thói quen lặp đi lặp lại)",
+        "explanation": "「毎日自転車で通っています」 (ngày nào cũng đi lại/đi học bằng xe đạp) diễn tả thói quen hằng ngày, khớp với 「毎日」 và lời khen 「元気ですね」."
+      },
+      {
+        "id": "jlptpt-grammar-04-q14",
+        "number": 14,
+        "type": "standard",
+        "prompt": "[田中|たなか]「[木村|きむら]さん、お[茶|ちゃ]をどうぞ。」 [木村|きむら]「ありがとうございます。いただきます。この お[茶|ちゃ]は どこで _______ んですか。」",
+        "options": [
+          "のんだ",
+          "ねた",
+          "きた",
+          "かった"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[田中|たなか]「[木村|きむら]さん、お[茶|ちゃ]をどうぞ。」 [木村|きむら]「ありがとうございます。いただきます。この お[茶|ちゃ]は どこで かったんですか。」",
+        "vietnamese": "Tanaka: \"Mời anh/chị Kimura uống trà.\" — Kimura: \"Cảm ơn anh/chị. Tôi xin phép. Trà này anh/chị đã mua ở đâu vậy?\"",
+        "grammarPoint": "Vたんですか (Hỏi thông tin / Xuất xứ)",
+        "explanation": "Khi được mời trà ngon, Kimura hỏi nơi mua trà: 「どこでかったんですか」 (Anh/chị đã mua ở đâu vậy?)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q15",
+        "number": 15,
+        "type": "standard",
+        "prompt": "きのう、わたしは ともだちと えいがを _______ [見|み]ました。",
+        "options": [
+          "ひとりに",
+          "ぜんぜん",
+          "あまり",
+          "いっしょに"
+        ],
+        "correctOption": 4,
+        "fullSentence": "きのう、わたしは ともだちと えいがを いっしょに [見|み]ました。",
+        "vietnamese": "Hôm qua tôi đã xem phim cùng với bạn.",
+        "grammarPoint": "〜と いっしょに (Cùng nhau)",
+        "explanation": "「いっしょに」 (cùng nhau) đi kèm với 「ともだちと」. (「ぜんぜん」 và 「あまり」 chỉ dùng với câu phủ định)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q16",
+        "number": 16,
+        "type": "standard",
+        "prompt": "([店|みせ]で) [店員|てんいん]「いらっしゃいませ。」 [客|きゃく]「すみません、 _______ 。」 [店員|てんいん]「はい、こちらです。」",
+        "options": [
+          "[水|みず]をください",
+          "[水|みず]にください",
+          "[水|みず]でください",
+          "[水|みず]をどうぞ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "([店|みせ]で) [店員|てんいん]「いらっしゃいませ。」 [客|きゃく]「すみません、[水|みず]をください。」 [店員|てんいん]「はい、こちらです。」",
+        "vietnamese": "(Ở quán ăn) Nhân viên: \"Xin kính chào quý khách.\" — Khách: \"Xin lỗi, cho tôi xin nước.\" — Nhân viên: \"Vâng, của quý khách đây ạ.\"",
+        "grammarPoint": "N を ください (Cho tôi xin...)",
+        "explanation": "Mẫu yêu cầu đồ vật là 「Nをください」: 「水をください」 (Cho tôi xin nước). (「どうぞ」 dùng khi mời người khác)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q17",
+        "number": 17,
+        "type": "star",
+        "prompt": "([学校|がっこう]で) [学生|がくせい]「[先生|せんせい]、 _______ _______ _______ …★… ですか。」 [先生|せんせい]「[二階|にかい]です。」",
+        "options": [
+          "は",
+          "あたらしい",
+          "きょうしつ",
+          "どこ"
+        ],
+        "correctOption": 4,
+        "fullSentence": "([学校|がっこう]で) [学生|がくせい]「[先生|せんせい]、あたらしいきょうしつはどこですか。」 [先生|せんせい]「[二階|にかい]です。」",
+        "vietnamese": "(Ở trường) Học sinh: \"Thưa thầy/cô, phòng học mới ở đâu ạ?\" — Giáo viên: \"Ở tầng hai.\"",
+        "grammarPoint": "Aい + N は どこですか",
+        "explanation": "Thứ tự đúng: 2 → 3 → 1 → ★4 (あたらしい きょうしつ は どこ ですか). Tính từ 「あたらしい」 bổ nghĩa cho 「きょうしつ」, theo sau là 「はどこですか」, nên vị trí ★ là 「どこ」."
+      },
+      {
+        "id": "jlptpt-grammar-04-q18",
+        "number": 18,
+        "type": "star",
+        "prompt": "A「[鈴木|すずき]さんは どこですか。」 B「[学校|がっこう]で …★… _______ _______ _______ しています。」",
+        "options": [
+          "しゅくだい",
+          "[日本語|にほんご]",
+          "を",
+          "の"
+        ],
+        "correctOption": 2,
+        "fullSentence": "A「[鈴木|すずき]さんは どこですか。」 B「[学校|がっこう]で [日本語|にほんご]のしゅくだいをしています。」",
+        "vietnamese": "A: \"Anh/Chị Suzuki đâu rồi?\" — B: \"Đang làm bài tập tiếng Nhật ở trường.\"",
+        "grammarPoint": "N1 の N2 を しています",
+        "explanation": "Thứ tự đúng: ★2 → 4 → 1 → 3 (日本語 の しゅくだい を しています). Cụm danh từ 「日本語のしゅくだい」 làm tân ngữ cho 「をしています」, nên vị trí ★ là 「日本語」."
+      },
+      {
+        "id": "jlptpt-grammar-04-q19",
+        "number": 19,
+        "type": "star",
+        "prompt": "A「[学校|がっこう] _______ …★… _______ _______ のって [行|い]きますか。」 B「バスに のって [行|い]きます。」",
+        "options": [
+          "に",
+          "[何|なに]",
+          "は",
+          "へ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "A「[学校|がっこう]へは[何|なに]にのって [行|い]きますか。」 B「バスに のって [行|い]きます。」",
+        "vietnamese": "A: \"Bạn đi phương tiện gì đến trường vậy?\" — B: \"Tôi đi xe buýt đến trường.\"",
+        "grammarPoint": "Địa điểm へは 何にのって 行きますか",
+        "explanation": "Thứ tự đúng: 4 → ★3 → 2 → 1 (学校 へ は 何 に のって 行きますか). 「学校へは」 nhấn mạnh đích đến, tiếp theo là 「何にのって」 (đi bằng phương tiện gì), nên vị trí ★ là 「は」."
+      },
+      {
+        "id": "jlptpt-grammar-04-q20",
+        "number": 20,
+        "type": "star",
+        "prompt": "たなか「すずきさん、しごと は もう おわりましたか。」 すずき「いいえ、まだです。ここ _______ _______ …★… _______ 、さいごの しりょうが ひつようです。」",
+        "options": [
+          "できました",
+          "まで",
+          "が",
+          "は"
+        ],
+        "correctOption": 1,
+        "fullSentence": "たなか「すずきさん、しごと は もう おわりましたか。」 すずき「いいえ、まだです。ここまではできましたが、さいごの しりょうが ひつようです。」",
+        "vietnamese": "Tanaka: \"Anh/Chị Suzuki, công việc đã xong chưa?\" — Suzuki: \"Chưa, vẫn chưa xong. Đến đây thì làm được rồi nhưng cần tài liệu cuối cùng.\"",
+        "grammarPoint": "〜までは Vましたが、〜",
+        "explanation": "Thứ tự đúng: 2 → 4 → ★1 → 3 (ここ まで は できました が). 「ここまでは」 (cho đến đây thì) đi với động từ quá khứ 「できました」 rồi nối bằng 「が」 (nhưng), nên vị trí ★ là 「できました」."
+      },
+      {
+        "id": "jlptpt-grammar-04-q21",
+        "number": 21,
+        "type": "star",
+        "prompt": "(スーパーで) ケン「このりんごは どうですか。」 ミカ「ちょっと ちいさいですね。もっと …★… _______ _______ _______ か。」",
+        "options": [
+          "ありません",
+          "は",
+          "りんご",
+          "おおきい"
+        ],
+        "correctOption": 4,
+        "fullSentence": "(スーパーで) ケン「このりんごは どうですか。」 ミカ「ちょっと ちいさいですね。もっとおおきいりんごはありませんか。」",
+        "vietnamese": "(Ở siêu thị) Ken: \"Quả táo này thế nào?\" — Mika: \"Hơi nhỏ nhỉ. Có quả táo nào to hơn không?\"",
+        "grammarPoint": "もっと + Aい + N は ありませんか",
+        "explanation": "Thứ tự đúng: ★4 → 3 → 2 → 1 (もっと おおきい りんご は ありません か). Phó từ 「もっと」 (hơn nữa) đứng ngay trước tính từ 「おおきい」 bổ nghĩa cho 「りんご」, nên vị trí ★ là 「おおきい」."
+      },
+      {
+        "id": "jlptpt-grammar-04-q22",
+        "number": 22,
+        "type": "cloze",
+        "prompt": "（22）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "ごご",
+          "よる",
+          "ごぜん",
+          "よなか"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[毎朝|まいあさ]ごぜん6[時|じ]におきます。",
+        "vietnamese": "Mỗi sáng tôi thức dậy lúc 6 giờ sáng.",
+        "grammarPoint": "Từ vựng chỉ buổi trong ngày (ごぜん)",
+        "explanation": "Đi với 「毎朝」 (mỗi sáng) và thức dậy trước bữa sáng nên phải là 「ごぜん」 (buổi sáng / a.m.)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q23",
+        "number": 23,
+        "type": "cloze",
+        "prompt": "（23）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "ひるごはん",
+          "ばんごはん",
+          "おやつ",
+          "あさごはん"
+        ],
+        "correctOption": 4,
+        "fullSentence": "それから、あさごはんをたべます。",
+        "vietnamese": "Sau đó, tôi ăn bữa sáng.",
+        "grammarPoint": "Từ vựng theo ngữ cảnh (あさごはん)",
+        "explanation": "Câu kế tiếp có cụm 「朝ごはんのあと」 (sau bữa sáng), nên bữa ăn sau khi thức dậy lúc 6 giờ sáng là 「あさごはん」."
+      },
+      {
+        "id": "jlptpt-grammar-04-q24",
+        "number": 24,
+        "type": "cloze",
+        "prompt": "（24）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "がっこう",
+          "うち",
+          "スーパー",
+          "えき"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[朝|あさ]ごはんのあと、がっこうにいきます。",
+        "vietnamese": "Sau bữa sáng, tôi đi đến trường.",
+        "grammarPoint": "Từ vựng theo ngữ cảnh (がっこう)",
+        "explanation": "Người viết là học sinh và câu tiếp theo bắt đầu bằng 「がっこうは...」 (trường học thì...), nên nơi đi đến sau bữa sáng là 「がっこう」."
+      },
+      {
+        "id": "jlptpt-grammar-04-q25",
+        "number": 25,
+        "type": "cloze",
+        "prompt": "（25）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "うみ",
+          "まち",
+          "やま",
+          "むら"
+        ],
+        "correctOption": 2,
+        "fullSentence": "がっこうはまちの[中|なか]にあります。",
+        "vietnamese": "Trường học nằm ở trong thị trấn/thành phố.",
+        "grammarPoint": "Từ vựng theo ngữ cảnh (まち)",
+        "explanation": "Câu sau mô tả gần trường có rất nhiều cửa hàng và nhà ga (店やえきがたくさんあります), nên trường nằm trong 「まち」 (thành phố/thị trấn)."
+      },
+      {
+        "id": "jlptpt-grammar-04-q26",
+        "number": 26,
+        "type": "cloze",
+        "prompt": "（26）に[何|なに]を[入|い]れますか。",
+        "options": [
+          "すいえい",
+          "うんどう",
+          "べんきょう",
+          "しごと"
+        ],
+        "correctOption": 3,
+        "fullSentence": "うちに[帰|かえ]ってから、べんきょうをします。",
+        "vietnamese": "Sau khi về nhà, tôi học bài.",
+        "grammarPoint": "Từ vựng theo ngữ cảnh (べんきょう)",
+        "explanation": "Câu cuối giải thích 「あしたのテストのじゅんびです」 (để chuẩn bị cho bài kiểm tra ngày mai), nên hành động phù hợp là 「べんきょうをします」 (học bài)."
+      }
+    ]
+  }
+]

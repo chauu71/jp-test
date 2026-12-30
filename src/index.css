@@ -344,6 +344,76 @@ button:focus-visible {
   letter-spacing: 0.02em;
 }
 
+.source-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.source-filter-pill {
+  flex: 1;
+  height: 28px;
+  padding: 0 6px;
+  border-radius: 99px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid var(--border-light);
+  color: var(--ink-secondary);
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.source-filter-pill:hover {
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.source-filter-pill.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.source-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.source-group-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  border-radius: var(--radius-sm);
+  background: rgba(14, 116, 201, 0.08);
+  border: 1px solid var(--border-light);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.source-group-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.source-group-count {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  flex-shrink: 0;
+}
+
 .lesson-list {
   display: flex;
   flex-direction: column;
@@ -486,6 +556,20 @@ button:focus-visible {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.topbar-source-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  padding: 3px 9px;
+  border-radius: 99px;
+  flex-shrink: 0;
 }
 
 .topbar-controls {
@@ -1556,7 +1640,8 @@ button:focus-visible {
   }
 
   .furigana-label-full,
-  .topbar-skill-pill {
+  .topbar-skill-pill,
+  .topbar-source-pill {
     display: none;
   }
 }

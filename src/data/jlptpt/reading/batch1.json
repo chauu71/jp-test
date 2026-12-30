@@ -1,0 +1,902 @@
+[
+  {
+    "id": "jlptpt-reading-01",
+    "skill": "reading",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 1,
+    "title": "Bộ 01",
+    "sourceTitle": "JLPT N5 Practice Test 1 — Reading",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/1/grammar",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3],
+        "title": "Đoạn văn ngắn (Câu 1 – Câu 3)",
+        "instruction": "Đọc 3 đoạn văn ngắn (1), (2), (3) dưới đây và trả lời các câu hỏi tương ứng:",
+        "paragraphs": [
+          "（1）わたしは [今日|きょう]、[友|とも]だちと [買|か]い[物|もの]に[行|い]きました。3か[月|げつ][前|まえ]に[見|み]たえいがの DVDがほしかったからです。[買|か]った DVDは、[友|とも]だちや[姉|あね]と いっしょに[見|み]ます。",
+          "（2）わたしのへやには、テーブルが[一|ひと]つといすが [二|ふた]つと [本|ほん]だなが[一|ひと]つ あります。[本|ほん]がたくさんありますから、もっと [大|おお]きい [本|ほん]だながほしいです。",
+          "（3）[森|もり]さんの[机|つくえ]の[上|うえ]に、[山口|やまぐち][先生|せんせい]のメモと [本|ほん]があります。\n「[森|もり]さん\nクラスで[使|つか]う [本|ほん]を [中川|なかがわ][先生|せんせい]に かりました。5ページを 5[枚|まい] コピーしてください。コピーは [南|みなみ]さんに わたしてください。[本|ほん]は、わたしが あした かえしますから、わたしの [机|つくえ]の[上|うえ]においてください。\n[山口|やまぐち]」"
+        ],
+        "vietnamese": [
+          "(1) Hôm nay tôi đã đi mua sắm cùng bạn. Lý do là vì tôi muốn có đĩa DVD của bộ phim đã xem 3 tháng trước. Đĩa DVD vừa mua tôi sẽ xem cùng với bạn và chị gái.",
+          "(2) Trong phòng tôi có một chiếc bàn, hai chiếc ghế và một chiếc giá sách. Vì có rất nhiều sách nên tôi muốn một chiếc giá sách lớn hơn nữa.",
+          "(3) Trên bàn của anh/chị Mori có mẩu giấy nhắn của thầy/cô Yamaguchi và một cuốn sách.\n\"Mori ơi,\nTôi đã mượn thầy/cô Nakagawa cuốn sách dùng trong lớp. Hãy photo 5 bản trang 5 giúp tôi. Bản photo hãy đưa cho anh/chị Minami. Còn cuốn sách thì ngày mai tôi sẽ trả, nên hãy đặt lên bàn của tôi nhé.\nYamaguchi\""
+        ]
+      },
+      {
+        "questionNumbers": [4, 5],
+        "title": "Đoạn văn dài (Câu 4 – Câu 5)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "きのうの[夜|よる]は おそくまで しごとを しました。とても つかれました。しごとの あと、[電車|でんしゃ]で[帰|かえ]りました。[家|いえ]の[近|ちか]くの[駅|えき]で[電車|でんしゃ]をおりました。[外|そと]は[雨|あめ]でしたが、わたしは かさがありませんでした。とても<u>こまりました</u>。",
+          "[駅|えき]の[人|ひと]が わたしを [見|み]て、「あのはこの [中|なか]の かさを [使|つか]って ください。」と [言|い]いました。はこの [中|なか]には かさが 3[本|ぼん] ありました。わたしは 「えっ、いいんですか。」と[聞|き]きました。[駅|えき]の[人|ひと]は「あれは 『みんなの かさ』です。お[金|かね]はいりません。あした、あの はこに かえしてください。」と [言|い]いました。わたしは「わかりました。ありがとうございます。」と [言|い]って、かさを かりて[帰|かえ]りました。"
+        ],
+        "vietnamese": [
+          "Tối hôm qua tôi đã làm việc đến muộn. Tôi rất mệt. Sau giờ làm, tôi đi tàu điện về nhà. Tôi xuống tàu ở nhà ga gần nhà. Ngoài trời đang mưa nhưng tôi lại không có ô. Tôi đã rất lúng túng.",
+          "Nhân viên nhà ga nhìn thấy tôi liền nói: \"Hãy dùng ô ở trong chiếc hộp kia đi.\" Trong hộp có 3 chiếc ô. Tôi hỏi lại: \"Ơ, được sao ạ?\" Nhân viên nhà ga nói: \"Đó là 'Ô chung cho mọi người'. Không cần trả tiền đâu. Ngày mai hãy trả lại vào chiếc hộp đó nhé.\" Tôi nói: \"Tôi hiểu rồi. Xin cảm ơn rất nhiều\" rồi mượn ô đi về."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "jlptpt-reading-01-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "「わたし」は [今日|きょう]、[何|なに]をしましたか。",
+        "options": [
+          "[友|とも]だちとえいがを[見|み]に[行|い]きました。",
+          "[友|とも]だちとDVDを[買|か]いに[行|い]きました。",
+          "[妹|いもうと]とえいがを[見|み]に[行|い]きました。",
+          "[姉|あね]とDVDを[買|か]いに[行|い]きました。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[友|とも]だちとDVDを[買|か]いに[行|い]きました。",
+        "vietnamese": "\"Tôi\" hôm nay đã làm gì? — Đã đi mua DVD cùng với bạn.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (1) viết 「友だちと買い物に行きました。3か月前に見たえいがのDVDがほしかったからです」, tức là tác giả đã đi mua DVD cùng bạn."
+      },
+      {
+        "id": "jlptpt-reading-01-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "わたしの へやに いすは いくつ ありますか。",
+        "options": [
+          "[一|ひと]つ",
+          "[二|ふた]つ",
+          "[三|みっ]つ",
+          "[四|よっ]つ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[二|ふた]つ",
+        "vietnamese": "Trong phòng tôi có bao nhiêu cái ghế? — Hai cái.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (2) nêu rõ 「いすが二つ」 (có hai cái ghế), nên đáp án đúng là 二つ."
+      },
+      {
+        "id": "jlptpt-reading-01-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "[森|もり]さんは コピーを した あとで、[本|ほん]を どうしますか。",
+        "options": [
+          "クラスで[使|つか]います。",
+          "[南|みなみ]さんにわたします。",
+          "[中川|なかがわ][先生|せんせい]にかえします。",
+          "[山口|やまぐち][先生|せんせい]の[机|つくえ]の[上|うえ]におきます。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[山口|やまぐち][先生|せんせい]の[机|つくえ]の[上|うえ]におきます。",
+        "vietnamese": "Sau khi photo xong, Mori sẽ làm gì với cuốn sách? — Đặt lên bàn của thầy/cô Yamaguchi.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Trong mẩu giấy nhắn ở đoạn (3), thầy/cô Yamaguchi dặn 「本は…わたしの机の上においてください」, nghĩa là đặt sách lên bàn của thầy/cô Yamaguchi."
+      },
+      {
+        "id": "jlptpt-reading-01-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "どうして <u>こまりました</u>か。",
+        "options": [
+          "おそい[時間|じかん]に[駅|えき]に[着|つ]いたから",
+          "しごとがたくさんあったから",
+          "とてもつかれたから",
+          "かさがなかったから"
+        ],
+        "correctOption": 4,
+        "fullSentence": "かさがなかったから",
+        "vietnamese": "Tại sao lại cảm thấy lúng túng/gặp rắc rối? — Vì không có ô.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Đoạn văn viết 「外は雨でしたが、わたしはかさがありませんでした。とてもこまりました」, nên lý do gặp rắc rối là vì trời mưa mà không có ô."
+      },
+      {
+        "id": "jlptpt-reading-01-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "「わたし」は、あした どうしますか。",
+        "options": [
+          "かさをはこの[中|なか]に[入|い]れます。",
+          "かさを[駅|えき]の[人|ひと]にわたします。",
+          "お[金|かね]をはこの[中|なか]に[入|い]れます。",
+          "お[金|かね]を[駅|えき]の[人|ひと]にわたします。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "かさをはこの[中|なか]に[入|い]れます。",
+        "vietnamese": "Ngày mai \"tôi\" sẽ làm gì? — Bỏ chiếc ô vào lại trong hộp.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Nhân viên nhà ga dặn 「あした、あのはこにかえしてください」 (ngày mai hãy trả lại vào chiếc hộp kia) và không cần trả tiền."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-reading-02",
+    "skill": "reading",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 2,
+    "title": "Bộ 02",
+    "sourceTitle": "JLPT N5 Practice Test 2 — Reading",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/2/grammar",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3],
+        "title": "Đoạn văn ngắn (Câu 1 – Câu 3)",
+        "instruction": "Đọc 3 đoạn văn ngắn dưới đây và trả lời các câu hỏi tương ứng:",
+        "paragraphs": [
+          "（1）ジョンさん\n[来週|らいしゅう]の[土曜日|どようび]（5[月|がつ]26[日|にち]）は ひまですか。○○[市|し]で アカシア[祭|まつ]りが ありますから、いっしょに いきませんか。\n[田中|たなか]\n\n[田中|たなか]さん\nごめんなさい。その[日|ひ]は、クラスメートと [一緒|いっしょ]に サッカーの [試合|しあい]を [見|み]に[行|い]きます。また[今度|こんど] あそびましょう。\nジョン",
+          "（2）[最近|さいきん]、「PK」や「KO」といった あたらしい ことばが でましたね。その いみを [知|し]ってしますか。また、「ハイビジョンテレビ」という あたらしい テレビが でました。\n[言葉|ことば]は みえないものです。テレビは みえるものです。わたしたちは いつも ふるいものを すてて、あたらしくて べんりな ものを つくります。わたしたちは <u>こんな どうぶつ</u>です。",
+          "（3）[川村|かわむら]：「すみません、[大家|おおや]さん。」\n[大家|おおや]：「はい、なんですか。」\n[川村|かわむら]：「ペットを かいたいんですが、ねこを かっても いいですか。」\n[大家|おおや]：「ねこでも いぬでも だいじょうぶですよ。」"
+        ],
+        "vietnamese": [
+          "(1) Gửi John,\nThứ Bảy tuần sau (26/5) bạn có rảnh không? Ở thành phố ○○ có lễ hội Acacia, chúng ta cùng đi nhé?\nTanaka\n\nGửi Tanaka,\nXin lỗi nhé. Hôm đó mình đi xem trận đấu bóng đá cùng bạn cùng lớp rồi. Lần sau chúng ta đi chơi nhé.\nJohn",
+          "(2) Gần đây xuất hiện những từ mới như \"PK\" hay \"KO\" nhỉ. Bạn có biết ý nghĩa của chúng không? Ngoài ra còn có loại TV mới gọi là \"TV độ nét cao (Hi-Vision)\".\nNgôn từ là thứ không nhìn thấy được. TV là thứ nhìn thấy được. Chúng ta luôn vứt bỏ những thứ cũ kỹ và tạo ra những thứ mới mẻ, tiện lợi. Chúng ta là loài động vật như vậy đấy.",
+          "(3) Kawamura: \"Xin lỗi, bác chủ nhà ơi.\"\nChủ nhà: \"Vâng, có chuyện gì thế?\"\nKawamura: \"Cháu muốn nuôi thú cưng, cháu nuôi mèo có được không ạ?\"\nChủ nhà: \"Mèo hay chó đều được hết nhé.\""
+        ]
+      },
+      {
+        "questionNumbers": [4, 5],
+        "title": "Đoạn văn dài (Câu 4 – Câu 5)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "いま、わたしたちは インターネットをつかって、うちに いながら、いろいろなことが できます。イーメールを[送|おく]ったり、しりょうを [調|しら]べたり、かいものを したりします。<u>インターネットは ほんとうに べんりな もの</u>ですね。",
+          "しかし、インターネットは いいこと だけ ではありません。まいにち、インターネットに でて、がっこうに いきたくなくなる がくせいが おおく いると みなさんは しって いますね。また、インターネットを つかって、わるい ことを するひとも すくなく ありません。インターネットを どうつかうか、もういちど かんがえましょう。"
+        ],
+        "vietnamese": [
+          "Hiện nay, chúng ta sử dụng internet và ngay cả khi đang ở nhà vẫn có thể làm được rất nhiều việc. Chẳng hạn như gửi email, tra cứu tài liệu, mua sắm. Internet quả thực là một thứ rất tiện lợi nhỉ.",
+          "Tuy nhiên, internet không chỉ có những điều tốt. Mọi người đều biết rằng có rất nhiều học sinh ngày nào cũng lên mạng đến mức không muốn đi học nữa. Ngoài ra, cũng không ít người lợi dụng internet để làm việc xấu. Chúng ta hãy suy nghĩ lại một lần nữa về cách sử dụng internet nhé."
+        ]
+      },
+      {
+        "questionNumbers": [6],
+        "title": "Tìm thông tin (Câu 6)",
+        "instruction": "Xem lịch trình dưới đây và trả lời câu hỏi:",
+        "paragraphs": [
+          "[社長|しゃちょう]のスケジュール\n2[月|がつ]23[日|にち]([木|もく])\n●10:00~12:00　[横浜|よこはま][支社|ししゃ]で[会議|かいぎ]\n●12:00~13:00　[昼食|ちゅうしょく]\n●13:30~15:00　[佐藤|さとう][商社|しょうしゃ]の[田中|たなか]さんと[会|あ]う\n●15:30~16:00　[空港|くうこう]へ [中国|ちゅうごく]からの お[客|きゃく]さんを [迎|むか]えに[行|い]く\n●17:00~　[東京|とうきょう]のレストランで[夕食|ゆうしょく]"
+        ],
+        "vietnamese": [
+          "Lịch trình của Giám đốc\nThứ Năm, ngày 23 tháng 2\n● 10:00~12:00: Họp tại chi nhánh Yokohama\n● 12:00~13:00: Ăn trưa\n● 13:30~15:00: Gặp anh/chị Tanaka của công ty thương mại Sato\n● 15:30~16:00: Ra sân bay đón khách từ Trung Quốc\n● 17:00~: Ăn tối tại nhà hàng ở Tokyo"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "jlptpt-reading-02-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "どうして [田中|たなか]さんは ジョンさんに メールを しましたか。",
+        "options": [
+          "ジョンさんと アカシア[祭|まつ]りに、もれたから。",
+          "ジョンさんと アカシア[祭|まつ]りに [行|い]きたいからです。",
+          "ジョンさんと サッカーの[試合|しあい]を [見|み]たいからです。",
+          "ジョンさんと サッカーの[試合|しあい]を [見|み]たからです。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "ジョンさんと アカシア[祭|まつ]りに [行|い]きたいからです。",
+        "vietnamese": "Tại sao anh Tanaka lại gửi email cho anh John? — Vì anh ấy muốn đi lễ hội Acacia cùng với anh John.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Tanaka hỏi John có rảnh không và rủ 「アカシア祭りがありますから、いっしょにいきませんか」 (cùng đi lễ hội Acacia nhé), cho thấy Tanaka muốn đi cùng John."
+      },
+      {
+        "id": "jlptpt-reading-02-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "<u>「こんな どうぶつです」</u>とあるが、どんな どうぶつですか。",
+        "options": [
+          "テレビを つくる どうぶつです。",
+          "ことばを つくる どうぶつです。",
+          "べんりな ものを つくる どうぶつです。",
+          "「PK」などを つくる どうぶつです。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "べんりな ものを つくる どうぶつです。",
+        "vietnamese": "Trong bài có câu \"là loài động vật như vậy\", vậy đó là loài động vật như thế nào? — Là loài động vật tạo ra những thứ tiện lợi.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Cụm 「こんなどうぶつ」 chỉ câu đứng ngay trước đó: 「ふるいものをすてて、あたらしくてべんりなものをつくります」 (tạo ra những thứ mới và tiện lợi)."
+      },
+      {
+        "id": "jlptpt-reading-02-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "ペットをかっても いいですか。",
+        "options": [
+          "ねこも いぬも だめです。",
+          "ねこが きらいから、だめです。",
+          "いぬは だめです。",
+          "ねこも いぬも いいです。"
+        ],
+        "correctOption": 4,
+        "fullSentence": "ねこも いぬも いいです。",
+        "vietnamese": "Có được nuôi thú cưng không? — Cả mèo và chó đều được.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Chủ nhà trả lời 「ねこでもいぬでもだいじょうぶですよ」, nghĩa là nuôi mèo hay nuôi chó đều được."
+      },
+      {
+        "id": "jlptpt-reading-02-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "どうして「<u>インターネットは ほんとうに べんりな もの</u>」と [言|い]って いますか。",
+        "options": [
+          "インターネットでべんきょうができますから。",
+          "インターネットでやりたいことができますから。",
+          "インターネットがないと、かいものができません。",
+          "インターネットがあるから、がっこうがもういりませんから。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "インターネットでやりたいことができますから。",
+        "vietnamese": "Tại sao tác giả nói \"internet quả thực là một thứ rất tiện lợi\"? — Vì có thể làm những việc mình muốn bằng internet.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Đoạn văn viết ở nhà ta có thể làm nhiều việc như gửi email, tra tài liệu, mua sắm (「いろいろなことができます」), tức là làm được những việc mình muốn."
+      },
+      {
+        "id": "jlptpt-reading-02-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "ただしい ものは どれですか。",
+        "options": [
+          "インターネットには わるいことしか ありません。",
+          "インターネットは とても べんりです。",
+          "インターネットの つかいかたは むずかしいです。",
+          "インターネットは がくせいには つかえません。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "インターネットは とても べんりです。",
+        "vietnamese": "Câu nào sau đây là đúng? — Internet rất tiện lợi.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Bài đọc khẳng định 「インターネットはほんとうにべんりなものですね」 (internet thực sự rất tiện lợi), còn các lựa chọn khác đều sai lệch với nội dung bài."
+      },
+      {
+        "id": "jlptpt-reading-02-q06",
+        "number": 6,
+        "type": "reading",
+        "prompt": "[午前中|ごぜんちゅう]の [会議|かいぎ]は どこで ありますか。",
+        "options": [
+          "[佐藤|さとう][商社|しょうしゃ]です。",
+          "[中国|ちゅうごく]です。",
+          "[横浜|よこはま][支社|ししゃ]です。",
+          "[東京|とうきょう]のレストランです。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[横浜|よこはま][支社|ししゃ]です。",
+        "vietnamese": "Cuộc họp buổi sáng diễn ra ở đâu? — Ở chi nhánh Yokohama.",
+        "grammarPoint": "Tìm thông tin",
+        "explanation": "Trong lịch trình, mục buổi sáng ghi rõ 「10:00~12:00 横浜支社で会議」 (họp tại chi nhánh Yokohama)."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-reading-03",
+    "skill": "reading",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 3,
+    "title": "Bộ 03",
+    "sourceTitle": "JLPT N5 Practice Test 3 — Reading",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/3/grammar",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3],
+        "title": "Đoạn văn ngắn (Câu 1 – Câu 3)",
+        "instruction": "Đọc 3 đoạn văn ngắn (1), (2), (3) dưới đây và trả lời các câu hỏi tương ứng:",
+        "paragraphs": [
+          "(1) これはねこです。ねこはかわいいです。",
+          "(2) きょうはあついです。そらは[青|あお]いです。",
+          "(3) [私|わたし]は[学生|がくせい]です。[毎日|まいにち]、[学校|がっこう]に[行|い]きます。"
+        ],
+        "vietnamese": [
+          "(1) Đây là con mèo. Con mèo rất dễ thương.",
+          "(2) Hôm nay trời nóng. Bầu trời màu xanh.",
+          "(3) Tôi là học sinh. Mỗi ngày tôi đều đi học."
+        ]
+      },
+      {
+        "questionNumbers": [4, 5],
+        "title": "Đoạn văn dài (Câu 4 – Câu 5)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "たなかさんは[毎日|まいにち]こうえんへ[行|い]きます。こうえんでジョギングをします。そして、しょくどうでひるごはんを[食|た]べます。たなかさんはカレーがすきです。"
+        ],
+        "vietnamese": [
+          "Anh Tanaka mỗi ngày đều đi đến công viên. Anh ấy chạy bộ ở công viên. Sau đó, anh ấy ăn trưa ở nhà ăn. Anh Tanaka thích món cà ri."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "jlptpt-reading-03-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "ねこはどうですか。",
+        "options": [
+          "[大|おお]きい",
+          "かわいい",
+          "こわい",
+          "はやい"
+        ],
+        "correctOption": 2,
+        "fullSentence": "かわいい",
+        "vietnamese": "Con mèo như thế nào? — Dễ thương.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (1) viết rõ 「ねこはかわいいです」 (con mèo dễ thương)."
+      },
+      {
+        "id": "jlptpt-reading-03-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "そらは[何色|なにいろ]ですか。",
+        "options": [
+          "[赤|あか]い",
+          "[黄色|きいろ]い",
+          "[青|あお]い",
+          "[白|しろ]い"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[青|あお]い",
+        "vietnamese": "Bầu trời màu gì? — Màu xanh.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (2) nêu rõ 「そらは青いです」 (bầu trời màu xanh)."
+      },
+      {
+        "id": "jlptpt-reading-03-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "[私|わたし]は[毎日|まいにち]どこに[行|い]きますか。",
+        "options": [
+          "[会社|かいしゃ]",
+          "[公園|こうえん]",
+          "[病院|びょういん]",
+          "[学校|がっこう]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[学校|がっこう]",
+        "vietnamese": "Mỗi ngày tôi đi đâu? — Trường học.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (3) viết 「毎日、学校に行きます」 (mỗi ngày tôi đi đến trường)."
+      },
+      {
+        "id": "jlptpt-reading-03-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "たなかさんはどこでジョギングをしますか。",
+        "options": [
+          "こうえん",
+          "しょくどう",
+          "スーパー",
+          "[学校|がっこう]"
+        ],
+        "correctOption": 1,
+        "fullSentence": "こうえん",
+        "vietnamese": "Anh Tanaka chạy bộ ở đâu? — Công viên.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Đoạn văn viết rõ 「こうえんでジョギングをします」 (anh ấy chạy bộ ở công viên)."
+      },
+      {
+        "id": "jlptpt-reading-03-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "たなかさんは[何|なに]がすきですか。",
+        "options": [
+          "さしみ",
+          "カレー",
+          "ラーメン",
+          "パン"
+        ],
+        "correctOption": 2,
+        "fullSentence": "カレー",
+        "vietnamese": "Anh Tanaka thích gì? — Cà ri.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Câu cuối của đoạn văn viết 「たなかさんはカレーがすきです」 (anh Tanaka thích cà ri)."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-reading-04",
+    "skill": "reading",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 4,
+    "title": "Bộ 04",
+    "sourceTitle": "JLPT N5 Practice Test 4 — Reading",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/4/grammar",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3],
+        "title": "Đoạn văn ngắn (Câu 1 – Câu 3)",
+        "instruction": "Đọc 3 đoạn văn ngắn (1), (2), (3) dưới đây và trả lời các câu hỏi tương ứng:",
+        "paragraphs": [
+          "(1) これは[私|わたし]の[犬|いぬ]です。[名前|なまえ]はポチです。ポチは[白|しろ]い[犬|いぬ]です。",
+          "(2) [今日|きょう]の[天気|てんき]は[晴|は]れです。[空|そら]は[青|あお]くて、[雲|くも]がありません。[公園|こうえん]に[行|い]きます。",
+          "(3) [田中|たなか]さんは[先生|せんせい]です。[彼|かれ]は[毎日|まいにち][学校|がっこう]に[行|い]きます。"
+        ],
+        "vietnamese": [
+          "(1) Đây là con chó của tôi. Tên nó là Pochi. Pochi là một con chó màu trắng.",
+          "(2) Thời tiết hôm nay nắng đẹp. Bầu trời xanh và không có mây. Tôi sẽ đi công viên.",
+          "(3) Thầy Tanaka là giáo viên. Mỗi ngày thầy đều đến trường."
+        ]
+      },
+      {
+        "questionNumbers": [4, 5],
+        "title": "Đoạn văn dài (Câu 4 – Câu 5)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "[私|わたし]は[毎日|まいにち][朝|あさ]ごはんを[食|た]べます。[朝|あさ]ごはんはパンとたまごです。[昼|ひる]ごはんは[学校|がっこう]で[食|た]べます。[昼|ひる]ごはんはおにぎりです。[夜|よる]ごはんはカレーです。"
+        ],
+        "vietnamese": [
+          "Mỗi ngày tôi đều ăn sáng. Bữa sáng gồm bánh mì và trứng. Bữa trưa tôi ăn ở trường. Bữa trưa là cơm nắm. Bữa tối là cà ri."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "jlptpt-reading-04-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "ポチは[何色|なにいろ]の[犬|いぬ]ですか？",
+        "options": [
+          "[黒|くろ]い",
+          "[茶色|ちゃいろ]の",
+          "[赤|あか]い",
+          "[白|しろ]い"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[白|しろ]い",
+        "vietnamese": "Pochi là con chó màu gì? — Màu trắng.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (1) viết rõ 「ポチは白い犬です」 (Pochi là một con chó màu trắng)."
+      },
+      {
+        "id": "jlptpt-reading-04-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "[今日|きょう]の[天気|てんき]はどうですか？",
+        "options": [
+          "[晴|は]れ",
+          "[雨|あめ]",
+          "[曇|くも]り",
+          "[雪|ゆき]"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[晴|は]れ",
+        "vietnamese": "Thời tiết hôm nay thế nào? — Nắng đẹp.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (2) viết 「今日の天気は晴れです」 (thời tiết hôm nay nắng đẹp) và trời không có mây."
+      },
+      {
+        "id": "jlptpt-reading-04-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "[田中|たなか]さんは[何|なに]をしていますか？",
+        "options": [
+          "[学生|がくせい]です",
+          "[先生|せんせい]です",
+          "[医者|いしゃ]です",
+          "エンジニアです"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[先生|せんせい]です",
+        "vietnamese": "Thầy Tanaka làm nghề gì? — Là giáo viên.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (3) nêu rõ 「田中さんは先生です」 (thầy Tanaka là giáo viên)."
+      },
+      {
+        "id": "jlptpt-reading-04-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "[私|わたし]の[朝|あさ]ごはんは[何|なん]ですか。",
+        "options": [
+          "おにぎり",
+          "カレー",
+          "パンとたまご",
+          "りんご"
+        ],
+        "correctOption": 3,
+        "fullSentence": "パンとたまご",
+        "vietnamese": "Bữa sáng của tôi là gì? — Bánh mì và trứng.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Đoạn văn viết 「朝ごはんはパンとたまごです」 (bữa sáng là bánh mì và trứng); còn cơm nắm là bữa trưa và cà ri là bữa tối."
+      },
+      {
+        "id": "jlptpt-reading-04-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "[昼|ひる]ごはんはどこで[食|た]べますか。",
+        "options": [
+          "[家|いえ]",
+          "[友達|ともだち]の[家|いえ]",
+          "[公園|こうえん]",
+          "[学校|がっこう]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[学校|がっこう]",
+        "vietnamese": "Ăn trưa ở đâu? — Ở trường.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Đoạn văn viết rõ 「昼ごはんは学校で食べます」 (bữa trưa ăn ở trường)."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-reading-05",
+    "skill": "reading",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 5,
+    "title": "Bộ 05",
+    "sourceTitle": "JLPT N5 Practice Test 5 — Reading",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/5/grammar",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3],
+        "title": "Đoạn văn ngắn (Câu 1 – Câu 3)",
+        "instruction": "Đọc 3 đoạn văn ngắn (1), (2), (3) dưới đây và trả lời các câu hỏi tương ứng:",
+        "paragraphs": [
+          "(1) これは[私|わたし]の[犬|いぬ]です。[犬|いぬ]の[名前|なまえ]はポチです。ポチは[白|しろ]いです。",
+          "(2) [毎朝|まいあさ]、[私|わたし]はパンを[食|た]べます。そして、[牛乳|ぎゅうにゅう]を[飲|の]みます。",
+          "(3) [私|わたし]の[学校|がっこう]は[大|おお]きいです。[学校|がっこう]の[前|まえ]に[公園|こうえん]があります。"
+        ],
+        "vietnamese": [
+          "(1) Đây là con chó của tôi. Tên của con chó là Pochi. Pochi màu trắng.",
+          "(2) Mỗi sáng, tôi ăn bánh mì. Và tôi uống sữa bò.",
+          "(3) Trường học của tôi rất lớn. Trước trường có một công viên."
+        ]
+      },
+      {
+        "questionNumbers": [4, 5],
+        "title": "Đoạn văn dài (Câu 4 – Câu 5)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "けんさんはあさごはんをたべます。たまごとパンをたべます。そして、ミルクをのみます。けんさんはあさごはんがすきです。"
+        ],
+        "vietnamese": [
+          "Ken ăn bữa sáng. Cậu ấy ăn trứng và bánh mì. Sau đó, cậu ấy uống sữa. Ken thích bữa sáng."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "jlptpt-reading-05-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "[犬|いぬ]の[名前|なまえ]は[何|なん]ですか。",
+        "options": [
+          "タロウ",
+          "ポチ",
+          "ハナ",
+          "クロ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "ポチ",
+        "vietnamese": "Tên của con chó là gì? — Pochi.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (1) viết rõ 「犬の名前はポチです」 (tên của con chó là Pochi)."
+      },
+      {
+        "id": "jlptpt-reading-05-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "[毎朝|まいあさ]、[私|わたし]は[何|なに]を[飲|の]みますか。",
+        "options": [
+          "お[茶|ちゃ]",
+          "[水|みず]",
+          "[牛乳|ぎゅうにゅう]",
+          "ジュース"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[牛乳|ぎゅうにゅう]",
+        "vietnamese": "Mỗi sáng tôi uống gì? — Sữa bò.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (2) viết 「牛乳を飲みます」 (tôi uống sữa bò)."
+      },
+      {
+        "id": "jlptpt-reading-05-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "[学校|がっこう]の[前|まえ]に[何|なに]がありますか。",
+        "options": [
+          "[図書館|としょかん]",
+          "[駅|えき]",
+          "[店|みせ]",
+          "[公園|こうえん]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[公園|こうえん]",
+        "vietnamese": "Trước trường học có gì? — Công viên.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (3) nêu rõ 「学校の前に公園があります」 (trước trường học có công viên)."
+      },
+      {
+        "id": "jlptpt-reading-05-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "けんさんはあさごはんに[何|なに]をたべますか。",
+        "options": [
+          "たまごとパン",
+          "ごはんとさかな",
+          "カレーとごはん",
+          "サラダとにく"
+        ],
+        "correctOption": 1,
+        "fullSentence": "たまごとパン",
+        "vietnamese": "Ken ăn gì vào bữa sáng? — Trứng và bánh mì.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Đoạn văn viết rõ 「たまごとパンをたべます」 (Ken ăn trứng và bánh mì)."
+      },
+      {
+        "id": "jlptpt-reading-05-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "けんさんは[何|なに]をのみますか。",
+        "options": [
+          "おちゃ",
+          "ミルク",
+          "こうちゃ",
+          "ジュース"
+        ],
+        "correctOption": 2,
+        "fullSentence": "ミルク",
+        "vietnamese": "Ken uống gì? — Sữa.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Đoạn văn viết 「ミルクをのみます」 (Ken uống sữa)."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-reading-06",
+    "skill": "reading",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 6,
+    "title": "Bộ 06",
+    "sourceTitle": "JLPT N5 Practice Test 6 — Reading",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/6/grammar",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3],
+        "title": "Đoạn văn ngắn (Câu 1 – Câu 3)",
+        "instruction": "Đọc 3 đoạn văn ngắn (1), (2), (3) dưới đây và trả lời các câu hỏi tương ứng:",
+        "paragraphs": [
+          "(1) これは わたしの いぬです。いぬの なまえは ポチです。ポチは しろいです。",
+          "(2) わたしは きのう こうえんに いきました。そこで おべんとうを たべました。おべんとうは おいしかったです。",
+          "(3) まりこさんは まいにち じてんしゃで がっこうに いきます。がっこうは ちかいです。"
+        ],
+        "vietnamese": [
+          "(1) Đây là con chó của tôi. Tên con chó là Pochi. Pochi màu trắng.",
+          "(2) Hôm qua tôi đã đi công viên. Tôi đã ăn cơm hộp ở đó. Cơm hộp rất ngon.",
+          "(3) Mariko mỗi ngày đều đi học bằng xe đạp. Trường học rất gần."
+        ]
+      },
+      {
+        "questionNumbers": [4, 5],
+        "title": "Đoạn văn dài (Câu 4 – Câu 5)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "[私|わたし]の[名前|なまえ]はたけしです。[私|わたし]は[毎朝|まいあさ]６[時|じ]に[起|お]きます。[朝|あさ]ごはんを[食|た]べて、[学校|がっこう]に[行|い]きます。[学校|がっこう]は８[時|じ]に[始|はじ]まります。[私|わたし]は[数学|すうがく]が[好|す]きです。[放課後|ほうかご]、[友達|ともだち]と[公園|こうえん]で[遊|あそ]びます。"
+        ],
+        "vietnamese": [
+          "Tên tôi là Takeshi. Mỗi sáng tôi thức dậy lúc 6 giờ. Tôi ăn sáng rồi đi học. Trường học bắt đầu lúc 8 giờ. Tôi thích môn toán. Sau giờ học, tôi chơi với bạn ở công viên."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "jlptpt-reading-06-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "いぬの なまえは なんですか。",
+        "options": [
+          "タロウ",
+          "ハナ",
+          "ポチ",
+          "ミケ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "ポチ",
+        "vietnamese": "Tên của con chó là gì? — Pochi.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (1) viết rõ 「いぬのなまえはポチです」 (tên con chó là Pochi)."
+      },
+      {
+        "id": "jlptpt-reading-06-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "わたしは きのう どこに いきましたか。",
+        "options": [
+          "うみ",
+          "やま",
+          "まち",
+          "こうえん"
+        ],
+        "correctOption": 4,
+        "fullSentence": "こうえん",
+        "vietnamese": "Hôm qua tôi đã đi đâu? — Công viên.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (2) viết 「きのうこうえんにいきました」 (hôm qua tôi đã đi công viên)."
+      },
+      {
+        "id": "jlptpt-reading-06-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "まりこさんは まいにち なにで がっこうに いきますか。",
+        "options": [
+          "じてんしゃ",
+          "バス",
+          "くるま",
+          "でんしゃ"
+        ],
+        "correctOption": 1,
+        "fullSentence": "じてんしゃ",
+        "vietnamese": "Mariko mỗi ngày đi học bằng phương tiện gì? — Xe đạp.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (3) viết 「じてんしゃでがっこうにいきます」 (đi học bằng xe đạp)."
+      },
+      {
+        "id": "jlptpt-reading-06-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "たけしさんは[何時|なんじ]に[起|お]きますか。",
+        "options": [
+          "５[時|じ]",
+          "６[時|じ]",
+          "７[時|じ]",
+          "８[時|じ]"
+        ],
+        "correctOption": 2,
+        "fullSentence": "６[時|じ]",
+        "vietnamese": "Takeshi thức dậy lúc mấy giờ? — 6 giờ.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Đoạn văn viết 「毎朝６時に起きます」 (mỗi sáng thức dậy lúc 6 giờ); còn 8 giờ là giờ bắt đầu học."
+      },
+      {
+        "id": "jlptpt-reading-06-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "たけしさんは[何|なに]が[好|す]きですか。",
+        "options": [
+          "[体育|たいいく]",
+          "[音楽|おんがく]",
+          "[数学|すうがく]",
+          "[英語|えいご]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[数学|すうがく]",
+        "vietnamese": "Takeshi thích môn gì? — Toán học.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Đoạn văn viết rõ 「私は数学が好きです」 (tôi thích môn toán)."
+      }
+    ]
+  },
+  {
+    "id": "jlptpt-reading-07",
+    "skill": "reading",
+    "sourceId": "jlptpracticetest",
+    "exerciseNumber": 7,
+    "title": "Bộ 07",
+    "sourceTitle": "JLPT N5 Practice Test 7 — Reading",
+    "sourceUrl": "https://www.jlptpracticetest.com/n5/7/grammar",
+    "passages": [
+      {
+        "questionNumbers": [1, 2, 3],
+        "title": "Đoạn văn ngắn (Câu 1 – Câu 3)",
+        "instruction": "Đọc 3 đoạn văn ngắn (1), (2), (3) dưới đây và trả lời các câu hỏi tương ứng:",
+        "paragraphs": [
+          "(1) これは[私|わたし]の[犬|いぬ]です。[名前|なまえ]はジョンです。ジョンは[大|おお]きいです。",
+          "(2) [私|わたし]の[好|す]きな[食|た]べ[物|もの]はりんごです。[毎朝|まいあさ]、りんごをたべます。",
+          "(3) [今日|きょう]は[火曜日|かようび]です。[私|わたし]は[学校|がっこう]に[行|い]きます。"
+        ],
+        "vietnamese": [
+          "(1) Đây là con chó của tôi. Tên nó là John. John rất to lớn.",
+          "(2) Món ăn yêu thích của tôi là táo. Mỗi sáng tôi đều ăn táo.",
+          "(3) Hôm nay là thứ Ba. Tôi đi đến trường."
+        ]
+      },
+      {
+        "questionNumbers": [4, 5],
+        "title": "Đoạn văn dài (Câu 4 – Câu 5)",
+        "instruction": "Đọc đoạn văn sau và trả lời các câu hỏi:",
+        "paragraphs": [
+          "[私|わたし]は[毎朝|まいあさ][七時|しちじ]に[起|お]きます。[朝|あさ]ごはんにパンと[牛乳|ぎゅうにゅう]を[食|た]べます。[学校|がっこう]は[八時|はちじ]に[始|はじ]まります。[学校|がっこう]で[友達|ともだち]とサッカーをします。"
+        ],
+        "vietnamese": [
+          "Mỗi sáng tôi thức dậy lúc 7 giờ. Bữa sáng tôi dùng bánh mì và sữa bò. Trường học bắt đầu lúc 8 giờ. Ở trường tôi chơi đá bóng cùng bạn bè."
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "jlptpt-reading-07-q01",
+        "number": 1,
+        "type": "reading",
+        "prompt": "[私|わたし]の[犬|いぬ]の[名前|なまえ]は[何|なん]ですか。",
+        "options": [
+          "タロウ",
+          "シロ",
+          "ポチ",
+          "ジョン"
+        ],
+        "correctOption": 4,
+        "fullSentence": "ジョン",
+        "vietnamese": "Tên con chó của tôi là gì? — John.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (1) viết rõ 「名前はジョンです」 (tên nó là John)."
+      },
+      {
+        "id": "jlptpt-reading-07-q02",
+        "number": 2,
+        "type": "reading",
+        "prompt": "[私|わたし]が[毎朝|まいあさ][食|た]べるものは[何|なん]ですか。",
+        "options": [
+          "りんご",
+          "バナナ",
+          "パン",
+          "チョコレート"
+        ],
+        "correctOption": 1,
+        "fullSentence": "りんご",
+        "vietnamese": "Mỗi sáng tôi ăn gì? — Táo.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (2) viết 「毎朝、りんごをたべます」 (mỗi sáng tôi ăn táo)."
+      },
+      {
+        "id": "jlptpt-reading-07-q03",
+        "number": 3,
+        "type": "reading",
+        "prompt": "[今日|きょう]は[何曜日|なんようび]ですか。",
+        "options": [
+          "[月曜日|げつようび]",
+          "[火曜日|かようび]",
+          "[水曜日|すいようび]",
+          "[金曜日|きんようび]"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[火曜日|かようび]",
+        "vietnamese": "Hôm nay là thứ mấy? — Thứ Ba.",
+        "grammarPoint": "Đọc hiểu ngắn",
+        "explanation": "Đoạn (3) nêu rõ 「今日は火曜日です」 (hôm nay là thứ Ba)."
+      },
+      {
+        "id": "jlptpt-reading-07-q04",
+        "number": 4,
+        "type": "reading",
+        "prompt": "[私|わたし]は[何時|なんじ]に[起|お]きますか。",
+        "options": [
+          "[六時|ろくじ]",
+          "[八時|はちじ]",
+          "[七時|しちじ]",
+          "[九時|くじ]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[七時|しちじ]",
+        "vietnamese": "Tôi thức dậy lúc mấy giờ? — 7 giờ.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Đoạn văn viết 「毎朝七時に起きます」 (mỗi sáng thức dậy lúc 7 giờ); còn 8 giờ là giờ trường bắt đầu."
+      },
+      {
+        "id": "jlptpt-reading-07-q05",
+        "number": 5,
+        "type": "reading",
+        "prompt": "[学校|がっこう]は[何時|なんじ]に[始|はじ]まりますか。",
+        "options": [
+          "[七時|しちじ]",
+          "[九時|くじ]",
+          "[十時|じゅうじ]",
+          "[八時|はちじ]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[八時|はちじ]",
+        "vietnamese": "Trường học bắt đầu lúc mấy giờ? — 8 giờ.",
+        "grammarPoint": "Đọc hiểu dài",
+        "explanation": "Đoạn văn viết rõ 「学校は八時に始まります」 (trường học bắt đầu lúc 8 giờ)."
+      }
+    ]
+  }
+]

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Menu } from 'lucide-react';
-import { LESSONS_BY_SKILL, SKILLS, SKILL_MAP } from '../../data/registry';
+import { Globe, Menu } from 'lucide-react';
+import { LESSONS_BY_SKILL, SKILLS, SKILL_MAP, SOURCE_MAP } from '../../data/registry';
 import type { Lesson, SkillId } from '../../types';
 import { SkillIcon } from '../shared/SkillIcon';
 
@@ -24,6 +24,7 @@ export const Topbar: React.FC<TopbarProps> = ({
   onSelectSkill,
 }) => {
   const skillMeta = SKILL_MAP[activeSkill];
+  const sourceMeta = activeLesson ? SOURCE_MAP[activeLesson.sourceId] : null;
 
   const heading = isReviewOpen
     ? 'Ôn tập câu sai & Đánh dấu'
@@ -53,6 +54,13 @@ export const Topbar: React.FC<TopbarProps> = ({
           )}
 
           <h1 className="topbar-heading">{heading}</h1>
+
+          {sourceMeta && !isReviewOpen && (
+            <span className="topbar-source-pill" title={`Nguồn: ${sourceMeta.label}`}>
+              <Globe size={12} />
+              <span>{sourceMeta.label}</span>
+            </span>
+          )}
         </div>
 
         <div className="topbar-controls">

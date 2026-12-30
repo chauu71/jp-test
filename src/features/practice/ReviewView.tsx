@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Bookmark, CheckCircle2, Eye, EyeOff, ListOrdered, Shuffle } from 'lucide-react';
-import { LESSONS_BY_SKILL, QUESTION_LOOKUP, SKILLS, SKILL_MAP } from '../../data/registry';
+import { LESSONS_BY_SKILL, QUESTION_LOOKUP, SKILLS, SKILL_MAP, SOURCE_MAP } from '../../data/registry';
 import type { Lesson, ReadingPassage, SkillId } from '../../types';
 import { shuffleArray } from '../../utils/shuffle';
 import { QuestionCard } from '../shared/QuestionCard';
@@ -229,6 +229,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
             if (!entry) return null;
             const { lesson, question } = entry;
             const skillName = SKILL_MAP[lesson.skill].shortLabel;
+            const sourceShort = SOURCE_MAP[lesson.sourceId].shortLabel;
             const matchedPassage = findMatchingPassage(lesson, question.number);
             const prefix = isShuffled ? `#${idx + 1} · ` : '';
 
@@ -241,7 +242,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
                 isBookmarked={bookmarkedSet.has(id)}
                 isWrongInPool={wrongSet.has(id)}
                 isAnswerOpen={Boolean(openAnswers[id])}
-                sourceLabel={`${prefix}${skillName} · ${lesson.title} · Câu ${question.number}`}
+                sourceLabel={`${prefix}${sourceShort} · ${skillName} · ${lesson.title} · Câu ${question.number}`}
                 reviewPassage={matchedPassage}
                 showMasteredButton
                 onSelectOption={onSelectOption}
