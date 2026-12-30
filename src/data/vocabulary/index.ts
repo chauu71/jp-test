@@ -11,4 +11,8 @@ export const VOCABULARY_LESSONS: Lesson[] = [
   ...(batch4 as unknown as Omit<Lesson, 'sourceId'>[]),
 ]
   .sort((a, b) => a.exerciseNumber - b.exerciseNumber)
-  .map((lesson) => ({ ...lesson, sourceId: 'japanesetest4you' as const }));
+  .map((lesson) => ({
+    ...lesson,
+    title: `Bộ ${String(lesson.exerciseNumber).padStart(2, '0')}`,
+    sourceId: 'japanesetest4you' as const,
+  }));

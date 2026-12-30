@@ -226,7 +226,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
         ))}
       </div>
 
-      <nav className="lesson-pager" aria-label="Chuyển bài học">
+      <nav className="lesson-pager" aria-label="Chuyển bộ đề">
         <button
           id="prev-exercise-btn"
           type="button"
@@ -235,7 +235,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
           onClick={onPrevLesson}
         >
           <ChevronLeft size={18} />
-          <span>Bài trước</span>
+          <span>Bộ trước</span>
         </button>
 
         <button
@@ -245,7 +245,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
           disabled={lessonIndex >= totalLessons - 1}
           onClick={onNextLesson}
         >
-          <span>Bài tiếp theo</span>
+          <span>Bộ tiếp theo</span>
           <ChevronRight size={18} />
         </button>
       </nav>

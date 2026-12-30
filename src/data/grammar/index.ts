@@ -29,7 +29,7 @@ export const GRAMMAR_LESSONS: Lesson[] = rawBatches
     skill: 'grammar' as const,
     sourceId: 'japanesetest4you' as const,
     exerciseNumber: ex.exerciseNumber,
-    title: ex.title,
+    title: `Bộ ${String(ex.exerciseNumber).padStart(2, '0')}`,
     sourceTitle: ex.sourceTitle,
     sourceUrl: ex.sourceUrl,
     passage: ex.passage,

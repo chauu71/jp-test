@@ -7,7 +7,7 @@ interface RubyTextProps {
 }
 
 const UNDERLINE_REGEX = /(<u>[\s\S]*?<\/u>)/g;
-const TOKEN_REGEX = /(\[[^|\]]+\|[^\]]+\]|…★…|_{3,}|「[１-５1-5]」)/g;
+const TOKEN_REGEX = /(\[[^|\]]+\|[^\]]+\]|…★…|_{3,}|（\s*）|「[１-５1-5]」)/g;
 
 function renderTokens(segment: string, showFurigana: boolean, keyPrefix: string): React.ReactNode {
   const parts = segment.split(TOKEN_REGEX);
@@ -43,7 +43,7 @@ function renderTokens(segment: string, showFurigana: boolean, keyPrefix: string)
       );
     }
 
-    if (/^_{3,}$/.test(part)) {
+    if (/^_{3,}$/.test(part) || /^（\s*）$/.test(part)) {
       return <span key={key} className="blank-slot" aria-label="chỗ trống" />;
     }
 

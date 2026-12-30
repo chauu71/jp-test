@@ -79,14 +79,14 @@ export const Sidebar: React.FC<SidebarProps> = ({
               </div>
               <div>
                 <div className="brand-name">JLPT N5 Practice</div>
-                <div className="brand-sub">5 kỹ năng · {ALL_LESSONS.length} bài luyện thi</div>
+                <div className="brand-sub">5 kỹ năng · {ALL_LESSONS.length} bộ luyện thi</div>
               </div>
             </div>
             <button
               type="button"
               className="sidebar-close-btn"
               onClick={onClose}
-              aria-label="Đóng danh sách bài"
+              aria-label="Đóng danh sách bộ đề"
             >
               <X size={20} />
             </button>
@@ -155,7 +155,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
 
           <div className="nav-section-label">
             <span>
-              {skillMeta.label} ({skillLessons.length} bài)
+              {skillMeta.label} ({skillLessons.length} bộ)
             </span>
             <span className="nav-section-jp">{skillMeta.japaneseLabel}</span>
           </div>
@@ -190,7 +190,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
 
           {skillLessons.length === 0 ? (
             <div className="sidebar-empty-hint">
-              Chưa có bài {skillMeta.label.toLowerCase()}. Khung giao diện đã sẵn sàng để nạp bài mới bất cứ lúc nào.
+              Chưa có bộ {skillMeta.label.toLowerCase()}. Khung giao diện đã sẵn sàng để nạp bộ mới bất cứ lúc nào.
             </div>
           ) : (
             <div className="source-groups">
@@ -201,7 +201,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                       <Globe size={12} />
                       <span>{source.label}</span>
                     </span>
-                    <span className="source-group-count">{lessons.length} bài</span>
+                    <span className="source-group-count">{lessons.length} bộ</span>
                   </div>
 
                   <div className="lesson-list">

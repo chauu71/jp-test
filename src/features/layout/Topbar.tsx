@@ -26,10 +26,16 @@ export const Topbar: React.FC<TopbarProps> = ({
   const skillMeta = SKILL_MAP[activeSkill];
   const sourceMeta = activeLesson ? SOURCE_MAP[activeLesson.sourceId] : null;
 
-  const heading = isReviewOpen
-    ? 'Ôn tập câu sai & Đánh dấu'
+  const groupLine = isReviewOpen
+    ? 'Ôn tập cá nhân'
+    : sourceMeta
+      ? sourceMeta.label
+      : `${skillMeta.label} ${skillMeta.level}`;
+
+  const lessonLine = isReviewOpen
+    ? 'Câu sai & Đánh dấu'
     : activeLesson
-      ? `${activeLesson.title} — ${skillMeta.label} ${skillMeta.level}`
+      ? `${activeLesson.title} · ${skillMeta.label} ${skillMeta.level}`
       : `${skillMeta.label} ${skillMeta.level}`;
 
   return (
@@ -41,26 +47,18 @@ export const Topbar: React.FC<TopbarProps> = ({
             type="button"
             className="menu-btn"
             onClick={onOpenMenu}
-            aria-label="Mở danh sách bài học"
+            aria-label="Mở danh sách bộ đề"
           >
             <Menu size={20} />
           </button>
 
-          {!isReviewOpen && (
-            <span className="topbar-skill-pill">
-              <SkillIcon skill={activeSkill} size={13} />
-              <span>{skillMeta.shortLabel}</span>
-            </span>
-          )}
-
-          <h1 className="topbar-heading">{heading}</h1>
-
-          {sourceMeta && !isReviewOpen && (
-            <span className="topbar-source-pill" title={`Nguồn: ${sourceMeta.label}`}>
-              <Globe size={12} />
-              <span>{sourceMeta.label}</span>
-            </span>
-          )}
+          <div className="topbar-title-stack">
+            <div className="topbar-group-line">
+              {sourceMeta && !isReviewOpen && <Globe size={12} />}
+              <span>{groupLine}</span>
+            </div>
+            <h1 className="topbar-heading">{lessonLine}</h1>
+          </div>
         </div>
 
         <div className="topbar-controls">
