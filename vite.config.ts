@@ -14,6 +14,7 @@ export default defineConfig({
             { name: 'data-jt4y-listening', test: /src\/data\/listening\// },
             { name: 'data-jt4y-core', test: /src\/data\/(grammar|reading|vocabulary|kanji)\// },
             { name: 'data-jlptpt', test: /src\/data\/jlptpt\// },
+            { name: 'data-jlptsuccess', test: /src\/data\/jlptsuccess\// },
           ],
         },
       },

@@ -11,6 +11,11 @@ import { JLPTPT_GRAMMAR_LESSONS } from './jlptpt/grammar';
 import { JLPTPT_KANJI_LESSONS } from './jlptpt/kanji';
 import { JLPTPT_READING_LESSONS } from './jlptpt/reading';
 import { JLPTPT_VOCABULARY_LESSONS } from './jlptpt/vocabulary';
+import { JLPTS_GRAMMAR_LESSONS } from './jlptsuccess/grammar';
+import { JLPTS_KANJI_LESSONS } from './jlptsuccess/kanji';
+import { JLPTS_LISTENING_LESSONS } from './jlptsuccess/listening';
+import { JLPTS_READING_LESSONS } from './jlptsuccess/reading';
+import { JLPTS_VOCABULARY_LESSONS } from './jlptsuccess/vocabulary';
 import { KANJI_LESSONS } from './kanji';
 import { LISTENING_LESSONS } from './listening';
 import { READING_LESSONS } from './reading';
@@ -36,6 +41,12 @@ export const SOURCES: SourceDefinition[] = [
     label: 'The Japanese Page',
     shortLabel: 'TJP',
     url: 'https://thejapanesepage.com/jlpt-n5-reading/',
+  },
+  {
+    id: 'jlptsuccess',
+    label: 'JLPTSuccess',
+    shortLabel: 'JLPTS',
+    url: 'https://github.com/gauravhq/JLPTSuccess',
   },
 ];
 
@@ -99,11 +110,16 @@ export const SKILL_MAP: Record<SkillId, SkillDefinition> = SKILLS.reduce(
 );
 
 export const LESSONS_BY_SKILL: Record<SkillId, Lesson[]> = {
-  grammar: [...GRAMMAR_LESSONS, ...JLPTPT_GRAMMAR_LESSONS],
-  listening: [...LISTENING_LESSONS, ...TJP_LISTENING_LESSONS],
-  reading: [...READING_LESSONS, ...JLPTPT_READING_LESSONS, ...TJP_READING_LESSONS],
-  vocabulary: [...VOCABULARY_LESSONS, ...JLPTPT_VOCABULARY_LESSONS],
-  kanji: [...KANJI_LESSONS, ...JLPTPT_KANJI_LESSONS],
+  grammar: [...GRAMMAR_LESSONS, ...JLPTPT_GRAMMAR_LESSONS, ...JLPTS_GRAMMAR_LESSONS],
+  listening: [...LISTENING_LESSONS, ...TJP_LISTENING_LESSONS, ...JLPTS_LISTENING_LESSONS],
+  reading: [
+    ...READING_LESSONS,
+    ...JLPTPT_READING_LESSONS,
+    ...TJP_READING_LESSONS,
+    ...JLPTS_READING_LESSONS,
+  ],
+  vocabulary: [...VOCABULARY_LESSONS, ...JLPTPT_VOCABULARY_LESSONS, ...JLPTS_VOCABULARY_LESSONS],
+  kanji: [...KANJI_LESSONS, ...JLPTPT_KANJI_LESSONS, ...JLPTS_KANJI_LESSONS],
 };
 
 export const ALL_LESSONS: Lesson[] = SKILLS.flatMap((skill) => LESSONS_BY_SKILL[skill.id]);

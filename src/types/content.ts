@@ -43,7 +43,7 @@ export interface Question {
   number: number;
   type: QuestionType;
   prompt: string;
-  options: [string, string, string, string];
+  options: string[];
   correctOption: 1 | 2 | 3 | 4;
   fullSentence: string;
   vietnamese: string;

@@ -1,0 +1,1640 @@
+[
+  {
+    "id": "jlpts-listening-01",
+    "skill": "listening",
+    "sourceId": "jlptsuccess",
+    "exerciseNumber": 1,
+    "title": "Bộ 01",
+    "sourceTitle": "JLPTSuccess N5 — Listening Bộ 01",
+    "sourceUrl": "https://github.com/gauravhq/JLPTSuccess",
+    "questions": [
+      {
+        "id": "jlpts-listening-01-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "あした、[二人|ふたり]は どこで [会|あ]いますか。",
+        "options": [
+          "えきの [前|まえ]",
+          "デパートの [前|まえ]",
+          "えいがかんの [前|まえ]",
+          "カフェの [前|まえ]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "カフェの [前|まえ]",
+        "vietnamese": "Hỏi ngày mai hai người gặp nhau ở đâu; đáp án là trước quán cà phê.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Ban đầu người đàn ông đề xuất gặp trước nhà ga, nhưng người phụ nữ gợi ý đổi sang trước quán cà phê vì nhà ga đông người và anh ấy đã đồng ý.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.001.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "[男|おとこ]の[人|ひと]と [女|おんな]の[人|ひと]が [話|はな]しています。あした、[二人|ふたり]は どこで [会|あ]いますか。",
+            "[男|おとこ]：あした、えいがを [見|み]に [行|い]きませんか。",
+            "[女|おんな]：いいですね。[何時|なんじ]に [会|あ]いますか。",
+            "[男|おとこ]：[三時|さんじ]に えきの [前|まえ]で どうですか。",
+            "[女|おんな]：えきの [前|まえ]は [人|ひと]が おおいですね。カフェの [前|まえ]で [会|あ]いましょう。",
+            "[男|おとこ]：はい、わかりました。"
+          ],
+          "vietnameseTranscript": [
+            "Người đàn ông và người phụ nữ đang nói chuyện. Ngày mai hai người sẽ gặp nhau ở đâu?",
+            "Nam: Ngày mai đi xem phim không?",
+            "Nữ: Hay đấy. Mấy giờ chúng ta gặp nhau?",
+            "Nam: 3 giờ trước nhà ga thì sao?",
+            "Nữ: Trước nhà ga đông người lắm. Chúng ta gặp nhau trước quán cà phê nhé.",
+            "Nam: Vâng, tôi hiểu rồi."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-01-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "[男|おとこ]の[人|ひと]は [何|なに]を [買|か]いますか。",
+        "options": [
+          "パンと たまご",
+          "たまごと ぎゅうにゅう",
+          "パンと ぎゅうにゅう",
+          "パンと たまごと ぎゅうにゅう"
+        ],
+        "correctOption": 4,
+        "fullSentence": "パンと たまごと ぎゅうにゅう",
+        "vietnamese": "Hỏi người đàn ông sẽ mua gì ở siêu thị; đáp án là bánh mì, trứng và sữa.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Ban đầu người phụ nữ nhờ mua bánh mì và trứng, sau đó dặn mua thêm cả sữa nên tổng cộng có cả ba món.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.002.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "[女|おんな]の[人|ひと]が [男|おとこ]の[人|ひと]に [電話|でんわ]しています。[男|おとこ]の[人|ひと]は [何|なに]を [買|か]いますか。",
+            "[女|おんな]：もしもし。いま スーパーですか。",
+            "[男|おとこ]：はい、いま スーパーに います。",
+            "[女|おんな]：パンと たまごを かって ください。",
+            "[男|おとこ]：パンと たまごですね。",
+            "[女|おんな]：あ、ぎゅうにゅうも おねがいします。",
+            "[男|おとこ]：はい、わかりました。"
+          ],
+          "vietnameseTranscript": [
+            "Người phụ nữ đang gọi điện cho người đàn ông. Người đàn ông sẽ mua gì?",
+            "Nữ: A lô. Bây giờ anh đang ở siêu thị phải không?",
+            "Nam: Ừ, anh đang ở siêu thị đây.",
+            "Nữ: Anh mua giúp em bánh mì và trứng nhé.",
+            "Nam: Bánh mì và trứng đúng không.",
+            "Nữ: À, cho em thêm sữa nữa nhé.",
+            "Nam: Ừ, anh nhớ rồi."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-01-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "あした [何時|なんじ]に うちを [出|で]ますか。",
+        "options": [
+          "8[時|じ]",
+          "8[時半|じはん]",
+          "9[時|じ]",
+          "9[時半|じはん]"
+        ],
+        "correctOption": 2,
+        "fullSentence": "8[時半|じはん]",
+        "vietnamese": "Hỏi ngày mai họ ra khỏi nhà lúc mấy giờ; đáp án là 8 giờ rưỡi.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Họ thống nhất rời khỏi nhà lúc 8 giờ rưỡi để kịp đi chuyến tàu lúc 9 giờ.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.003.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "[男|おとこ]の[人|ひと]と [女|おんな]の[人|ひと]が [話|はな]しています。あした [何時|なんじ]に うちを [出|で]ますか。",
+            "[女|おんな]：あしたの あさ、[何時|なんじ]に [出|で]ますか。",
+            "[男|おとこ]：そうですね。[九時|くじ]の でんしゃに のりたいです。",
+            "[女|おんな]：では、うちを [八時半|はちじはん]に [出|で]ましょう。",
+            "[男|おとこ]：いいですね。そう しましょう。"
+          ],
+          "vietnameseTranscript": [
+            "Người đàn ông và người phụ nữ đang nói chuyện. Ngày mai mấy giờ họ sẽ rời khỏi nhà?",
+            "Nữ: Sáng mai mấy giờ chúng ta đi?",
+            "Nam: Để xem nào. Anh muốn đi chuyến tàu lúc 9 giờ.",
+            "Nữ: Vậy chúng ta ra khỏi nhà lúc 8 giờ rưỡi nhé.",
+            "Nam: Hay đấy. Cứ làm vậy đi."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-01-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "[男|おとこ]の[人|ひと]は [何|なに]を [飲|の]みますか。",
+        "options": [
+          "あつい コーヒー",
+          "ジュース",
+          "おちゃ",
+          "つめたい コーヒー"
+        ],
+        "correctOption": 4,
+        "fullSentence": "つめたい コーヒー",
+        "vietnamese": "Hỏi người đàn ông gọi đồ uống gì ở quán cà phê; đáp án là cà phê đá.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Khi nhân viên hỏi lại có phải cà phê nóng không, người đàn ông phủ nhận và gọi cà phê đá (つめたい コーヒー).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.004.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "カフェで [男|おとこ]の[人|ひと]が ちゅうもんしています。[男|おとこ]の[人|ひと]は [何|なに]を [飲|の]みますか。",
+            "[店員|てんいん]：いらっしゃいませ。",
+            "[男|おとこ]：すみません、コーヒーを ください。",
+            "[店員|てんいん]：あつい コーヒーですか。",
+            "[男|おとこ]：いいえ、つめたい コーヒーで おねがいします。",
+            "[店員|てんいん]：はい、つめたい コーヒーですね。"
+          ],
+          "vietnameseTranscript": [
+            "Người đàn ông đang gọi món ở quán cà phê. Người đàn ông sẽ uống gì?",
+            "Nhân viên: Xin kính chào quý khách.",
+            "Nam: Xin lỗi, cho tôi một ly cà phê.",
+            "Nhân viên: Cà phê nóng phải không ạ?",
+            "Nam: Không, cho tôi cà phê đá nhé.",
+            "Nhân viên: Vâng, một cà phê đá ạ."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-01-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "[学生|がくせい]は どうして おそく なりましたか。",
+        "options": [
+          "あたまが いたかったから",
+          "バスが おくれたから",
+          "おきるのが おそかったから",
+          "でんしゃが おくれたから"
+        ],
+        "correctOption": 4,
+        "fullSentence": "でんしゃが おくれたから",
+        "vietnamese": "Hỏi lý do học sinh đi học muộn; đáp án là vì tàu điện bị trễ.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Học sinh nói rõ lý do là sáng nay tàu điện bị trễ (「あさ、でんしゃが おくれました」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.005.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [
+            "[学校|がっこう]で [先生|せんせい]と [学生|がくせい]が [話|はな]しています。[学生|がくせい]は どうして おそく なりましたか。",
+            "[先生|せんせい]：[今日|きょう]は どうして おそく [来|き]ましたか。",
+            "[学生|がくせい]：すみません。あさ、でんしゃが おくれました。",
+            "[先生|せんせい]：そうですか。だいじょうぶですか。",
+            "[学生|がくせい]：はい、もう だいじょうぶです。"
+          ],
+          "vietnameseTranscript": [
+            "Giáo viên và học sinh đang nói chuyện ở trường. Tại sao học sinh lại đến muộn?",
+            "Giáo viên: Hôm nay sao em lại đến muộn vậy?",
+            "Học sinh: Em xin lỗi ạ. Sáng nay tàu điện bị trễ ạ.",
+            "Giáo viên: Vậy à. Em không sao chứ?",
+            "Học sinh: Vâng, giờ thì ổn rồi ạ."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "jlpts-listening-02",
+    "skill": "listening",
+    "sourceId": "jlptsuccess",
+    "exerciseNumber": 2,
+    "title": "Bộ 02",
+    "sourceTitle": "JLPTSuccess N5 — Listening Bộ 02",
+    "sourceUrl": "https://github.com/gauravhq/JLPTSuccess",
+    "questions": [
+      {
+        "id": "jlpts-listening-02-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "[本|ほん]は どこに ありますか。",
+        "options": [
+          "たなの [下|した]",
+          "つくえの [下|した]",
+          "つくえの [上|うえ]",
+          "たなの [上|うえ]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "たなの [上|うえ]",
+        "vietnamese": "Hỏi quyển sách tiếng Nhật ở đâu; đáp án là ở trên kệ.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Người đàn ông khẳng định lại vị trí quyển sách nằm ở trên kệ (「はい、上です」) chứ không phải ở dưới.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.006.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "[女|おんな]の[人|ひと]が [男|おとこ]の[人|ひと]と [話|はな]しています。[本|ほん]は どこに ありますか。",
+            "[女|おんな]：[日本語|にほんご]の [本|ほん]は どこですか。",
+            "[男|おとこ]：あの たなの [上|うえ]です。",
+            "[女|おんな]：[上|うえ]ですか。[下|した]では ありませんか。",
+            "[男|おとこ]：はい、[上|うえ]です。[一番|いちばん] [大|おお]きい [本|ほん]です。",
+            "[女|おんな]：わかりました。ありがとう。"
+          ],
+          "vietnameseTranscript": [
+            "Người phụ nữ đang nói chuyện với người đàn ông. Quyển sách đang ở đâu?",
+            "Nữ: Quyển sách tiếng Nhật ở đâu vậy?",
+            "Nam: Ở trên cái kệ kia kìa.",
+            "Nữ: Ở trên à? Không phải ở dưới sao?",
+            "Nam: Đúng rồi, ở trên. Là quyển sách to nhất đấy.",
+            "Nữ: Em hiểu rồi. Cảm ơn anh."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-02-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "[男|おとこ]の[人|ひと]は どの きせつが いちばん すきですか。",
+        "options": [
+          "はる",
+          "なつ",
+          "あき",
+          "ふゆ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "あき",
+        "vietnamese": "Hỏi người đàn ông thích mùa nào nhất; đáp án là mùa thu.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Người đàn ông nói rõ ngay từ đầu và nhắc lại ở cuối rằng anh ấy thích mùa thu nhất (「あきが いちばん すきです」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.007.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "[男|おとこ]の[人|ひと]が はなしています。[男|おとこ]の[人|ひと]は どの きせつが いちばん すきですか。",
+            "ぼくは きせつの [中|なか]で あきが いちばん すきです。あきは あつくないです。さむくないです。たべものも おいしいです。なつは あついですから、すきじゃありません。ふゆは さむいですから、すきじゃありません。はるも すきですが、あきが いちばん すきです。"
+          ],
+          "vietnameseTranscript": [
+            "Người đàn ông đang nói chuyện. Người đàn ông thích mùa nào nhất?",
+            "Tôi thích mùa thu nhất trong các mùa. Mùa thu không nóng, cũng không lạnh. Đồ ăn lại còn ngon nữa. Mùa hè nóng nên tôi không thích. Mùa đông lạnh nên tôi cũng không thích. Mùa xuân tôi cũng thích, nhưng tôi thích mùa thu nhất."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-02-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "[男|おとこ]の[人|ひと]は たんじょうびに [何|なに]が ほしいですか。",
+        "options": [
+          "[本|ほん]",
+          "とけい",
+          "カメラ",
+          "ペン"
+        ],
+        "correctOption": 3,
+        "fullSentence": "カメラ",
+        "vietnamese": "Hỏi người đàn ông muốn quà sinh nhật gì; đáp án là máy ảnh.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Người đàn ông từ chối sách và đồng hồ, nói rõ rằng anh ấy muốn một chiếc máy ảnh mới (「新しい カメラが ほしいです」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.008.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "[女|おんな]の[人|ひと]と [男|おとこ]の[人|ひと]が [話|はな]しています。[男|おとこ]の[人|ひと]は たんじょうびに [何|なに]が ほしいですか。",
+            "[女|おんな]：たんじょうび、[何|なに]が ほしいですか。[本|ほん]ですか。",
+            "[男|おとこ]：[本|ほん]も いいですが、もっと ほしい ものが あります。",
+            "[女|おんな]：[何|なん]ですか。とけいですか。",
+            "[男|おとこ]：いいえ、[新|あたら]しい カメラが ほしいです。",
+            "[女|おんな]：そうですか。"
+          ],
+          "vietnameseTranscript": [
+            "Người phụ nữ và người đàn ông đang nói chuyện. Người đàn ông muốn gì vào ngày sinh nhật?",
+            "Nữ: Sinh nhật anh muốn gì nào? Sách nhé?",
+            "Nam: Sách cũng hay, nhưng anh có thứ muốn hơn.",
+            "Nữ: Là gì thế? Đồng hồ à?",
+            "Nam: Không, anh muốn một chiếc máy ảnh mới.",
+            "Nữ: Vậy à."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-02-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "あなたは いま [何時|なんじ]か しりたいです。[何|なん]と [言|い]いますか。",
+        "options": [
+          "すみません、いま [何時|なんじ]ですか。",
+          "[何時|なんじ]から はじまりますか。",
+          "どこに [行|い]きますか。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "すみません、いま [何時|なんじ]ですか。",
+        "vietnamese": "Hỏi cách nói khi muốn hỏi giờ người lạ; đáp án là 「すみません、いま 何時ですか。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "Khi hỏi giờ người lạ, ta dùng 「すみません」 để mở lời lịch sự rồi hỏi 「いま 何時ですか。」 (Bây giờ là mấy giờ ạ?).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.009.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "（しらない[人|ひと]に [時間|じかん]を [聞|き]く とき）"
+          ],
+          "vietnameseTranscript": [
+            "(Khi hỏi giờ một người không quen biết)"
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-02-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "あなたは とうきょうまでの きっぷを [一|いち]まい かいたいです。[何|なん]と [言|い]いますか。",
+        "options": [
+          "とうきょうまで [一|いち]まい おねがいします。",
+          "このきっぷは いくらですか。",
+          "どようびに [行|い]きます。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "とうきょうまで [一|いち]まい おねがいします。",
+        "vietnamese": "Hỏi cách nói khi mua một vé tàu đi Tokyo; đáp án là 「とうきょうまで 一まい おねがいします。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "Mẫu câu chuẩn khi mua vé là: điểm đến + まで + số lượng vé + おねがいします.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.010.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [
+            "（えきの まどぐちで）"
+          ],
+          "vietnameseTranscript": [
+            "(Ở quầy bán vé nhà ga)"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "jlpts-listening-03",
+    "skill": "listening",
+    "sourceId": "jlptsuccess",
+    "exerciseNumber": 3,
+    "title": "Bộ 03",
+    "sourceTitle": "JLPTSuccess N5 — Listening Bộ 03",
+    "sourceUrl": "https://github.com/gauravhq/JLPTSuccess",
+    "questions": [
+      {
+        "id": "jlpts-listening-03-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "ともだちが ケーキを すすめました。たべたく ありません。[何|なん]と [言|い]いますか。",
+        "options": [
+          "ありがとうございます、いただきます。",
+          "すみません、もう おなかが いっぱいです。",
+          "もう [一|ひと]つ ください。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "すみません、もう おなかが いっぱいです。",
+        "vietnamese": "Hỏi cách từ chối lịch sự khi bạn mời bánh nhưng không muốn ăn; đáp án là 「すみません、もう おなかが いっぱいです。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "Để từ chối đồ ăn một cách lịch sự, ta xin lỗi rồi nói mình đã no rồi (「すみません、もう おなかが いっぱいです。」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.011.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "（[友|とも]だちが ケーキを すすめました。でも、もう おなかが いっぱいです）"
+          ],
+          "vietnameseTranscript": [
+            "(Bạn mời ăn bánh ngọt nhưng bạn đã no rồi)"
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-03-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "あさ、[学校|がっこう]で [先生|せんせい]に [会|あ]いました。[何|なん]と [言|い]いますか。",
+        "options": [
+          "こんばんは。",
+          "おやすみなさい。",
+          "おはようございます。"
+        ],
+        "correctOption": 3,
+        "fullSentence": "おはようございます。",
+        "vietnamese": "Hỏi câu chào thầy/cô giáo vào buổi sáng ở trường; đáp án là 「おはようございます。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "「おはようございます。」 là câu chào buổi sáng lịch sự dùng với thầy cô hoặc người lớn tuổi.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.012.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "（あさ、[先生|せんせい]に [会|あ]った とき）"
+          ],
+          "vietnameseTranscript": [
+            "(Buổi sáng, khi gặp thầy/cô giáo)"
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-03-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "あした [何時|なんじ]に [会|あ]いますか。",
+        "options": [
+          "8[時|じ]",
+          "8[時半|じはん]",
+          "9[時|じ]",
+          "9[時半|じはん]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "9[時半|じはん]",
+        "vietnamese": "Hỏi ngày mai hai người gặp nhau lúc mấy giờ; đáp án là 9 giờ rưỡi.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "A đề xuất gặp lúc 9 giờ rưỡi (「九時半に しましょう」) và B đồng ý.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.013.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "A: あした [学校|がっこう]で [会|あ]いましょう。",
+            "B: はい。[何時|なんじ]に [会|あ]いますか。",
+            "A: [九時半|くじはん]に しましょう。",
+            "B: わかりました。"
+          ],
+          "vietnameseTranscript": [
+            "A: Ngày mai chúng ta gặp nhau ở trường nhé.",
+            "B: Vâng. Mấy giờ chúng ta gặp nhau?",
+            "A: Chọn 9 giờ rưỡi đi.",
+            "B: Tôi hiểu rồi."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-03-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "[女|おんな]の[人|ひと]は どこで まちますか。",
+        "options": [
+          "[駅|えき]の [中|なか]",
+          "[駅|えき]の [前|まえ]",
+          "[駅|えき]の [南|みなみ]の [出口|でぐち]",
+          "[駅|えき]の [北|きた]の [出口|でぐち]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[駅|えき]の [北|きた]の [出口|でぐち]",
+        "vietnamese": "Hỏi người phụ nữ sẽ đợi ở đâu; đáp án là cửa ra phía Bắc nhà ga.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Khi người phụ nữ hỏi rõ vị trí ở nhà ga, người đàn ông chỉ định cụ thể là cửa ra phía Bắc (「北の 出口です」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.014.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "[男|おとこ]: [来週|らいしゅう]の [土|ど]ようび、[駅|えき]の [前|まえ]で まってください。",
+            "[女|おんな]: [駅|えき]の どこですか。",
+            "[男|おとこ]: [北|きた]の [出口|でぐち]です。",
+            "[女|おんな]: わかりました。"
+          ],
+          "vietnameseTranscript": [
+            "Nam: Thứ Bảy tuần sau, cô hãy đợi ở trước nhà ga nhé.",
+            "Nữ: Ở chỗ nào của nhà ga ạ?",
+            "Nam: Cửa ra phía Bắc nhé.",
+            "Nữ: Vâng, tôi hiểu rồi."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-03-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "[子|こ]どもは [何|なに]を [買|か]いますか。",
+        "options": [
+          "りんごと ぎゅうにゅうと パン",
+          "りんごだけ",
+          "ぎゅうにゅうと パン",
+          "りんごと ぎゅうにゅう"
+        ],
+        "correctOption": 4,
+        "fullSentence": "りんごと ぎゅうにゅう",
+        "vietnamese": "Hỏi đứa trẻ sẽ mua gì; đáp án là táo và sữa.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Đứa trẻ nói sẽ mua táo và sữa, sau đó từ chối mua bánh mì (「パンは いりません」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.015.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [
+            "[母|はは]: [店|みせ]で [何|なに]を [買|か]いますか。",
+            "[子|こ]: りんごを [三|みっ]つと、ぎゅうにゅうを [一本|いっぽん] [買|か]います。",
+            "[母|はは]: パンも [買|か]いますか。",
+            "[子|こ]: いいえ、パンは いりません。"
+          ],
+          "vietnameseTranscript": [
+            "Mẹ: Con sẽ mua gì ở cửa hàng?",
+            "Con: Con mua 3 quả táo và 1 hộp sữa ạ.",
+            "Mẹ: Con có mua bánh mì không?",
+            "Con: Không ạ, bánh mì không cần đâu."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "jlpts-listening-04",
+    "skill": "listening",
+    "sourceId": "jlptsuccess",
+    "exerciseNumber": 4,
+    "title": "Bộ 04",
+    "sourceTitle": "JLPTSuccess N5 — Listening Bộ 04",
+    "sourceUrl": "https://github.com/gauravhq/JLPTSuccess",
+    "questions": [
+      {
+        "id": "jlpts-listening-04-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "B さんは あした だれと [行|い]きますか。",
+        "options": [
+          "[友|とも]だち",
+          "[父|ちち]",
+          "[母|はは]",
+          "ひとりで"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[母|はは]",
+        "vietnamese": "Hỏi ngày mai B đi xem phim với ai; đáp án là đi với mẹ.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Vì người bạn bị bận nên B quyết định đi xem phim cùng mẹ (「母と 行きます」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.016.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "A: あしたの えいがは だれと [行|い]きますか。",
+            "B: はじめは [友|とも]だちと [行|い]きました。 でも、[友|とも]だちは いそがしいです。",
+            "A: そうですか。",
+            "B: ですから、[母|はは]と [行|い]きます。"
+          ],
+          "vietnameseTranscript": [
+            "A: Ngày mai bạn đi xem phim với ai vậy?",
+            "B: Ban đầu định đi với bạn. Nhưng bạn mình bận rồi.",
+            "A: Thế à.",
+            "B: Vì vậy mình sẽ đi với mẹ."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-04-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "[先生|せんせい]は [何時|なんじ]に [来|き]ますか。",
+        "options": [
+          "[二時|にじ]",
+          "[三時|さんじ]",
+          "[三時半|さんじはん]",
+          "[四時|よじ]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[三時半|さんじはん]",
+        "vietnamese": "Hỏi thầy giáo sẽ đến lúc mấy giờ; đáp án là 3 giờ rưỡi.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Dự kiến ban đầu là 3 giờ, nhưng vì kẹt xe nên thực tế thầy sẽ đến vào khoảng 3 giờ rưỡi.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.017.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "[男|おとこ]: [先生|せんせい]は [何時|なんじ]に [来|き]ますか。",
+            "[女|おんな]: [三時|さんじ]に [来|き]ます。 でも、[道|みち]が こんで います。",
+            "[男|おとこ]: では、[何時|なんじ]に なりますか。",
+            "[女|おんな]: たぶん [三時半|さんじはん]です。"
+          ],
+          "vietnameseTranscript": [
+            "Nam: Thầy giáo mấy giờ sẽ đến?",
+            "Nữ: Thầy đến lúc 3 giờ. Nhưng đường đang bị kẹt xe.",
+            "Nam: Vậy thì mấy giờ thầy mới tới được?",
+            "Nữ: Có lẽ là 3 giờ rưỡi."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-04-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "あした B さんは [何|なん]で [行|い]きますか。",
+        "options": [
+          "[車|くるま]",
+          "あるいて",
+          "バス",
+          "[電車|でんしゃ]"
+        ],
+        "correctOption": 4,
+        "fullSentence": "[電車|でんしゃ]",
+        "vietnamese": "Hỏi ngày mai B đi bằng phương tiện gì; đáp án là tàu điện.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "B trả lời trực tiếp là đi bằng tàu điện (「電車で 行きます」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.018.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "A: あした どこへ [行|い]きますか。",
+            "B: [父|ちち]の [友|とも]だちの いえへ [行|い]きます。",
+            "A: [何|なん]で [行|い]きますか。",
+            "B: [電車|でんしゃ]で [行|い]きます。"
+          ],
+          "vietnameseTranscript": [
+            "A: Ngày mai bạn đi đâu thế?",
+            "B: Mình đi đến nhà bạn của bố.",
+            "A: Bạn đi bằng gì?",
+            "B: Mình đi bằng tàu điện."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-04-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "[学生|がくせい]は どうして しゅくだいを しませんでしたか。",
+        "options": [
+          "あたまが いたかったから",
+          "いそがしかったから",
+          "わすれたから",
+          "[本|ほん]が なかったから"
+        ],
+        "correctOption": 1,
+        "fullSentence": "あたまが いたかったから",
+        "vietnamese": "Hỏi lý do học sinh không làm bài tập về nhà; đáp án là vì bị đau đầu.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Học sinh giải thích rằng hôm qua mình bị đau đầu (「あたまが いたかったです」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.019.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "[先生|せんせい]: しゅくだいは しましたか。",
+            "[学生|がくせい]: すみません。 きのう しゅくだいを しませんでした。",
+            "[先生|せんせい]: どうしてですか。",
+            "[学生|がくせい]: あたまが いたかったです。"
+          ],
+          "vietnameseTranscript": [
+            "Giáo viên: Em đã làm bài tập về nhà chưa?",
+            "Học sinh: Em xin lỗi. Hôm qua em không làm bài tập về nhà ạ.",
+            "Giáo viên: Tại sao vậy?",
+            "Học sinh: Em bị đau đầu ạ."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-04-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "[本|ほん]は いくらでしたか。",
+        "options": [
+          "[五百円|ごひゃくえん]",
+          "[千円|せんえん]",
+          "[千五百円|せんごひゃくえん]",
+          "[二千円|にせんえん]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[千五百円|せんごひゃくえん]",
+        "vietnamese": "Hỏi giá của quyển sách; đáp án là 1.500 yên.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "B nói rõ quyển sách có giá 1.500 yên (「千五百円でした」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.020.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [
+            "A: その [本|ほん]は いくらでしたか。",
+            "B: [千五百円|せんごひゃくえん]でした。",
+            "A: [高|たか]いですね。",
+            "B: でも、おもしろい [本|ほん]ですよ。"
+          ],
+          "vietnameseTranscript": [
+            "A: Quyển sách đó giá bao nhiêu vậy?",
+            "B: 1.500 yên đấy.",
+            "A: Đắt nhỉ.",
+            "B: Nhưng đó là một quyển sách thú vị lắm đấy."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "jlpts-listening-05",
+    "skill": "listening",
+    "sourceId": "jlptsuccess",
+    "exerciseNumber": 5,
+    "title": "Bộ 05",
+    "sourceTitle": "JLPTSuccess N5 — Listening Bộ 05",
+    "sourceUrl": "https://github.com/gauravhq/JLPTSuccess",
+    "questions": [
+      {
+        "id": "jlpts-listening-05-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "[月|げつ]よう[日|び]の としょかんは [何時|なんじ]から [何時|なんじ]までですか。",
+        "options": [
+          "9[時|じ]から 5[時|じ]まで",
+          "8[時|じ]から 4[時|じ]まで",
+          "1[時|じ]から 4[時|じ]まで",
+          "9[時|じ]から 4[時|じ]まで"
+        ],
+        "correctOption": 1,
+        "fullSentence": "9[時|じ]から 5[時|じ]まで",
+        "vietnamese": "Hỏi giờ mở cửa thư viện vào thứ Hai; đáp án là từ 9 giờ đến 5 giờ.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Thứ Hai nằm trong khoảng từ thứ Hai đến thứ Sáu nên mở cửa từ 9 giờ đến 5 giờ (1 giờ đến 4 giờ chỉ áp dụng cho thứ Bảy).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.021.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "[学生|がくせい]: としょかんは [何時|なんじ]から [何時|なんじ]までですか。",
+            "[先生|せんせい]: [月|げつ]よう[日|び]から [金|きん]よう[日|び]までは [九時|くじ]から [五時|ごじ]までです。 [土|ど]ようびは [一時|いちじ]から [四時|よじ]までです。"
+          ],
+          "vietnameseTranscript": [
+            "Học sinh: Thư viện mở cửa từ mấy giờ đến mấy giờ ạ?",
+            "Giáo viên: Từ thứ Hai đến thứ Sáu là từ 9 giờ đến 5 giờ. Còn thứ Bảy là từ 1 giờ đến 4 giờ."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-05-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "あしたの [天気|てんき]は どうですか。",
+        "options": [
+          "[雨|あめ]",
+          "[天気|てんき]が いい",
+          "ゆき",
+          "つめたい"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[雨|あめ]",
+        "vietnamese": "Hỏi thời tiết ngày mai ra sao; đáp án là trời mưa.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Ngày kia trời đẹp, nhưng câu hỏi hỏi về ngày mai nên đáp án đúng là trời mưa (「あしたは 雨です」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.022.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "[女|おんな]: あしたの [天気|てんき]は どうですか。",
+            "[男|おとこ]: あしたは [雨|あめ]です。 でも、あさっては [天気|てんき]が いいです。",
+            "[女|おんな]: そうですか。"
+          ],
+          "vietnameseTranscript": [
+            "Nữ: Thời tiết ngày mai thế nào?",
+            "Nam: Ngày mai trời mưa. Nhưng ngày kia thời tiết sẽ đẹp.",
+            "Nữ: Vậy à."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-05-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "しゅくだいは [何|なん]よう[日|び]に ありますか。",
+        "options": [
+          "[火|か]よう[日|び]と [木|もく]よう[日|び]",
+          "[月|げつ]よう[日|び]と [水|すい]よう[日|び]",
+          "[水|すい]よう[日|び]と [金|きん]よう[日|び]",
+          "[月|げつ]よう[日|び]と [金|きん]よう[日|び]"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[火|か]よう[日|び]と [木|もく]よう[日|び]",
+        "vietnamese": "Hỏi bài tập về nhà có vào những thứ mấy; đáp án là thứ Ba và thứ Năm.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Người phụ nữ nói rõ bài tập có vào thứ Ba và thứ Năm, đồng thời xác nhận thứ Tư không có.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.023.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "[男|おとこ]: しゅくだいは いつですか。",
+            "[女|おんな]: [火|か]よう[日|び]と [木|もく]よう[日|び]です。",
+            "[男|おとこ]: [水|すい]よう[日|び]は ありませんか。",
+            "[女|おんな]: ありません。"
+          ],
+          "vietnameseTranscript": [
+            "Nam: Bài tập về nhà có vào khi nào vậy?",
+            "Nữ: Vào thứ Ba và thứ Năm.",
+            "Nam: Thứ Tư không có sao?",
+            "Nữ: Không có đâu."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-05-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "[今日|きょう]は だれが [来|き]ますか。",
+        "options": [
+          "[父|ちち]・[母|はは]・[先生|せんせい]",
+          "[父|ちち]の [先生|せんせい]・[母|はは]・[先生|せんせい]",
+          "[父|ちち]の [先生|せんせい]・[母|はは]の [友|とも]だち・[父|ちち]",
+          "[先生|せんせい]と [友|とも]だちだけ"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[父|ちち]の [先生|せんせい]・[母|はは]の [友|とも]だち・[父|ちち]",
+        "vietnamese": "Hỏi hôm nay những ai sẽ đến; đáp án là thầy giáo của bố, bạn của mẹ và bố.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Có 3 người sẽ đến là thầy giáo của bố, bạn của mẹ và bố (mẹ là người hỏi chứ không phải người đến).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.024.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "[母|はは]: [今日|きょう]は だれが [来|き]ますか。",
+            "[子|こ]: [父|ちち]の [先生|せんせい]と、[母|はは]の [友|とも]だちが [来|き]ます。 [父|ちち]も [六時|ろくじ]に [来|き]ます。",
+            "[母|はは]: わかりました。"
+          ],
+          "vietnameseTranscript": [
+            "Mẹ: Hôm nay những ai sẽ đến?",
+            "Con: Thầy giáo của bố và bạn của mẹ sẽ đến. Bố cũng sẽ đến lúc 6 giờ.",
+            "Mẹ: Mẹ hiểu rồi."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-05-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "あさ [学校|がっこう]で [先生|せんせい]に [会|あ]いました。[何|なん]と [言|い]いますか。",
+        "options": [
+          "おはよう ございます",
+          "おやすみ なさい",
+          "こんばんは",
+          "さようなら"
+        ],
+        "correctOption": 1,
+        "fullSentence": "おはよう ございます",
+        "vietnamese": "Hỏi câu chào khi gặp thầy/cô giáo vào buổi sáng ở trường; đáp án là 「おはよう ございます」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "「おはようございます」 là lời chào buổi sáng lịch sự; các đáp án còn lại là chúc ngủ ngon, chào buổi tối và tạm biệt.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.025.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [
+            "あさ [学校|がっこう]で [先生|せんせい]に [会|あ]いました。"
+          ],
+          "vietnameseTranscript": [
+            "Buổi sáng, bạn gặp thầy/cô giáo ở trường."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "jlpts-listening-06",
+    "skill": "listening",
+    "sourceId": "jlptsuccess",
+    "exerciseNumber": 6,
+    "title": "Bộ 06",
+    "sourceTitle": "JLPTSuccess N5 — Listening Bộ 06",
+    "sourceUrl": "https://github.com/gauravhq/JLPTSuccess",
+    "questions": [
+      {
+        "id": "jlpts-listening-06-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "[店|みせ]で コーヒーを [買|か]いたいです。[何|なん]と [言|い]いますか。",
+        "options": [
+          "コーヒーを ください",
+          "コーヒーを [食|た]べます",
+          "コーヒーは どこですか",
+          "コーヒーが すきです"
+        ],
+        "correctOption": 1,
+        "fullSentence": "コーヒーを ください",
+        "vietnamese": "Hỏi cách gọi mua cà phê ở cửa hàng; đáp án là 「コーヒーを ください」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "Mẫu câu 「〜を ください」 dùng để gọi món hoặc yêu cầu mua một thứ gì đó một cách lịch sự.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.026.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "[店|みせ]で コーヒーを [買|か]いたいです。"
+          ],
+          "vietnameseTranscript": [
+            "Bạn muốn mua cà phê ở cửa hàng."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-06-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "[友|とも]だちが おちゃを すすめました。 [飲|の]みたく ないです。[何|なん]と [言|い]いますか。",
+        "options": [
+          "ありがとう ございます",
+          "すみません",
+          "いいえ、けっこうです",
+          "おねがいします"
+        ],
+        "correctOption": 3,
+        "fullSentence": "いいえ、けっこうです",
+        "vietnamese": "Hỏi cách từ chối lịch sự khi không muốn uống trà bạn mời; đáp án là 「いいえ、けっこうです」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "「いいえ、けっこうです」 (Không, tôi đủ rồi / cảm ơn) là cách từ chối lịch sự tiêu chuẩn trước một lời mời.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.027.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "[友|とも]だちが おちゃを すすめました。 [飲|の]みたく ないです。"
+          ],
+          "vietnameseTranscript": [
+            "Bạn bè mời bạn uống trà. Bạn không muốn uống."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-06-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "[先生|せんせい]の へやに [入|はい]ります。[何|なん]と [言|い]いますか。",
+        "options": [
+          "ただいま",
+          "いただきます",
+          "しつれいします",
+          "どうも ありがとう"
+        ],
+        "correctOption": 3,
+        "fullSentence": "しつれいします",
+        "vietnamese": "Hỏi câu nói khi bước vào phòng của thầy/cô giáo; đáp án là 「しつれいします」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "「しつれいします」 (Xin phép làm phiền) là câu nói chuẩn mực khi bước vào phòng thầy cô hoặc cấp trên; 「ただいま」 dùng khi về nhà mình.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.028.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "[先生|せんせい]の へやに [入|はい]ります。[何|なん]と [言|い]いますか。"
+          ],
+          "vietnameseTranscript": [
+            "Bạn bước vào phòng của thầy/cô giáo. Bạn sẽ nói gì?"
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-06-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "ごはんを [食|た]べる [前|まえ]です。[何|なん]と [言|い]いますか。",
+        "options": [
+          "ごちそうさま",
+          "いただきます",
+          "しつれいします",
+          "すみません"
+        ],
+        "correctOption": 2,
+        "fullSentence": "いただきます",
+        "vietnamese": "Hỏi câu nói trước khi ăn cơm; đáp án là 「いただきます」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "「いただきます」 được nói trước khi dùng bữa, còn 「ごちそうさま」 dùng sau khi ăn xong.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.029.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "ごはんを [食|た]べる [前|まえ]です。"
+          ],
+          "vietnameseTranscript": [
+            "Trước khi ăn cơm."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-06-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "[駅|えき]へ [行|い]きたいです。 [道|みち]が わかりません。 しらない [人|ひと]に [何|なん]と [聞|き]きますか。",
+        "options": [
+          "[駅|えき]は どこですか",
+          "[駅|えき]は [何時|なんじ]ですか",
+          "[駅|えき]は いくらですか",
+          "[駅|えき]へ [行|い]って ください"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[駅|えき]は どこですか",
+        "vietnamese": "Hỏi cách hỏi đường đến nhà ga với người lạ; đáp án là 「駅は どこですか」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "「どこですか」 dùng để hỏi địa điểm; các đáp án khác hỏi giờ, hỏi giá hoặc yêu cầu người kia đi đến ga.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.030.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [
+            "[駅|えき]へ [行|い]きたいです。 [道|みち]が わかりません。"
+          ],
+          "vietnameseTranscript": [
+            "Bạn muốn đi đến nhà ga nhưng không biết đường."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "jlpts-listening-07",
+    "skill": "listening",
+    "sourceId": "jlptsuccess",
+    "exerciseNumber": 7,
+    "title": "Bộ 07",
+    "sourceTitle": "JLPTSuccess N5 — Listening Bộ 07",
+    "sourceUrl": "https://github.com/gauravhq/JLPTSuccess",
+    "questions": [
+      {
+        "id": "jlpts-listening-07-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "[男|おとこ]の[人|ひと]は [何|なに]を [買|か]いますか。",
+        "options": [
+          "[本|ほん]",
+          "ぼうし",
+          "とけい",
+          "シャツ"
+        ],
+        "correctOption": 2,
+        "fullSentence": "ぼうし",
+        "vietnamese": "Hỏi người đàn ông quyết định mua quà sinh nhật gì; đáp án là mũ.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Ban đầu anh ấy phân vân mua sách, nhưng sau khi nghe gợi ý đã quyết định chọn mua mũ (「ぼうしに します」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.031.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "[男|おとこ]の[人|ひと]と [女|おんな]の[人|ひと]が [話|はな]して います。[男|おとこ]の[人|ひと]は [何|なに]を [買|か]いますか。",
+            "[女|おんな]：たんじょうびに [何|なに]を あげますか。",
+            "[男|おとこ]：[本|ほん]が いいかな。",
+            "[女|おんな]：ぼうしも きれいですよ。",
+            "[男|おとこ]：そうですね。じゃ、ぼうしに します。"
+          ],
+          "vietnameseTranscript": [
+            "Người đàn ông và người phụ nữ đang nói chuyện. Người đàn ông sẽ mua gì?",
+            "Nữ: Sinh nhật anh định tặng gì?",
+            "Nam: Sách có được không nhỉ?",
+            "Nữ: Mũ cũng đẹp lắm đấy.",
+            "Nam: Đúng nhỉ. Vậy anh sẽ chọn mũ."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-07-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "[男|おとこ]の[人|ひと]は [土|ど]よう[日|び]に [何|なに]を しますか。",
+        "options": [
+          "いえで [休|やす]みます",
+          "[友|とも]だちと えいがを [見|み]ます",
+          "しごとを します",
+          "[学校|がっこう]に [行|い]きます"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[友|とも]だちと えいがを [見|み]ます",
+        "vietnamese": "Hỏi người đàn ông làm gì vào thứ Bảy; đáp án là đi xem phim với bạn.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Kế hoạch thứ Bảy là đi xem phim với bạn (「友だちと えいがを 見に 行きます」), còn ở nhà nghỉ ngơi là vào Chủ Nhật.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.032.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "[二人|ふたり]が [話|はな]して います。[男|おとこ]の[人|ひと]は [土|ど]よう[日|び]に [何|なに]を しますか。",
+            "[女|おんな]：[土|ど]よう[日|び]、[何|なに]を しますか。",
+            "[男|おとこ]：[友|とも]だちと えいがを [見|み]に [行|い]きます。",
+            "[女|おんな]：[日|にち]よう[日|び]も [出|で]かけますか。",
+            "[男|おとこ]：[日|にち]よう[日|び]は いえで [休|やす]みます。"
+          ],
+          "vietnameseTranscript": [
+            "Hai người đang nói chuyện. Người đàn ông sẽ làm gì vào thứ Bảy?",
+            "Nữ: Thứ Bảy anh sẽ làm gì?",
+            "Nam: Tôi sẽ đi xem phim với bạn.",
+            "Nữ: Chủ Nhật anh cũng đi ra ngoài à?",
+            "Nam: Chủ Nhật tôi nghỉ ngơi ở nhà."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-07-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "レストランは [何|なん]かいに ありますか。",
+        "options": [
+          "[一|いっ]かい",
+          "[二|に]かい",
+          "[五|ご]かい",
+          "[十|じゅっ]かい"
+        ],
+        "correctOption": 1,
+        "fullSentence": "[一|いっ]かい",
+        "vietnamese": "Hỏi nhà hàng nằm ở tầng mấy; đáp án là tầng 1.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Nhân viên nói rõ nhà hàng nằm ở tầng 1 (「レストランは 一かいに あります」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.033.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "じょうけい：ホテルの フロントで。",
+            "[女|おんな]：すみません、いま [何|なん]かい いますか。",
+            "[男|おとこ]：[今|いま]、[五|ご]かいに います。",
+            "[女|おんな]：レストランは どこですか。",
+            "[男|おとこ]：レストランは [一|いっ]かいに あります。"
+          ],
+          "vietnameseTranscript": [
+            "Bối cảnh: Ở quầy lễ tân khách sạn.",
+            "Nữ: Xin lỗi, bây giờ tôi đang ở tầng mấy vậy?",
+            "Nam: Bây giờ quý khách đang ở tầng 5 ạ.",
+            "Nữ: Nhà hàng ở đâu ạ?",
+            "Nam: Nhà hàng ở tầng 1 ạ."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-07-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "[子|こ]どもは あさ、まず [何|なに]を しますか。",
+        "options": [
+          "あさごはんを [食|た]べる",
+          "かおを あらう",
+          "がっこうに [行|い]く",
+          "ねる"
+        ],
+        "correctOption": 2,
+        "fullSentence": "かおを あらう",
+        "vietnamese": "Hỏi buổi sáng đứa trẻ làm gì trước tiên; đáp án là rửa mặt.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Người mẹ bảo con nhanh đi rửa mặt trước rồi mới ăn sáng (「かおを あらってから 食べます」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.034.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "[母|はは]と [子|こ]どもが [話|はな]して います。[子|こ]どもは あさ、まず [何|なに]を しますか。",
+            "[母|はは]：はやく かおを あらって。",
+            "[子|こ]：はい。あさごはんは。",
+            "[母|はは]：かおを あらってから [食|た]べます。"
+          ],
+          "vietnameseTranscript": [
+            "Mẹ và con đang nói chuyện. Buổi sáng đứa trẻ sẽ làm gì trước tiên?",
+            "Mẹ: Nhanh đi rửa mặt đi con.",
+            "Con: Vâng ạ. Còn bữa sáng thì sao ạ?",
+            "Mẹ: Rửa mặt xong rồi mới ăn nhé."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-07-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "クラスに [中国人|ちゅうごくじん]は [何人|なんにん] いますか。",
+        "options": [
+          "[二人|ふたり]",
+          "[三人|さんにん]",
+          "[四人|よにん]",
+          "[五人|ごにん]"
+        ],
+        "correctOption": 3,
+        "fullSentence": "[四人|よにん]",
+        "vietnamese": "Hỏi trong lớp có bao nhiêu người Trung Quốc; đáp án là 4 người.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Nữ sinh viên nêu rõ trong lớp có 4 người Trung Quốc (「中国人は 四人で」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.035.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [
+            "[女|おんな]の[学生|がくせい]が [話|はな]して います。",
+            "わたしの クラスには [二十人|にじゅうにん] います。[日本人|にほんじん]は [五人|ごにん]です。[中国人|ちゅうごくじん]は [四人|よにん]で、かんこく[人|じん]も [四人|よにん] います。アメリカ[人|じん]は [二人|ふたり]です。"
+          ],
+          "vietnameseTranscript": [
+            "Một nữ sinh viên đang nói chuyện.",
+            "Lớp của tôi có 20 người. Người Nhật có 5 người. Người Trung Quốc có 4 người, người Hàn Quốc cũng có 4 người. Người Mỹ có 2 người."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "jlpts-listening-08",
+    "skill": "listening",
+    "sourceId": "jlptsuccess",
+    "exerciseNumber": 8,
+    "title": "Bộ 08",
+    "sourceTitle": "JLPTSuccess N5 — Listening Bộ 08",
+    "sourceUrl": "https://github.com/gauravhq/JLPTSuccess",
+    "questions": [
+      {
+        "id": "jlpts-listening-08-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "りょこうは [何日間|なんにちかん]ですか。",
+        "options": [
+          "[二日間|ふつかかん]",
+          "[三日間|みっかかん]",
+          "[四日間|よっかかん]",
+          "[一週間|いっしゅうかん]"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[三日間|みっかかん]",
+        "vietnamese": "Hỏi chuyến du lịch kéo dài bao nhiêu ngày; đáp án là 3 ngày.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Người đàn ông nói rõ đây là chuyến du lịch 3 ngày (「三日間の りょこうです」), từ ngày 7 đến hết ngày 9.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.036.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "[男|おとこ]の[人|ひと]が しごとの あとで [話|はな]して います。",
+            "[来月|らいげつ]の [七日|なのか]から [九日|ここのか]まで、おおさかに [行|い]きます。[三日間|みっかかん]の りょこうです。[新|しん]かんせんで [行|い]きます。"
+          ],
+          "vietnameseTranscript": [
+            "Người đàn ông đang nói chuyện sau giờ làm việc.",
+            "Từ ngày 7 đến ngày 9 tháng sau, tôi sẽ đi Osaka. Đó là chuyến du lịch 3 ngày. Tôi sẽ đi bằng tàu cao tốc Shinkansen."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-08-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "[大|おお]きい [本|ほん]は きょう いくらですか。",
+        "options": [
+          "[五百円|ごひゃくえん]",
+          "[千円|せんえん]",
+          "[千五百円|せんごひゃくえん]",
+          "[二千円|にせんえん]"
+        ],
+        "correctOption": 2,
+        "fullSentence": "[千円|せんえん]",
+        "vietnamese": "Hỏi giá quyển sách to vào hôm nay; đáp án là 1.000 yên.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Quyển sách to có giá gốc 2.000 yên, hôm nay giảm còn một nửa giá (半分の ねだん) nên còn 1.000 yên.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.037.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "[店員|てんいん]が [話|はな]して います。",
+            "この [本|ほん]は [千五百円|せんごひゃくえん]です。あの [大|おお]きい [本|ほん]は [二千円|にせんえん]です。きょうは セールで、ぜんぶ [半分|はんぶん]の ねだんです。"
+          ],
+          "vietnameseTranscript": [
+            "Nhân viên cửa hàng đang nói chuyện.",
+            "Quyển sách này giá 1.500 yên. Quyển sách to kia giá 2.000 yên. Hôm nay có đợt giảm giá nên tất cả đều chỉ còn một nửa giá."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-08-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "ともだちの いえに [入|はい]ります。[何|なん]と [言|い]いますか。",
+        "options": [
+          "ただいま",
+          "おじゃまします",
+          "おかえりなさい",
+          "いただきます"
+        ],
+        "correctOption": 2,
+        "fullSentence": "おじゃまします",
+        "vietnamese": "Hỏi câu nói khi bước vào nhà bạn; đáp án là 「おじゃまします」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "「おじゃまします」 (Xin phép làm phiền) là câu chào lịch sự khi bước vào nhà người khác.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.038.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "（ともだちの いえに [入|はい]る とき）"
+          ],
+          "vietnameseTranscript": [
+            "(Khi bước vào nhà của bạn)"
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-08-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "[何|なん]と [言|い]いますか。",
+        "options": [
+          "いただきます",
+          "ごちそうさまでした",
+          "おはようございます",
+          "おやすみなさい"
+        ],
+        "correctOption": 2,
+        "fullSentence": "ごちそうさまでした",
+        "vietnamese": "Hỏi câu nói khi rời quán ăn sau khi đã thanh toán; đáp án là 「ごちそうさまでした」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "「ごちそうさまでした」 (Cảm ơn vì bữa ăn ngon) được nói sau khi ăn xong và khi rời khỏi nhà hàng.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.039.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "じょうけい：ごはんを [食|た]べた あとで、お[金|かね]を はらいました。[店|みせ]を [出|で]る とき、[何|なん]と [言|い]いますか。"
+          ],
+          "vietnameseTranscript": [
+            "Bối cảnh: Sau khi ăn xong, bạn đã trả tiền. Khi rời khỏi quán, bạn sẽ nói gì?"
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-08-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "よる、ともだちと あいました。[何|なん]と [言|い]いますか。",
+        "options": [
+          "おはようございます。",
+          "こんばんは。",
+          "おやすみなさい。"
+        ],
+        "correctOption": 2,
+        "fullSentence": "こんばんは。",
+        "vietnamese": "Hỏi câu chào khi gặp bạn vào buổi tối; đáp án là 「こんばんは。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 3",
+        "explanation": "「こんばんは」 dùng để chào buổi tối; 「おはようございます」 dùng buổi sáng còn 「おやすみなさい」 dùng khi chúc ngủ ngon.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.040.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [
+            "（よる、ともだちの いえで あった とき）"
+          ],
+          "vietnameseTranscript": [
+            "(Buổi tối, khi gặp ở nhà bạn)"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "jlpts-listening-09",
+    "skill": "listening",
+    "sourceId": "jlptsuccess",
+    "exerciseNumber": 9,
+    "title": "Bộ 09",
+    "sourceTitle": "JLPTSuccess N5 — Listening Bộ 09",
+    "sourceUrl": "https://github.com/gauravhq/JLPTSuccess",
+    "questions": [
+      {
+        "id": "jlpts-listening-09-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "もんだい4: いちばん いい へんじを えらんで ください。",
+        "options": [
+          "おつかれさまでした。",
+          "はじめまして。",
+          "ごちそうさまでした。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "おつかれさまでした。",
+        "vietnamese": "Hỏi câu đáp lại lời chào về trước của đồng nghiệp; đáp án là 「おつかれさまでした。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 4",
+        "explanation": "Khi đồng nghiệp nói 「おさきに しつれいします」 (Xin phép về trước), câu đáp chuẩn là 「おつかれさまでした」 (Anh/chị đã vất vả rồi).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.041.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "おさきに しつれいします。"
+          ],
+          "vietnameseTranscript": [
+            "Tôi xin phép về trước đây ạ."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-09-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "もんだい4: いちばん いい へんじを えらんで ください。",
+        "options": [
+          "ありがとうございます。",
+          "すみません。",
+          "いただきます。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "ありがとうございます。",
+        "vietnamese": "Hỏi câu đáp lại lời chúc mừng sinh nhật; đáp án là 「ありがとうございます。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 4",
+        "explanation": "Khi được ai đó chúc mừng sinh nhật, câu đáp lịch sự tự nhiên nhất là 「ありがとうございます。」 (Cảm ơn bạn).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.042.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "たんじょうび、おめでとうございます。"
+          ],
+          "vietnameseTranscript": [
+            "Chúc mừng sinh nhật bạn nhé."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-09-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "もんだい4: いちばん いい へんじを えらんで ください。",
+        "options": [
+          "まっすぐ いって、みぎに まがって ください。",
+          "えきは とおいです。",
+          "きっぷは [二|に]まいです。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "まっすぐ いって、みぎに まがって ください。",
+        "vietnamese": "Hỏi câu trả lời phù hợp khi có người hỏi đường đến nhà ga; đáp án là 「まっすぐ いって、みぎに まがって ください。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 4",
+        "explanation": "Khi có người hỏi nhà ga ở đâu, câu trả lời tự nhiên nhất là chỉ đường (đi thẳng rồi rẽ phải); hai phương án còn lại không trả lời cho vị trí.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.043.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "すみません、えきは どこですか。"
+          ],
+          "vietnameseTranscript": [
+            "Xin lỗi, nhà ga ở đâu vậy ạ?"
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-09-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "もんだい4: いちばん いい へんじを えらんで ください。",
+        "options": [
+          "いいですね、たべましょう。",
+          "もう たべました。",
+          "いってきます。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "いいですね、たべましょう。",
+        "vietnamese": "Hỏi câu đáp lại lời mời đi ăn trưa; đáp án là 「いいですね、たべましょう。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 4",
+        "explanation": "Trước lời mời đi ăn trưa, cách đồng ý thân thiện tự nhiên nhất là 「いいですね、たべましょう。」 (Hay đấy, cùng ăn thôi).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.044.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "いっしょに ひるごはんを たべませんか。"
+          ],
+          "vietnameseTranscript": [
+            "Cùng đi ăn trưa không?"
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-09-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "もんだい4: いちばん いい へんじを えらんで ください。",
+        "options": [
+          "おはようございます。",
+          "おやすみなさい。",
+          "さようなら。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "おはようございます。",
+        "vietnamese": "Hỏi câu đáp lại lời chào buổi sáng; đáp án là 「おはようございます。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 4",
+        "explanation": "Khi được chào buổi sáng 「おはようございます。」, ta chào lại tương ứng bằng 「おはようございます。」.",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.045.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [
+            "おはようございます。"
+          ],
+          "vietnameseTranscript": [
+            "Chào buổi sáng ạ."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "jlpts-listening-10",
+    "skill": "listening",
+    "sourceId": "jlptsuccess",
+    "exerciseNumber": 10,
+    "title": "Bộ 10",
+    "sourceTitle": "JLPTSuccess N5 — Listening Bộ 10",
+    "sourceUrl": "https://github.com/gauravhq/JLPTSuccess",
+    "questions": [
+      {
+        "id": "jlpts-listening-10-q01",
+        "number": 1,
+        "type": "listening",
+        "prompt": "もんだい4: いちばん いい へんじを えらんで ください。",
+        "options": [
+          "はい、どうぞ。",
+          "はい、わかりました。",
+          "いいえ、けっこうです。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "はい、どうぞ。",
+        "vietnamese": "Hỏi câu đáp lại khi có người hỏi mượn bút; đáp án là 「はい、どうぞ。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 4",
+        "explanation": "Khi ai đó hỏi mượn đồ vật, câu đáp tự nhiên khi đưa đồ cho họ là 「はい、どうぞ。」 (Vâng, xin mời dùng).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.046.mp3",
+          "title": "File nghe Câu 1",
+          "transcript": [
+            "すみません、ペンを かして ください。"
+          ],
+          "vietnameseTranscript": [
+            "Xin lỗi, cho tôi mượn cây bút nhé."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-10-q02",
+        "number": 2,
+        "type": "listening",
+        "prompt": "もんだい4: いちばん いい へんじを えらんで ください。",
+        "options": [
+          "いいえ、だいじょうぶです。",
+          "おねがいします。",
+          "こちらこそ。"
+        ],
+        "correctOption": 1,
+        "fullSentence": "いいえ、だいじょうぶです。",
+        "vietnamese": "Hỏi câu đáp lại lời xin lỗi; đáp án là 「いいえ、だいじょうぶです。」.",
+        "grammarPoint": "Nghe hiểu · Mondai 4",
+        "explanation": "Khi có người xin lỗi 「すみませんでした」, cách đáp lịch sự là 「いいえ、だいじょうぶです。」 (Không sao đâu ạ).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.047.mp3",
+          "title": "File nghe Câu 2",
+          "transcript": [
+            "すみませんでした。"
+          ],
+          "vietnameseTranscript": [
+            "Tôi thật sự xin lỗi ạ."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-10-q03",
+        "number": 3,
+        "type": "listening",
+        "prompt": "もんだい1: ふたりは これから どこへ [行|い]きますか。",
+        "options": [
+          "うちへ かえります",
+          "さんぽに [行|い]きます",
+          "カフェに のこります",
+          "がっこうへ [行|い]きます"
+        ],
+        "correctOption": 2,
+        "fullSentence": "さんぽに [行|い]きます",
+        "vietnamese": "Hỏi hai người sắp đi đâu; đáp án là đi dạo.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Người đàn ông rủ đi dạo (「さんぽに 行きませんか」) và người phụ nữ đồng ý (「そうしましょう」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.048.mp3",
+          "title": "File nghe Câu 3",
+          "transcript": [
+            "[男|おとこ]：きょうの [天気|てんき]は ほんとうに いいですね。",
+            "[女|おんな]：へぇ、そうですか? わたしは あさから うちに いました。",
+            "[男|おとこ]：あ、そうなんですか。さんぽに [行|い]きませんか?",
+            "[女|おんな]：うん、いいですね。なるほど、そうしましょう。"
+          ],
+          "vietnameseTranscript": [
+            "Nam: Thời tiết hôm nay thật sự đẹp quá nhỉ.",
+            "Nữ: Ồ, vậy sao? Từ sáng tôi toàn ở trong nhà.",
+            "Nam: À, ra thế à. Đi dạo một chút không?",
+            "Nữ: Ừ, hay đấy. Ra là vậy, chúng ta đi thôi."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-10-q04",
+        "number": 4,
+        "type": "listening",
+        "prompt": "もんだい2: えきへ [行|い]くには どうしたら いいですか。",
+        "options": [
+          "まっすぐ [行|い]って [左|ひだり]に まがる",
+          "まっすぐ [行|い]って [右|みぎ]に まがる",
+          "はじめの しんごうで まつ",
+          "バスに のる"
+        ],
+        "correctOption": 2,
+        "fullSentence": "まっすぐ [行|い]って [右|みぎ]に まがる",
+        "vietnamese": "Hỏi cách đi đến nhà ga; đáp án là đi thẳng rồi rẽ phải.",
+        "grammarPoint": "Nghe hiểu · Mondai 2",
+        "explanation": "Người phụ nữ chỉ đường đi thẳng rồi rẽ phải ở đèn giao thông đầu tiên (「まっすぐ 行って、はじめの しんごうを 右に まがって」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.049.mp3",
+          "title": "File nghe Câu 4",
+          "transcript": [
+            "[男|おとこ]：すみません、あの…えきは どこですか?",
+            "[女|おんな]：えーと、まっすぐ [行|い]って、はじめの しんごうを [右|みぎ]に まがって ください。",
+            "[男|おとこ]：あ、はい。ありがとうございます。",
+            "[女|おんな]：いえいえ、どういたしまして。"
+          ],
+          "vietnameseTranscript": [
+            "Nam: Xin lỗi, à... nhà ga ở đâu vậy ạ?",
+            "Nữ: Ừm, anh cứ đi thẳng rồi rẽ phải ở đèn tín hiệu đầu tiên nhé.",
+            "Nam: À, vâng. Cảm ơn cô nhiều lắm.",
+            "Nữ: Không có gì đâu ạ."
+          ]
+        }
+      },
+      {
+        "id": "jlpts-listening-10-q05",
+        "number": 5,
+        "type": "listening",
+        "prompt": "もんだい1: いしゃは これから [何|なに]を しますか。",
+        "options": [
+          "しゃしんを とります",
+          "くすりを だします",
+          "びょういんを かえります",
+          "でんわを します"
+        ],
+        "correctOption": 2,
+        "fullSentence": "くすりを だします",
+        "vietnamese": "Hỏi bác sĩ sắp làm gì; đáp án là kê thuốc.",
+        "grammarPoint": "Nghe hiểu · Mondai 1",
+        "explanation": "Ở cuối đoạn hội thoại, bác sĩ kết luận sẽ kê thuốc cho bệnh nhân (「くすりを だしますね」).",
+        "audio": {
+          "src": "https://cdn.jsdelivr.net/gh/gauravhq/JLPTSuccess@master/N5/audio/listening/n5.listen.050.mp3",
+          "title": "File nghe Câu 5",
+          "transcript": [
+            "いしゃ：どう しましたか?",
+            "かんじゃ：あのー、きのうから あたまが いたいです。",
+            "いしゃ：へぇ、ねつは ありますか?",
+            "かんじゃ：はい、すこし あります。",
+            "いしゃ：そうですか。じゃあ、くすりを だしますね。"
+          ],
+          "vietnameseTranscript": [
+            "Bác sĩ: Anh bị làm sao thế?",
+            "Bệnh nhân: À, từ hôm qua tôi bị đau đầu ạ.",
+            "Bác sĩ: Vậy à, anh có bị sốt không?",
+            "Bệnh nhân: Vâng, hơi sốt một chút ạ.",
+            "Bác sĩ: Ra thế. Vậy tôi sẽ kê thuốc cho anh nhé."
+          ]
+        }
+      }
+    ]
+  }
+]

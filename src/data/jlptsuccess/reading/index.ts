@@ -1,0 +1,8 @@
+import type { Lesson } from '../../../types';
+import batch1 from './batch1.json';
+import batch2 from './batch2.json';
+
+export const JLPTS_READING_LESSONS: Lesson[] = [
+  ...(batch1 as unknown as Lesson[]),
+  ...(batch2 as unknown as Lesson[]),
+];
