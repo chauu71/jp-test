@@ -145,45 +145,194 @@
       },
       {
         "id": "verb.masu",
-        "title": "Thể lịch sự",
+        "title": "Thể ます・Lịch sự",
         "rule": "Nhóm I đổi âm cuối hàng う sang hàng い + ます",
         "example": "よみます、よみません、よみました、よみませんでした。",
-        "meaning": "Đọc, không đọc, đã đọc, đã không đọc. Nhóm II bỏ る rồi thêm các đuôi trên."
+        "meaning": "Đọc, không đọc, đã đọc, đã không đọc. Nhóm II bỏ る rồi thêm các đuôi trên.",
+        "patterns": [
+          "want.action",
+          "want.purpose",
+          "want.method",
+          "ask.invite",
+          "ask.lets",
+          "compare.too",
+          {
+            "id": "masu.easy",
+            "title": "Dễ hoặc khó làm · Mở rộng",
+            "rule": "Vます bỏ ます + やすい / にくい",
+            "example": "この ペンは かきやすいです。",
+            "meaning": "Bút này dễ viết. かきます → かきやすい. かきにくい nghĩa là khó viết."
+          }
+        ]
       },
       {
         "id": "verb.short",
         "title": "Thể thường",
         "rule": "Từ điển / ない / た / なかった",
         "example": "たべる、たべない、たべた、たべなかった。",
-        "meaning": "Ăn, không ăn, đã ăn, đã không ăn. Dùng khi thân mật hoặc trong mệnh đề."
+        "meaning": "Ăn, không ăn, đã ăn, đã không ăn. Dùng khi thân mật hoặc trong mệnh đề.",
+        "patterns": [
+          "join.quote",
+          "end.explain",
+          "end.guess",
+          "time.when"
+        ]
+      },
+      {
+        "id": "verb.dictionary",
+        "title": "Thể từ điển・辞書形",
+        "rule": "Vる là ký hiệu cho dạng tra từ điển, kể cả động từ không kết thúc bằng る.",
+        "example": "かく、たべる、する、くる。",
+        "meaning": "Viết, ăn, làm, đến. Dùng dạng này trước こと, まえに và nhiều mẫu diễn tả dự định.",
+        "patterns": [
+          "want.can",
+          "want.plan",
+          "want.like",
+          "want.skill",
+          "verb.relative",
+          "join.if",
+          {
+            "id": "dict.before",
+            "title": "Trước khi làm",
+            "rule": "V từ điển + まえに + V₂",
+            "example": "ねるまえに ほんを よみました。",
+            "meaning": "Tôi đã đọc sách trước khi ngủ. Vẫn dùng ねる dù câu kể chuyện quá khứ."
+          },
+          {
+            "id": "dict.hobby",
+            "title": "Nêu sở thích",
+            "rule": "しゅみは + V từ điển + ことです",
+            "example": "しゅみは えを かくことです。",
+            "meaning": "Sở thích của tôi là vẽ tranh. こと biến hành động thành cụm danh từ."
+          }
+        ]
       },
       {
         "id": "verb.nai",
-        "title": "Thể ない",
+        "title": "Thể ない・Phủ định",
         "rule": "I đổi sang hàng あ, riêng う → わ. II bỏ る rồi thêm ない",
         "example": "かわない、かかない、みない、しない、こない。",
-        "meaning": "Không mua, không viết, không xem, không làm, không đến. Riêng ある → ない."
+        "meaning": "Không mua, không viết, không xem, không làm, không đến. Riêng ある → ない.",
+        "patterns": [
+          "ask.stop",
+          "join.without",
+          "rule.must",
+          "rule.casual",
+          "rule.free",
+          "rule.advice",
+          "want.plan",
+          {
+            "id": "nai.past",
+            "title": "Đã không làm",
+            "rule": "Vない bỏ い + かった",
+            "example": "きのうは テレビを みなかった。",
+            "meaning": "Hôm qua tôi không xem tivi. みない → みなかった. Dạng lịch sự là みませんでした."
+          },
+          {
+            "id": "nai.must",
+            "title": "Bắt buộc làm",
+            "rule": "Vない bỏ い + ければなりません",
+            "example": "くすりを のまなければ なりません。",
+            "meaning": "Tôi phải uống thuốc. のむ → のまない → のまなければなりません."
+          },
+          {
+            "id": "nai.advice",
+            "title": "Khuyên tránh làm",
+            "rule": "Vない + ほうがいいです",
+            "example": "よるは コーヒーを のまないほうが いいです。",
+            "meaning": "Buổi tối bạn không nên uống cà phê. Giữ nguyên ない trước ほうがいい."
+          },
+          {
+            "id": "nai.cause",
+            "title": "Không thể làm nên… · Mở rộng",
+            "rule": "Vない bỏ い + くて + kết quả",
+            "example": "ことばが わからなくて、こまりました。",
+            "meaning": "Tôi gặp khó khăn vì không hiểu lời nói. So với ないで diễn tả bỏ qua một hành động."
+          }
+        ]
       },
       {
         "id": "verb.te",
-        "title": "Thể て nhóm I",
-        "rule": "う・つ・る → って, む・ぶ・ぬ → んで",
-        "example": "まって、よんで、かいて、およいで、はなして。",
-        "meaning": "Đợi, đọc, viết, bơi, nói. く → いて, ぐ → いで, す → して. Riêng いく → いって."
-      },
-      {
-        "id": "verb.te-other",
-        "title": "Thể て nhóm II và III",
-        "rule": "II bỏ る thêm て, III học riêng",
-        "example": "みる → みて、する → して、くる → きて。",
-        "meaning": "Xem, làm, đến. Thể て dùng để nối hành động và tạo nhiều mẫu câu."
+        "title": "Thể て・Cách chia và mẫu câu",
+        "rule": "Nhóm I đổi đuôi. Nhóm II bỏ る thêm て. Nhóm III dùng して và きて.",
+        "example": "まつ → まって、よむ → よんで、みる → みて。",
+        "meaning": "Đợi, đọc, xem. Vて cũng bao gồm dạng kết thúc bằng で, như よんでください (hãy đọc).",
+        "patterns": [
+          "state.ongoing",
+          "ask.please",
+          "ask.allow",
+          "rule.ban",
+          "join.order",
+          "state.result",
+          {
+            "id": "verb.te-one",
+            "title": "Cách chia nhóm I",
+            "rule": "う・つ・る → って, む・ぶ・ぬ → んで, く → いて, ぐ → いで, す → して",
+            "example": "かう → かって、かく → かいて、およぐ → およいで、はなす → はなして。",
+            "meaning": "Mua, viết, bơi, nói. Ngoại lệ いく → いって (đi)."
+          },
+          {
+            "id": "verb.te-other",
+            "title": "Thể て nhóm II và III",
+            "rule": "II bỏ る thêm て, III học riêng",
+            "example": "みる → みて、する → して、くる → きて。",
+            "meaning": "Xem, làm, đến. Thể て dùng để nối hành động và tạo nhiều mẫu câu."
+          },
+          {
+            "id": "te.permission",
+            "title": "Cho phép",
+            "rule": "Vて + もいいです",
+            "example": "ここで しゃしんを とっても いいです。",
+            "meaning": "Bạn được phép chụp ảnh ở đây. Thêm か vào cuối câu để xin phép."
+          },
+          {
+            "id": "te.after",
+            "title": "Làm xong rồi mới…",
+            "rule": "V₁て + から + V₂",
+            "example": "てを あらってから、ごはんを たべます。",
+            "meaning": "Rửa tay xong tôi mới ăn cơm. から nhấn mạnh phải xong việc trước."
+          },
+          {
+            "id": "te.yet",
+            "title": "Vẫn chưa làm",
+            "rule": "まだ + Vて + いません",
+            "example": "まだ ひるごはんを たべていません。",
+            "meaning": "Tôi vẫn chưa ăn trưa. Dùng khi việc được mong đợi vẫn chưa xảy ra."
+          },
+          {
+            "id": "te.help",
+            "title": "Nhờ giúp một cách lịch sự · Mở rộng",
+            "rule": "Vて + くださいませんか",
+            "example": "もう いちど いってくださいませんか。",
+            "meaning": "Bạn có thể nói lại một lần nữa được không? Lời nhờ nhẹ hơn ～てください."
+          }
+        ]
       },
       {
         "id": "verb.ta",
-        "title": "Thể た",
+        "title": "Thể た・Quá khứ",
         "rule": "Đổi て thành た và で thành だ trong thể て",
         "example": "きのう ほんを よんだ。",
-        "meaning": "Hôm qua tôi đọc sách. よんで → よんだ."
+        "meaning": "Hôm qua tôi đọc sách. よんで → よんだ.",
+        "patterns": [
+          "want.experience",
+          "join.list",
+          "rule.advice",
+          {
+            "id": "ta.after",
+            "title": "Sau khi làm",
+            "rule": "Vた + あとで + V₂",
+            "example": "しゅくだいを したあとで、あそびます。",
+            "meaning": "Tôi chơi sau khi làm bài tập. Với danh từ dùng N + の + あとで."
+          },
+          {
+            "id": "ta.relative",
+            "title": "Việc đã làm bổ nghĩa cho danh từ",
+            "rule": "Vた + N",
+            "example": "きのう かった くつを はきます。",
+            "meaning": "Tôi đi đôi giày đã mua hôm qua. Đặt かった ngay trước くつ."
+          }
+        ]
       },
       {
         "id": "verb.relative",
@@ -342,10 +491,40 @@
       },
       {
         "id": "time.limit",
-        "title": "Hạn chót",
-        "rule": "Thời điểm + までに",
-        "example": "５じまでに だします。",
-        "meaning": "Nộp chậm nhất lúc 5 giờ. まで diễn tả sự kéo dài đến mốc đó."
+        "title": "までに・Hạn chót",
+        "rule": "N (mốc thời gian) + までに + V",
+        "example": "５じまでに レポートを だします。",
+        "meaning": "Tôi sẽ nộp báo cáo chậm nhất lúc 5 giờ. Có thể nộp sớm hơn hoặc đúng 5 giờ. Nối trực tiếp mốc thời gian với までに.",
+        "patterns": [
+          {
+            "id": "limit.until",
+            "title": "Kéo dài đến một mốc",
+            "rule": "N (thời gian) + まで + V",
+            "example": "５じまで レポートを かきます。",
+            "meaning": "Tôi viết báo cáo đến 5 giờ. まで đánh dấu điểm dừng của việc viết, chưa cho biết khi nào nộp."
+          },
+          {
+            "id": "limit.event",
+            "title": "Hạn tính theo một sự kiện · Mở rộng",
+            "rule": "V từ điển + までに + V₂",
+            "example": "じゅぎょうが はじまるまでに、きょうしつに はいってください。",
+            "meaning": "Hãy vào lớp chậm nhất khi tiết học bắt đầu. はじまる là mốc cho hành động vào lớp."
+          },
+          {
+            "id": "limit.ask",
+            "title": "Hỏi hạn cuối",
+            "rule": "いつ + までに + Vますか",
+            "example": "いつまでに おかねを はらいますか。",
+            "meaning": "Hạn cuối thanh toán là khi nào? Có thể trả lời きんようびまでに (chậm nhất thứ Sáu)."
+          },
+          {
+            "id": "limit.must",
+            "title": "Hạn bắt buộc",
+            "rule": "N (thời gian) + までに + Vなければなりません",
+            "example": "９じまでに いかなければ なりません。",
+            "meaning": "Tôi phải đi chậm nhất lúc 9 giờ. いく → いかない → いかなければなりません."
+          }
+        ]
       },
       {
         "id": "time.about",
@@ -688,9 +867,9 @@
       {
         "id": "join.order",
         "title": "Hành động nối tiếp",
-        "rule": "Vて、V / Vてから V",
-        "example": "おきて、かおを あらいます。たべてから いきます。",
-        "meaning": "Thức dậy rồi rửa mặt. Ăn xong mới đi."
+        "rule": "V₁て、V₂",
+        "example": "おきて、かおを あらいます。",
+        "meaning": "Tôi thức dậy rồi rửa mặt. Động từ cuối xác định thì và mức lịch sự của cả câu."
       },
       {
         "id": "join.without",
