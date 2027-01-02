@@ -1,0 +1,786 @@
+[
+  {
+    "title": "Danh từ · N",
+    "branches": [
+      {
+        "id": "noun.modifier",
+        "title": "Đứng trước danh từ",
+        "rule": "N₁ + の + N₂",
+        "example": "わたしのかばん",
+        "meaning": "Cặp của tôi. N₂ là vật được nói đến. N₁ cho biết chủ sở hữu hoặc loại, như にほんごのほん (sách tiếng Nhật)."
+      },
+      {
+        "id": "noun.predicate",
+        "title": "Cuối câu",
+        "rule": "A は N です",
+        "example": "わたしはがくせいです。",
+        "meaning": "Tôi là học sinh. は đánh dấu chủ đề và đọc là “wa”."
+      },
+      {
+        "id": "noun.forms",
+        "title": "Bốn dạng lịch sự",
+        "rule": "Giữ danh từ, đổi phần sau",
+        "example": "がくせいです|がくせいではありません|がくせいでした|がくせいではありませんでした",
+        "meaning": "Là học sinh|Không phải là học sinh|Khi ấy là học sinh|Khi ấy không phải là học sinh"
+      },
+      {
+        "id": "noun.question",
+        "title": "Đặt câu hỏi",
+        "rule": "N です + か",
+        "example": "ミンさんはがくせいですか。",
+        "meaning": "Minh có phải là học sinh không? Dùng か ở cuối câu để hỏi."
+      },
+      {
+        "id": "noun.link",
+        "title": "Nối hai ý",
+        "rule": "N + で",
+        "example": "あにはいしゃで、あねはせんせいです。",
+        "meaning": "Anh tôi là bác sĩ, còn chị tôi là giáo viên."
+      }
+    ]
+  },
+  {
+    "title": "Tính từ い",
+    "branches": [
+      {
+        "id": "adj-i.modifier",
+        "title": "Đứng trước danh từ",
+        "rule": "Giữ nguyên い + N",
+        "example": "たかいかばん",
+        "meaning": "Chiếc cặp đắt tiền. Đặt tính từ ngay trước danh từ."
+      },
+      {
+        "id": "adj-i.adverb",
+        "title": "Bổ nghĩa cho động từ",
+        "rule": "Bỏ い cuối + く + V",
+        "example": "はやく はしります。",
+        "meaning": "Chạy nhanh. はやい → はやく. Riêng いい chuyển thành よく, như よく ききます (nghe kỹ)."
+      },
+      {
+        "id": "adj-i.predicate",
+        "title": "Cuối câu",
+        "rule": "A は tính từ い + です",
+        "example": "このかばんはたかいです。",
+        "meaning": "Chiếc cặp này đắt. です tạo sắc thái lịch sự."
+      },
+      {
+        "id": "adj-i.forms",
+        "title": "Bốn dạng lịch sự",
+        "rule": "Thay đuôi い khi chia",
+        "example": "たかいです|たかくないです|たかかったです|たかくなかったです",
+        "meaning": "Đắt|Không đắt|Lúc đó đắt|Lúc đó không đắt"
+      },
+      {
+        "id": "adj-i.good",
+        "title": "Ngoại lệ いい",
+        "rule": "いい → よい khi chia",
+        "example": "よくないです。",
+        "meaning": "Không tốt. Quá khứ là よかったです (đã tốt) và よくなかったです (đã không tốt)."
+      },
+      {
+        "id": "adj-i.link",
+        "title": "Nối hai đặc điểm",
+        "rule": "Bỏ い + くて",
+        "example": "このかばんはかるくて、やすいです。",
+        "meaning": "Chiếc cặp này nhẹ và rẻ. かるい → かるくて."
+      }
+    ]
+  },
+  {
+    "title": "Tính từ な",
+    "branches": [
+      {
+        "id": "adj-na.modifier",
+        "title": "Đứng trước danh từ",
+        "rule": "Gốc tính từ + な + N",
+        "example": "きれいなかばん",
+        "meaning": "Chiếc cặp đẹp. Dùng な để nối tính từ với danh từ."
+      },
+      {
+        "id": "adj-na.adverb",
+        "title": "Bổ nghĩa cho động từ",
+        "rule": "Gốc tính từ + に + V",
+        "example": "しずかに はなします。",
+        "meaning": "Nói khẽ. So sánh しずかな へや (phòng yên tĩnh) với しずかに はなす (nói khẽ)."
+      },
+      {
+        "id": "adj-na.predicate",
+        "title": "Cuối câu",
+        "rule": "A は gốc tính từ + です",
+        "example": "このかばんはきれいです。",
+        "meaning": "Chiếc cặp này đẹp. Bỏ な khi đứng ngay trước です."
+      },
+      {
+        "id": "adj-na.forms",
+        "title": "Bốn dạng lịch sự",
+        "rule": "Chia giống danh từ",
+        "example": "きれいです|きれいではありません|きれいでした|きれいではありませんでした",
+        "meaning": "Đẹp|Không đẹp|Lúc đó đẹp|Lúc đó không đẹp"
+      },
+      {
+        "id": "adj-na.exceptions",
+        "title": "Dễ nhầm với tính từ い",
+        "rule": "きれい・ゆうめい",
+        "example": "ゆうめいなみせ",
+        "meaning": "Cửa hàng nổi tiếng. Cả hai từ đều kết thúc bằng âm い nhưng thuộc nhóm な."
+      },
+      {
+        "id": "adj-na.link",
+        "title": "Nối hai đặc điểm",
+        "rule": "Gốc tính từ + で",
+        "example": "このまちはしずかで、きれいです。",
+        "meaning": "Thị trấn này yên tĩnh và đẹp. しずか → しずかで."
+      }
+    ]
+  },
+  {
+    "title": "Động từ & chia thể",
+    "branches": [
+      {
+        "id": "verb.groups",
+        "title": "Nhận biết ba nhóm",
+        "rule": "I đổi hàng âm, II bỏ る, III bất quy tắc",
+        "example": "かく → かきます、みる → みます、する → します、くる → きます。",
+        "meaning": "Viết, xem, làm, đến. Một số từ đuôi いる・える như はしる và かえる (về) thuộc nhóm I."
+      },
+      {
+        "id": "verb.masu",
+        "title": "Thể lịch sự",
+        "rule": "Nhóm I đổi âm cuối hàng う sang hàng い + ます",
+        "example": "よみます、よみません、よみました、よみませんでした。",
+        "meaning": "Đọc, không đọc, đã đọc, đã không đọc. Nhóm II bỏ る rồi thêm các đuôi trên."
+      },
+      {
+        "id": "verb.short",
+        "title": "Thể thường",
+        "rule": "Từ điển / ない / た / なかった",
+        "example": "たべる、たべない、たべた、たべなかった。",
+        "meaning": "Ăn, không ăn, đã ăn, đã không ăn. Dùng khi thân mật hoặc trong mệnh đề."
+      },
+      {
+        "id": "verb.nai",
+        "title": "Thể ない",
+        "rule": "I đổi sang hàng あ, riêng う → わ. II bỏ る rồi thêm ない",
+        "example": "かわない、かかない、みない、しない、こない。",
+        "meaning": "Không mua, không viết, không xem, không làm, không đến. Riêng ある → ない."
+      },
+      {
+        "id": "verb.te",
+        "title": "Thể て nhóm I",
+        "rule": "う・つ・る → って, む・ぶ・ぬ → んで",
+        "example": "まって、よんで、かいて、およいで、はなして。",
+        "meaning": "Đợi, đọc, viết, bơi, nói. く → いて, ぐ → いで, す → して. Riêng いく → いって."
+      },
+      {
+        "id": "verb.te-other",
+        "title": "Thể て nhóm II và III",
+        "rule": "II bỏ る thêm て, III học riêng",
+        "example": "みる → みて、する → して、くる → きて。",
+        "meaning": "Xem, làm, đến. Thể て dùng để nối hành động và tạo nhiều mẫu câu."
+      },
+      {
+        "id": "verb.ta",
+        "title": "Thể た",
+        "rule": "Đổi て thành た và で thành だ trong thể て",
+        "example": "きのう ほんを よんだ。",
+        "meaning": "Hôm qua tôi đọc sách. よんで → よんだ."
+      },
+      {
+        "id": "verb.relative",
+        "title": "Bổ nghĩa danh từ",
+        "rule": "Mệnh đề thể thường + N",
+        "example": "きのう かった ほんです。",
+        "meaning": "Đây là cuốn sách tôi mua hôm qua."
+      }
+    ]
+  },
+  {
+    "title": "Trợ từ",
+    "branches": [
+      {
+        "id": "p.wa",
+        "title": "Chủ đề và đối chiếu",
+        "rule": "N は …",
+        "example": "コーヒーは のみます。",
+        "meaning": "Còn cà phê thì tôi uống. は đọc là wa."
+      },
+      {
+        "id": "p.ga",
+        "title": "Chủ thể và thông tin mới",
+        "rule": "N が …",
+        "example": "だれが きましたか。ミンさんが きました。",
+        "meaning": "Ai đã đến? Minh đã đến."
+      },
+      {
+        "id": "p.wo",
+        "title": "Đối tượng hoặc đường đi",
+        "rule": "N を V",
+        "example": "パンを たべます。みちを わたります。",
+        "meaning": "Ăn bánh mì. Băng qua đường. を đọc là o."
+      },
+      {
+        "id": "p.ni",
+        "title": "Thời điểm, đích, người nhận",
+        "rule": "N に V",
+        "example": "７じに おきます。ともだちに てがみを おくります。",
+        "meaning": "Dậy lúc 7 giờ. Gửi thư cho bạn."
+      },
+      {
+        "id": "p.e",
+        "title": "Hướng di chuyển",
+        "rule": "N へ / に 行く",
+        "example": "うちへ かえります。",
+        "meaning": "Tôi về nhà. へ đọc là e."
+      },
+      {
+        "id": "p.de",
+        "title": "Nơi hành động, phương tiện",
+        "rule": "N で V",
+        "example": "バスで いきます。としょかんで よみます。",
+        "meaning": "Đi bằng xe buýt. Đọc ở thư viện."
+      },
+      {
+        "id": "p.to",
+        "title": "Liệt kê đủ hoặc cùng ai",
+        "rule": "A と B / người と V",
+        "example": "あねと パンと みずを かいます。",
+        "meaning": "Cùng chị gái mua bánh mì và nước."
+      },
+      {
+        "id": "p.ya",
+        "title": "Liệt kê đại diện",
+        "rule": "A や B など",
+        "example": "りんごや みかんなどを かいました。",
+        "meaning": "Tôi mua táo, quýt và vài thứ khác."
+      },
+      {
+        "id": "p.mo",
+        "title": "Cũng",
+        "rule": "N も",
+        "example": "わたしも いきます。",
+        "meaning": "Tôi cũng đi."
+      },
+      {
+        "id": "p.only",
+        "title": "Giới hạn",
+        "rule": "だけ / しか + phủ định",
+        "example": "ひとつだけ あります。ひとつしか ありません。",
+        "meaning": "Chỉ có một. しか nhấn mạnh số lượng ít."
+      },
+      {
+        "id": "p.or",
+        "title": "Lựa chọn",
+        "rule": "A か B",
+        "example": "おちゃか みずを ください。",
+        "meaning": "Cho tôi trà hoặc nước."
+      }
+    ]
+  },
+  {
+    "title": "Chỉ định & câu hỏi",
+    "branches": [
+      {
+        "id": "ask.thing",
+        "title": "Vật và người",
+        "rule": "これ・それ・あれ・どれ / だれ・どなた",
+        "example": "これは だれのですか。",
+        "meaning": "Cái này của ai? こ gần người nói, そ gần người nghe, あ xa cả hai, ど để hỏi."
+      },
+      {
+        "id": "ask.which",
+        "title": "Chọn danh từ",
+        "rule": "この・その・あの・どの + N",
+        "example": "どの かばんですか。",
+        "meaning": "Là chiếc cặp nào?"
+      },
+      {
+        "id": "ask.where",
+        "title": "Địa điểm và phương hướng",
+        "rule": "ここ・そこ・あそこ・どこ / こちら・そちら・あちら・どちら",
+        "example": "えきは どこですか。",
+        "meaning": "Nhà ga ở đâu?"
+      },
+      {
+        "id": "ask.kind",
+        "title": "Loại và nhận xét",
+        "rule": "どんな N / N はどうですか",
+        "example": "どんな まちですか。すみごこちは どうですか。",
+        "meaning": "Thành phố thế nào? Sống ở đó thấy sao?"
+      },
+      {
+        "id": "ask.how",
+        "title": "Lý do và phương pháp",
+        "rule": "どうして / どうやって",
+        "example": "どうして やすみますか。どうやって いきますか。",
+        "meaning": "Vì sao bạn nghỉ? Bạn đi bằng cách nào?"
+      },
+      {
+        "id": "ask.what",
+        "title": "Gì và khi nào",
+        "rule": "なに・なん / いつ",
+        "example": "いつ なにを しますか。なんじですか。",
+        "meaning": "Khi nào bạn làm gì? Mấy giờ rồi?"
+      },
+      {
+        "id": "ask.any",
+        "title": "Bất định và phủ định",
+        "rule": "Từ hỏi + か / từ hỏi + も + phủ định",
+        "example": "なにか たべますか。なにも たべません。",
+        "meaning": "Ăn gì đó không? Tôi không ăn gì cả."
+      }
+    ]
+  },
+  {
+    "title": "Thời gian & số lượng",
+    "branches": [
+      {
+        "id": "time.range",
+        "title": "Từ … đến …",
+        "rule": "A から B まで",
+        "example": "９じから ５じまで はたらきます。",
+        "meaning": "Tôi làm từ 9 giờ đến 5 giờ."
+      },
+      {
+        "id": "time.limit",
+        "title": "Hạn chót",
+        "rule": "Thời điểm + までに",
+        "example": "５じまでに だします。",
+        "meaning": "Nộp chậm nhất lúc 5 giờ. まで diễn tả sự kéo dài đến mốc đó."
+      },
+      {
+        "id": "time.about",
+        "title": "Khoảng",
+        "rule": "Mốc + ごろ / lượng + ぐらい・くらい",
+        "example": "８じごろ ３０ぷんぐらい あるきます。",
+        "meaning": "Khoảng 8 giờ tôi đi bộ chừng 30 phút."
+      },
+      {
+        "id": "time.before",
+        "title": "Trước và sau",
+        "rule": "V từ điển + 前に / Vた + 後で",
+        "example": "ねるまえに はを みがきます。たべたあとで さんぽします。",
+        "meaning": "Đánh răng trước khi ngủ. Đi dạo sau khi ăn."
+      },
+      {
+        "id": "time.when",
+        "title": "Khi",
+        "rule": "V thường / Aい / Aな / Nの + とき",
+        "example": "こどもの とき、よく およぎました。",
+        "meaning": "Khi còn bé tôi thường bơi."
+      },
+      {
+        "id": "time.count",
+        "title": "Đếm và hỏi số lượng",
+        "rule": "N を số + lượng từ + V",
+        "example": "りんごを いくつ かいましたか。みっつ かいました。",
+        "meaning": "Bạn mua mấy quả táo? Tôi mua ba quả."
+      },
+      {
+        "id": "time.rate",
+        "title": "Tần suất",
+        "rule": "Khoảng thời gian + に + số lần",
+        "example": "しゅうに にかい およぎます。",
+        "meaning": "Bơi hai lần mỗi tuần."
+      },
+      {
+        "id": "time.price",
+        "title": "Giá và thời lượng",
+        "rule": "いくら / どのくらい",
+        "example": "いくらですか。どのくらい かかりますか。",
+        "meaning": "Bao nhiêu tiền? Mất bao lâu?"
+      }
+    ]
+  },
+  {
+    "title": "Tồn tại & trạng thái",
+    "branches": [
+      {
+        "id": "state.aru",
+        "title": "Có đồ vật hoặc sự kiện",
+        "rule": "Nơi に N が ある",
+        "example": "つくえの うえに ほんが あります。",
+        "meaning": "Có sách trên bàn."
+      },
+      {
+        "id": "state.iru",
+        "title": "Có người hoặc động vật",
+        "rule": "Nơi に N が いる",
+        "example": "にわに ねこが います。",
+        "meaning": "Có mèo trong vườn."
+      },
+      {
+        "id": "state.place",
+        "title": "Vị trí",
+        "rule": "N は địa điểm に あります・います",
+        "example": "いぬは いすの したに います。",
+        "meaning": "Chó ở dưới ghế. Dùng の trước うえ, した, なか, まえ, うしろ."
+      },
+      {
+        "id": "state.ongoing",
+        "title": "Đang làm, thói quen, trạng thái",
+        "rule": "Vて + いる",
+        "example": "いま よんでいます。まいにち はしっています。けっこんしています。",
+        "meaning": "Đang đọc. Chạy mỗi ngày. Đã kết hôn và đang có gia đình."
+      },
+      {
+        "id": "state.result",
+        "title": "Kết quả được chuẩn bị sẵn",
+        "rule": "N が ngoại động từ thể て + ある",
+        "example": "まどが あけてあります。",
+        "meaning": "Cửa sổ được ai đó mở sẵn."
+      },
+      {
+        "id": "state.change",
+        "title": "Trở nên",
+        "rule": "Aい bỏ い + くなる / N hoặc gốc Aな + になる",
+        "example": "さむく なりました。しずかに なりました。",
+        "meaning": "Trời trở lạnh. Xung quanh trở nên yên tĩnh."
+      },
+      {
+        "id": "state.choose",
+        "title": "Chọn hoặc làm cho",
+        "rule": "N にする / Aくする / Aにする",
+        "example": "おちゃに します。おとを ちいさく します。",
+        "meaning": "Tôi chọn trà. Tôi vặn nhỏ âm thanh."
+      }
+    ]
+  },
+  {
+    "title": "Mong muốn & khả năng",
+    "branches": [
+      {
+        "id": "want.object",
+        "title": "Muốn có",
+        "rule": "N が ほしい",
+        "example": "じてんしゃが ほしいです。",
+        "meaning": "Tôi muốn có xe đạp."
+      },
+      {
+        "id": "want.action",
+        "title": "Muốn làm",
+        "rule": "Vます bỏ ます + たい",
+        "example": "うみに いきたいです。",
+        "meaning": "Tôi muốn đi biển. Chia たい như tính từ い."
+      },
+      {
+        "id": "want.plan",
+        "title": "Dự định",
+        "rule": "V từ điển / Vない + つもり",
+        "example": "あしたは でかけない つもりです。",
+        "meaning": "Ngày mai tôi định không ra ngoài."
+      },
+      {
+        "id": "want.purpose",
+        "title": "Mục đích di chuyển",
+        "rule": "Vます bỏ ます + に 行く・来る・帰る",
+        "example": "ほんを かいに いきます。",
+        "meaning": "Tôi đi mua sách."
+      },
+      {
+        "id": "want.like",
+        "title": "Thích và ghét",
+        "rule": "N が / V từ điển + のが + 好き・嫌い",
+        "example": "およぐのが すきです。",
+        "meaning": "Tôi thích bơi. の biến hoạt động thành cụm danh từ."
+      },
+      {
+        "id": "want.skill",
+        "title": "Giỏi và kém",
+        "rule": "N が / V từ điển + のが + 上手・下手",
+        "example": "あねは うたうのが じょうずです。",
+        "meaning": "Chị tôi hát giỏi."
+      },
+      {
+        "id": "want.can",
+        "title": "Có thể",
+        "rule": "V từ điển + ことができる",
+        "example": "ひらがなを よむことが できます。",
+        "meaning": "Tôi đọc được hiragana."
+      },
+      {
+        "id": "want.know",
+        "title": "Hiểu",
+        "rule": "N が わかる",
+        "example": "にほんごが すこし わかります。",
+        "meaning": "Tôi hiểu một chút tiếng Nhật."
+      },
+      {
+        "id": "want.experience",
+        "title": "Đã từng",
+        "rule": "Vた + ことがある",
+        "example": "ふじさんに のぼったことが あります。",
+        "meaning": "Tôi từng leo núi Phú Sĩ."
+      },
+      {
+        "id": "want.method",
+        "title": "Cách làm",
+        "rule": "Vます bỏ ます + 方（かた）",
+        "example": "よみかたを おしえてください。",
+        "meaning": "Hãy chỉ tôi cách đọc."
+      }
+    ]
+  },
+  {
+    "title": "Yêu cầu & lời mời",
+    "branches": [
+      {
+        "id": "ask.give",
+        "title": "Xin một vật",
+        "rule": "N をください",
+        "example": "みずを ください。",
+        "meaning": "Cho tôi xin nước."
+      },
+      {
+        "id": "ask.please",
+        "title": "Nhờ làm",
+        "rule": "Vて + ください",
+        "example": "ここに かいてください。",
+        "meaning": "Xin viết vào đây."
+      },
+      {
+        "id": "ask.stop",
+        "title": "Xin đừng",
+        "rule": "Vない + でください",
+        "example": "ここで はしらないでください。",
+        "meaning": "Xin đừng chạy ở đây."
+      },
+      {
+        "id": "ask.allow",
+        "title": "Xin phép",
+        "rule": "Vて + もいいですか",
+        "example": "すわっても いいですか。",
+        "meaning": "Tôi ngồi được không? Bỏ か để cho phép."
+      },
+      {
+        "id": "ask.invite",
+        "title": "Mời cùng làm",
+        "rule": "Vませんか / 一緒に",
+        "example": "いっしょに たべませんか。",
+        "meaning": "Cùng ăn nhé?"
+      },
+      {
+        "id": "ask.lets",
+        "title": "Rủ và đề nghị giúp",
+        "rule": "Vましょう / Vましょうか",
+        "example": "いきましょう。もちましょうか。",
+        "meaning": "Đi thôi. Để tôi cầm giúp nhé?"
+      },
+      {
+        "id": "ask.giving",
+        "title": "Cho và nhận",
+        "rule": "Người nhận に あげる / người cho に・から もらう / くれる",
+        "example": "あねが わたしに ほんを くれました。",
+        "meaning": "Chị tặng tôi sách. くれる hướng về người nói hoặc người thân của họ."
+      },
+      {
+        "id": "ask.polite",
+        "title": "Tiền tố lịch sự",
+        "rule": "お・ご + một số danh từ",
+        "example": "おなまえは？ ごしゅっしんは？",
+        "meaning": "Xin hỏi tên và quê quán của bạn. Học theo cụm cố định."
+      }
+    ]
+  },
+  {
+    "title": "Quy tắc & lời khuyên",
+    "branches": [
+      {
+        "id": "rule.must",
+        "title": "Phải làm",
+        "rule": "Bỏ い của ない + ければならない / くてはいけない / くてはならない",
+        "example": "もう かえらなければ なりません。",
+        "meaning": "Tôi phải về rồi."
+      },
+      {
+        "id": "rule.casual",
+        "title": "Nghĩa vụ trong hội thoại",
+        "rule": "Vないといけない / ～なくちゃ",
+        "example": "もう いかなくちゃ。",
+        "meaning": "Phải đi rồi. なくちゃ rút gọn từ なくては."
+      },
+      {
+        "id": "rule.free",
+        "title": "Không cần",
+        "rule": "Bỏ い của ない + くてもいい",
+        "example": "あしたは こなくても いいです。",
+        "meaning": "Ngày mai bạn không cần đến."
+      },
+      {
+        "id": "rule.ban",
+        "title": "Cấm làm",
+        "rule": "Vてはいけない / ては → ちゃ, では → じゃ",
+        "example": "ここで およいじゃ いけません。",
+        "meaning": "Không được bơi ở đây. およいでは → およいじゃ."
+      },
+      {
+        "id": "rule.advice",
+        "title": "Nên và không nên",
+        "rule": "Vた / Vない + ほうがいい",
+        "example": "はやく ねたほうが いいです。",
+        "meaning": "Bạn nên đi ngủ sớm."
+      }
+    ]
+  },
+  {
+    "title": "So sánh & mức độ",
+    "branches": [
+      {
+        "id": "compare.more",
+        "title": "So sánh hơn",
+        "rule": "A は B より tính từ",
+        "example": "きょうは きのうより あついです。",
+        "meaning": "Hôm nay nóng hơn hôm qua."
+      },
+      {
+        "id": "compare.prefer",
+        "title": "Chọn giữa hai",
+        "rule": "A と B と どちらが … / B より A のほうが …",
+        "example": "バスより でんしゃのほうが はやいです。",
+        "meaning": "Tàu nhanh hơn xe buýt."
+      },
+      {
+        "id": "compare.best",
+        "title": "So sánh nhất",
+        "rule": "Nhóm の中で N が 一番 …",
+        "example": "くだものの なかで ももが いちばん すきです。",
+        "meaning": "Trong các loại trái cây, tôi thích đào nhất."
+      },
+      {
+        "id": "compare.too",
+        "title": "Quá mức",
+        "rule": "Vます bỏ ます / Aい bỏ い / gốc Aな + すぎる",
+        "example": "たべすぎました。たかすぎます。",
+        "meaning": "Tôi ăn quá nhiều. Đắt quá."
+      },
+      {
+        "id": "compare.degree",
+        "title": "Mức độ",
+        "rule": "とても・すこし・ちょっと / あまり・ぜんぜん + phủ định",
+        "example": "とても おいしいです。あまり あまくないです。",
+        "meaning": "Rất ngon. Không ngọt lắm."
+      },
+      {
+        "id": "compare.frequency",
+        "title": "Tần suất hành động",
+        "rule": "いつも・よく・ときどき・たまに",
+        "example": "いつも あるきます。ときどき バスに のります。",
+        "meaning": "Tôi luôn đi bộ. Đôi khi tôi đi xe buýt."
+      },
+      {
+        "id": "compare.already",
+        "title": "Đã và chưa",
+        "rule": "もう Vました / まだ Vていません",
+        "example": "もう たべましたか。まだ たべていません。",
+        "meaning": "Ăn rồi chưa? Tôi vẫn chưa ăn. まだ cũng có nghĩa là vẫn còn."
+      },
+      {
+        "id": "compare.again",
+        "title": "Thêm, nữa",
+        "rule": "もう + số lượng / もう + phủ định",
+        "example": "もう いちど おねがいします。もう いりません。",
+        "meaning": "Xin nhắc lại một lần nữa. Tôi không cần thêm nữa."
+      }
+    ]
+  },
+  {
+    "title": "Liên kết câu",
+    "branches": [
+      {
+        "id": "join.order",
+        "title": "Hành động nối tiếp",
+        "rule": "Vて、V / Vてから V",
+        "example": "おきて、かおを あらいます。たべてから いきます。",
+        "meaning": "Thức dậy rồi rửa mặt. Ăn xong mới đi."
+      },
+      {
+        "id": "join.without",
+        "title": "Không làm A mà làm B",
+        "rule": "Vないで + V",
+        "example": "あさごはんを たべないで きました。",
+        "meaning": "Tôi đến mà chưa ăn sáng."
+      },
+      {
+        "id": "join.list",
+        "title": "Kể vài hoạt động",
+        "rule": "Vた + り、Vた + りする",
+        "example": "やすみは よんだり かいたり します。",
+        "meaning": "Ngày nghỉ tôi làm những việc như đọc và viết."
+      },
+      {
+        "id": "join.reason",
+        "title": "Vì, nên",
+        "rule": "Câu + から / thể thường + ので, N và Aな dùng なので",
+        "example": "あめなので、でかけません。さむいから、しめます。",
+        "meaning": "Vì mưa nên tôi không ra ngoài. Vì lạnh nên tôi đóng lại."
+      },
+      {
+        "id": "join.but",
+        "title": "Tương phản",
+        "rule": "が・けど・けれども / đầu câu でも・しかし",
+        "example": "たかいけど、おいしいです。",
+        "meaning": "Đắt nhưng ngon. しかし thường gặp trong văn viết."
+      },
+      {
+        "id": "join.then",
+        "title": "Thêm ý và trình tự",
+        "rule": "そして / それから",
+        "example": "かいものを しました。それから、かえりました。",
+        "meaning": "Tôi đi mua sắm. Sau đó tôi về. そして còn dùng để thêm ý."
+      },
+      {
+        "id": "join.if",
+        "title": "Hễ … thì …",
+        "rule": "V từ điển + と",
+        "example": "はるに なると、はなが さきます。",
+        "meaning": "Cứ đến xuân thì hoa nở."
+      },
+      {
+        "id": "join.quote",
+        "title": "Lời nói và suy nghĩ",
+        "rule": "Câu trích dẫn + と言う / thể thường + と思う",
+        "example": "「またね」と いいました。あめだと おもいます。",
+        "meaning": "Đã nói “Hẹn gặp lại”. Tôi nghĩ là trời mưa."
+      }
+    ]
+  },
+  {
+    "title": "Sắc thái cuối câu",
+    "branches": [
+      {
+        "id": "end.plain",
+        "title": "Thân mật với danh từ và tính từ な",
+        "rule": "だ・じゃない・だった・じゃなかった",
+        "example": "がくせいだ。しずかじゃない。",
+        "meaning": "Là học sinh. Không yên tĩnh. ではない cũng là dạng phủ định."
+      },
+      {
+        "id": "end.explain",
+        "title": "Nêu hoàn cảnh",
+        "rule": "Thể thường + んです・のです, N và Aな hiện tại khẳng định dùng な",
+        "example": "きょうは やすみなんです。",
+        "meaning": "Hôm nay tôi được nghỉ đấy. Dùng khi giải thích tình huống."
+      },
+      {
+        "id": "end.guess",
+        "title": "Phỏng đoán",
+        "rule": "でしょう / だろう",
+        "example": "あしたは あめでしょう。",
+        "meaning": "Ngày mai có lẽ sẽ mưa. Trước でしょう bỏ だ."
+      },
+      {
+        "id": "end.particles",
+        "title": "Xác nhận và thông báo",
+        "rule": "ね / よ / よね",
+        "example": "いい てんきですね。あぶないですよ。",
+        "meaning": "Trời đẹp nhỉ. Nguy hiểm đấy. よね thường dùng để xác nhận điều mình tin là đúng."
+      },
+      {
+        "id": "end.feel",
+        "title": "Cảm thán",
+        "rule": "なあ",
+        "example": "きれいだなあ。",
+        "meaning": "Đẹp thật đấy!"
+      }
+    ]
+  }
+]

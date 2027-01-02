@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ngữ pháp N5 · Ngữ pháp N5</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f8fb;color:#192f42;font:16px/1.6 system-ui,sans-serif}
+input,select{font:inherit;padding:10px;border:1px solid #ccd8df;border-radius:10px;max-width:100%}input{flex:1;min-width:200px}main{max-width:1140px;margin:auto;padding:36px 20px}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font-size:clamp(26px,4vw,40px);letter-spacing:-1px;margin:4px 0 12px}
+small,a{color:#32656d;font-weight:650}
+button{font:inherit;font-size:14px;border:1px solid #ced9dd;background:white;color:inherit;border-radius:10px;padding:8px 14px;cursor:pointer}
+button[aria-pressed=true],.root{background:#193d4c;color:white;border-color:#193d4c}
+.root{width:fit-content;margin:26px auto 0;padding:9px 22px;border-radius:12px;font-weight:650}
+.tree{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative;padding-top:36px}
+.tree:before,.tree:after,section:before,details:before{content:"";position:absolute;background:#aebfc7}
+.tree:before{left:50%;top:0;width:1px;height:36px}
+.tree:after{top:18px;left:calc(100% / 6 - 8px);right:calc(100% / 6 - 8px);height:1px}
+section{position:relative;--ink:#205b85;--bg:#dceefe}
+section:before{height:18px;width:1px;left:50%;top:-18px}
+section:nth-child(3n+2){--ink:#864520;--bg:#ffe6cf}
+section:nth-child(3n){--ink:#156250;--bg:#d2f2e6}
+h2{background:var(--bg);color:var(--ink);padding:12px;text-align:center;font-size:19px;margin:0;border-radius:14px}
+article{margin-left:14px;padding:14px 0 0 16px;border-left:1px solid #b6c8d1}
+details{background:white;border-radius:12px;position:relative;border:1px solid #dbe4ea;margin-bottom:12px}
+details:before{width:17px;height:1px;left:-18px;top:24px}
+summary{min-height:48px;list-style:none;padding:13px 15px;cursor:pointer;color:var(--ink);font-weight:650}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'＋';float:right}
+details[open] summary:after{content:'−'}
+p{margin:0 15px 14px;font-size:14px;color:#47596a}
+b[lang]{display:block;font-size:18px;color:#142d41;margin:3px 0;overflow-wrap:anywhere}
+em{font-style:normal;background:var(--bg);color:var(--ink);border-radius:4px}
+footer{margin-top:28px;border-top:1px solid #ccd8df;padding-top:18px;font-size:14px}
+a{display:inline-block;margin:5px 18px 4px 0}
+.read .tree{display:block;padding:0}
+.read section{margin-top:20px}
+.read article{border:0;padding:0;margin:0}
+.read details{margin:8px 0}
+.read details:before{display:none}
+@media(max-width:800px){
+.tree{display:block;padding:0 0 0 15px;border-left:1px solid #b6c8d1}
+.tree:before,.tree:after{display:none}
+section:before{top:26px;left:-15px;width:15px;height:1px}
+.root{margin:22px 0 0;border-bottom-left-radius:0}
+section{padding-top:12px}
+.read .tree{border:0}
+main{padding:20px 14px}
+}
+
+.tree.single{display:block;max-width:740px;margin:auto}
+.tree.single:after{display:none}
+details>a{margin:0 15px 12px;font-size:13px}
+details.linked{outline:2px solid var(--ink)}
+section{min-width:0;overflow-wrap:anywhere}
+.read section:before,.read .tree:before,.read .tree:after{display:none}
+</style>
+<main>
+<a href="../">← Quay lại luyện thi</a><header><div><small>TÀI LIỆU　/　JLPT</small><h1>Ngữ pháp N5</h1></div>
+<nav><button id="map" aria-pressed="true">Sơ đồ</button><button id="read" aria-pressed="false">Đọc toàn bài</button></nav></header>
+<nav><select aria-label="Chủ đề" id="topic"></select>
+<input id="search" type="search" aria-label="Tìm ngữ pháp" placeholder="Tìm mẫu câu, ví dụ hoặc cách dùng"></nav>
+<div style="margin-top:12px">Chạm vào tiêu đề để mở hoặc thu gọn từng nhánh.</div><div class="root" role="status"></div>
+<div class="tree"></div>
+<footer>N = danh từ · V = động từ · A = tính từ · Vます bỏ ます = thân dạng lịch sự.<br>
+N4 đến N1 đang chuẩn bị.<br><strong>Nguồn đối chiếu</strong><br>
+<a href="https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L03.pdf">Japan Foundation · Irodori, bài 3 ↗</a>
+<a href="https://www.tofugu.com/japanese-grammar/i-adjective/">Tofugu · Tính từ い ↗</a>
+<a href="https://www.tofugu.com/japanese-grammar/na-adjective/">Tofugu · Tính từ な ↗</a>
+<a href="https://jlptsensei.com/jlpt-n5-grammar-list/">JLPT Sensei · Danh mục N5 ↗</a><br>Ví dụ và bản dịch được biên soạn riêng. Phân nhóm N5 mang tính tham khảo.</footer>
+</main>
+<script type="module" src="./guide.js"></script>
+</html>

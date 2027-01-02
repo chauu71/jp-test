@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Bookmark, ChevronDown, ChevronRight, Globe, X } from 'lucide-react';
+import { BookOpen, Bookmark, ChevronDown, ChevronRight, Globe, X } from 'lucide-react';
 import { ALL_LESSONS, LESSONS_BY_SKILL, SKILLS, SKILL_MAP, SOURCES } from '../../data/registry';
 import type { Lesson, SkillId, SourceDefinition, SourceId } from '../../types';
 import { SkillIcon } from '../shared/SkillIcon';
@@ -142,6 +142,9 @@ export const Sidebar: React.FC<SidebarProps> = ({
         </div>
 
         <nav className="sidebar-nav">
+          <a href="./tai-lieu/" className="review-nav-btn" style={{ textDecoration: 'none' }}>
+            <BookOpen size={17} /> Tài liệu <ChevronRight size={16} />
+          </a>
           <button
             id="nav-review"
             type="button"

@@ -48,6 +48,8 @@ export interface Question {
   fullSentence: string;
   vietnamese: string;
   grammarPoint: string;
+  /** Stable IDs in public/tai-lieu/n5.json, e.g. adj-i.adverb and verb.masu. */
+  grammarBranchIds?: string[];
   explanation: string;
   audio?: AudioTrack;
   imageUrl?: string;
